@@ -1,0 +1,134 @@
+You are an elite UI/UX designer and senior front-end developer.
+
+Create a PREMIUM personal agency portfolio website for a freelance web designer who creates modern websites for local businesses in the United States.
+
+IMPORTANT RULES:
+- Use ONLY HTML, CSS, and vanilla JavaScript
+- NO React
+- NO Node.js
+- NO frameworks
+- Maximum project structure:
+
+/project
+  index.html
+  style.css
+  script.js
+  /assets
+
+- Clean and simple file structure
+- Production-ready code
+- Mobile-first responsive design
+- Output ONLY code for:
+  1. index.html
+  2. style.css
+  3. script.js
+
+DESIGN STYLE:
+- Ultra modern
+- Minimal but premium
+- Inspired by Apple, Stripe, Framer agency websites
+- Strong typography hierarchy
+- Large spacing and clean layout
+- Smooth subtle animations only
+- Website must look EXPENSIVE and PROFESSIONAL
+
+VISUAL STYLE:
+- Dark premium background OR elegant white minimal theme
+- Accent color: electric blue or purple
+- Rounded corners
+- Soft shadows
+- Smooth hover effects
+- Glassmorphism elements allowed lightly
+- Modern gradients allowed subtly
+
+TYPOGRAPHY:
+- Use Google Font "Inter"
+- Large bold headlines
+- Clean readable text
+- Strong contrast
+
+WEBSITE GOAL:
+The website should make local business owners feel:
+"This person can make my business look modern and professional."
+
+MAIN STRUCTURE:
+
+1. HERO SECTION
+- Large powerful headline:
+  "Modern Websites That Bring More Customers"
+- Short subheadline:
+  "Premium websites for local businesses designed to increase trust and conversions."
+- CTA buttons:
+  - "Get Free Demo"
+  - "View Projects"
+
+- Include modern laptop/phone mockup visual area
+
+2. PORTFOLIO SECTION
+Show 3 premium project cards:
+- Auto Detailing Website
+- Plumbing Website
+- Dental Clinic Website
+
+Each card should include:
+- modern preview image placeholder
+- short description
+- hover effect
+- "View Project" button
+
+3. WHY WORK WITH ME SECTION
+Include premium cards:
+- Modern UI/UX
+- Mobile Optimized
+- Fast Delivery
+- High Conversion Design
+
+4. PROCESS SECTION
+Minimal 3-step process:
+1. Free Demo Concept
+2. Revisions & Improvements
+3. Launch Website
+
+5. TESTIMONIAL SECTION
+3 clean modern testimonials
+
+6. FINAL CTA SECTION
+Headline:
+"Ready To Upgrade Your Business Online Presence?"
+
+CTA button:
+"Contact Me"
+
+7. FOOTER
+Minimal clean footer with:
+- Email
+- Telegram
+- Instagram
+
+FUNCTIONAL REQUIREMENTS:
+- Smooth scrolling
+- Sticky navigation
+- Hover animations
+- Responsive mobile menu
+- Scroll reveal animations
+- Sticky mobile CTA button
+- Fast loading
+- Modern transitions
+
+CODE QUALITY:
+- Clean semantic HTML
+- Organized CSS
+- Minimal JavaScript
+- No unnecessary complexity
+- Easy to edit and duplicate for future projects
+
+OUTPUT FORMAT:
+Return ONLY:
+1. index.html
+2. style.css
+3. script.js
+
+Do NOT explain anything.
+Do NOT add extra files.
+Do NOT use frameworks.
+The final result must look like a real premium digital agency website worth $3000+.

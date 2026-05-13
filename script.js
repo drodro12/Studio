@@ -64,47 +64,13 @@ const footer    = document.querySelector('.footer');
 
 function handleStickyCta() {
   if (!stickyCta) return;
-  const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
-  const nearBottom = footerTop < window.innerHeight + 80;
-  stickyCta.style.opacity      = nearBottom ? '0' : '1';
-  stickyCta.style.pointerEvents = nearBottom ? 'none' : 'auto';
+  const footerTop   = footer ? footer.getBoundingClientRect().top : Infinity;
+  const nearBottom  = footerTop < window.innerHeight + 80;
+  const pastHero    = window.scrollY > 400;
+  stickyCta.style.opacity      = (!nearBottom && pastHero) ? '1' : '0';
+  stickyCta.style.pointerEvents = (!nearBottom && pastHero) ? 'auto' : 'none';
 }
 handleStickyCta();
-
-/* =============================================
-   STAT COUNT-UP ANIMATION
-   ============================================= */
-function countUp(el) {
-  const raw     = el.textContent.trim();
-  const hasPlus = raw.includes('+');
-  const hasStar = raw.includes('★');
-  const hasK    = raw.toLowerCase().includes('k');
-  const num     = parseFloat(raw.replace(/[^0-9.]/g, ''));
-  if (isNaN(num) || hasStar) return;
-
-  const duration = 1800;
-  const start    = performance.now();
-
-  requestAnimationFrame(function tick(now) {
-    const progress = Math.min((now - start) / duration, 1);
-    const eased    = 1 - Math.pow(1 - progress, 3);
-    const current  = Math.round(eased * num);
-    el.textContent = (hasPlus ? '' : '') + current + (hasK ? 'k+' : hasPlus ? '+' : '');
-    if (progress < 1) requestAnimationFrame(tick);
-    else el.textContent = raw;
-  });
-}
-
-const countObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      countUp(entry.target);
-      countObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.7 });
-
-document.querySelectorAll('.trust-item strong').forEach(el => countObserver.observe(el));
 
 /* =============================================
    ACTIVE NAV LINK ON SCROLL
@@ -116,8 +82,8 @@ const sectionObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       navLinks.forEach(link => {
-        const isActive = link.getAttribute('href') === '#' + entry.target.id;
-        link.style.color = isActive ? '#ffffff' : '';
+        link.style.color = link.getAttribute('href') === '#' + entry.target.id
+          ? '#ffffff' : '';
       });
     }
   });
@@ -126,42 +92,55 @@ const sectionObserver = new IntersectionObserver((entries) => {
 sections.forEach(s => sectionObserver.observe(s));
 
 /* =============================================
-   CONTACT FORM — validation & submit
+   HERO DEVICE — subtle float animation
    ============================================= */
-const form        = document.getElementById('contactForm');
-const formSuccess = document.getElementById('formSuccess');
+const laptopScreen = document.querySelector('.device--laptop');
+if (laptopScreen) {
+  let tick = 0;
+  function floatDevice() {
+    tick += 0.01;
+    const y = Math.sin(tick) * 6;
+    laptopScreen.style.transform = `translateY(${y}px)`;
+    requestAnimationFrame(floatDevice);
+  }
+  floatDevice();
+}
 
-if (form) {
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    clearErrors();
+/* =============================================
+   CTA FORM — validation & submit
+   ============================================= */
+const ctaSubmit  = document.getElementById('ctaSubmit');
+const ctaSuccess = document.getElementById('ctaSuccess');
 
-    const fname   = form.querySelector('#fname');
-    const lname   = form.querySelector('#lname');
-    const email   = form.querySelector('#email');
-    const phone   = form.querySelector('#phone');
-    const service = form.querySelector('#service');
+if (ctaSubmit) {
+  ctaSubmit.addEventListener('click', function () {
+    const name     = document.getElementById('ctaName');
+    const business = document.getElementById('ctaBusiness');
+    const email    = document.getElementById('ctaEmail');
+
+    clearCtaErrors();
 
     let valid = true;
 
-    if (!fname.value.trim()) { showError(fname, 'First name is required.'); valid = false; }
-    if (!lname.value.trim()) { showError(lname, 'Last name is required.'); valid = false; }
-    if (!email.value.trim() || !validEmail(email.value)) { showError(email, 'Enter a valid email address.'); valid = false; }
-    if (!phone.value.trim()) { showError(phone, 'Phone number is required.'); valid = false; }
-    if (!service.value) { showError(service, 'Please select a service.'); valid = false; }
+    if (!name.value.trim()) { highlightError(name); valid = false; }
+    if (!business.value.trim()) { highlightError(business); valid = false; }
+    if (!email.value.trim() || !validEmail(email.value)) { highlightError(email); valid = false; }
 
     if (!valid) return;
 
-    const btn = form.querySelector('button[type="submit"]');
-    btn.textContent = 'Sending…';
-    btn.disabled = true;
+    ctaSubmit.textContent = 'Sending…';
+    ctaSubmit.disabled = true;
 
     setTimeout(() => {
-      form.reset();
-      btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:18px;height:18px"><path d="M5 12h14M12 5l7 7-7 7"/></svg> Request My Free Estimate';
-      btn.disabled = false;
-      formSuccess.classList.add('visible');
-      setTimeout(() => formSuccess.classList.remove('visible'), 6000);
+      name.value = '';
+      business.value = '';
+      email.value = '';
+      ctaSubmit.innerHTML = 'Get My Free Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:17px;height:17px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+      ctaSubmit.disabled = false;
+      if (ctaSuccess) {
+        ctaSuccess.classList.add('visible');
+        setTimeout(() => ctaSuccess.classList.remove('visible'), 6000);
+      }
     }, 1400);
   });
 }
@@ -170,27 +149,46 @@ function validEmail(val) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
 }
 
-function showError(input, msg) {
+function highlightError(input) {
   input.style.borderColor = '#f87171';
-  const err = document.createElement('span');
-  err.className = 'field-error';
-  err.textContent = msg;
-  err.style.cssText = 'font-size:0.76rem;color:#f87171;margin-top:4px;display:block;';
-  input.parentNode.appendChild(err);
+  input.style.boxShadow   = '0 0 0 3px rgba(248,113,113,0.12)';
+  input.addEventListener('input', () => {
+    input.style.borderColor = '';
+    input.style.boxShadow   = '';
+  }, { once: true });
 }
 
-function clearErrors() {
-  form.querySelectorAll('.field-error').forEach(el => el.remove());
-  form.querySelectorAll('input, textarea, select').forEach(el => {
-    el.style.borderColor = '';
+function clearCtaErrors() {
+  ['ctaName','ctaBusiness','ctaEmail'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.style.borderColor = ''; el.style.boxShadow = ''; }
   });
 }
 
 /* =============================================
-   SERVICE CARD IMAGE PATTERNS (CSS grid lines)
+   PROCESS STEP — hover accent
    ============================================= */
-document.querySelectorAll('.service-card__img').forEach(el => {
-  el.style.backgroundImage =
-    `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='none'/%3E%3Cpath d='M0 40 L20 0 L40 40' fill='rgba(255,255,255,0.04)' stroke='none'/%3E%3C/svg%3E"), ` +
-    getComputedStyle(el).backgroundImage;
+document.querySelectorAll('.process-step').forEach((step, i) => {
+  step.addEventListener('mouseenter', () => {
+    step.querySelector('.step-num').style.background = 'var(--blue)';
+    step.querySelector('.step-num').style.color      = '#fff';
+  });
+  step.addEventListener('mouseleave', () => {
+    step.querySelector('.step-num').style.background = '';
+    step.querySelector('.step-num').style.color      = '';
+  });
+});
+
+/* =============================================
+   WHY CARD — top accent line on hover (CSS handles it)
+   Keyboard accessibility — enter triggers link
+   ============================================= */
+document.querySelectorAll('.project-card').forEach(card => {
+  card.setAttribute('tabindex', '0');
+  card.addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      const link = card.querySelector('a');
+      if (link) link.click();
+    }
+  });
 });

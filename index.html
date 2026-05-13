@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ApexRoof — Premier Roofing Contractor</title>
+  <title>Alex Rivera — Premium Web Designer for Local Businesses</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -14,134 +14,202 @@
   <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="nav__inner container">
-      <a href="#home" class="nav__logo">
-        <span class="logo-icon">▲</span> ApexRoof
-      </a>
+      <a href="#home" class="nav__logo">ar<span class="dot">.</span></a>
       <ul class="nav__links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#why">Why Us</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#why">Services</a></li>
+        <li><a href="#process">Process</a></li>
         <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#contact">Contact</a></li>
       </ul>
-      <a href="#contact" class="btn btn--accent nav__cta">Free Estimate</a>
+      <a href="#cta" class="btn btn--primary nav__cta">Get Free Demo</a>
       <button class="nav__burger" id="burger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
     </div>
     <div class="nav__mobile" id="mobileMenu">
       <ul>
-        <li><a href="#services" class="mobile-link">Services</a></li>
-        <li><a href="#why" class="mobile-link">Why Us</a></li>
+        <li><a href="#portfolio" class="mobile-link">Work</a></li>
+        <li><a href="#why" class="mobile-link">Services</a></li>
+        <li><a href="#process" class="mobile-link">Process</a></li>
         <li><a href="#reviews" class="mobile-link">Reviews</a></li>
-        <li><a href="#contact" class="mobile-link">Contact</a></li>
       </ul>
-      <a href="#contact" class="btn btn--accent mobile-link">Get Free Estimate</a>
+      <a href="#cta" class="btn btn--primary mobile-link">Get Free Demo</a>
     </div>
   </nav>
 
   <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero__overlay"></div>
+    <div class="hero__bg">
+      <div class="hero__orb orb1"></div>
+      <div class="hero__orb orb2"></div>
+      <div class="hero__grid"></div>
+    </div>
     <div class="container hero__inner">
-      <div class="hero__content reveal">
-        <div class="hero__badge">
-          <span class="badge-dot"></span>
-          Serving the Greater Metro Area — Licensed &amp; Insured
+      <div class="hero__text reveal">
+        <div class="hero__pill">
+          <span class="pill-dot"></span>
+          Available for new projects · US-Based Designer
         </div>
         <h1 class="hero__headline">
-          Your Roof.<br />
-          <span class="text-accent">Protected.</span><br />
-          Guaranteed.
+          Modern Websites<br />
+          That Bring More<br />
+          <span class="hero__highlight">Customers.</span>
         </h1>
         <p class="hero__sub">
-          ApexRoof delivers expert roofing solutions backed by 20 years of experience, industry-leading warranties, and a crew that treats your home like their own.
+          Premium websites for local businesses — designed to increase trust, generate leads, and make your competition look outdated.
         </p>
         <div class="hero__actions">
-          <a href="#contact" class="btn btn--accent btn--lg">
+          <a href="#cta" class="btn btn--primary btn--lg">
+            Get Free Demo
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Get Free Estimate
           </a>
-          <a href="tel:+15550001234" class="btn btn--outline btn--lg">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-            (555) 000-1234
-          </a>
+          <a href="#portfolio" class="btn btn--ghost btn--lg">View Projects</a>
         </div>
-        <div class="hero__trust">
-          <div class="trust-item">
-            <strong>20+</strong>
-            <span>Years in Business</span>
+        <div class="hero__social-proof">
+          <div class="proof-avatars">
+            <div class="proof-av" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">JM</div>
+            <div class="proof-av" style="background:linear-gradient(135deg,#3b82f6,#06b6d4)">SR</div>
+            <div class="proof-av" style="background:linear-gradient(135deg,#10b981,#059669)">TK</div>
           </div>
-          <div class="trust-divider"></div>
-          <div class="trust-item">
-            <strong>4,800+</strong>
-            <span>Roofs Completed</span>
+          <p><strong>40+ happy clients</strong> across the US · ⭐⭐⭐⭐⭐</p>
+        </div>
+      </div>
+      <div class="hero__visual reveal" style="--delay:200ms">
+        <div class="device device--laptop">
+          <div class="device__screen">
+            <div class="mock-browser">
+              <div class="mock-browser__bar">
+                <span></span><span></span><span></span>
+                <div class="mock-url">mybusiness.com</div>
+              </div>
+              <div class="mock-content">
+                <div class="mock-nav"></div>
+                <div class="mock-hero-block">
+                  <div class="mock-headline"></div>
+                  <div class="mock-sub"></div>
+                  <div class="mock-btn"></div>
+                </div>
+                <div class="mock-cards">
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="trust-divider"></div>
-          <div class="trust-item">
-            <strong>5★</strong>
-            <span>Average Rating</span>
+          <div class="device__base"></div>
+          <div class="device__stand"></div>
+        </div>
+        <div class="device device--phone">
+          <div class="device__screen phone-screen">
+            <div class="ph-status"></div>
+            <div class="ph-hero"></div>
+            <div class="ph-cards">
+              <div class="ph-card"></div>
+              <div class="ph-card"></div>
+            </div>
           </div>
+        </div>
+        <div class="floating-badge badge-1 reveal" style="--delay:600ms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Launched in 7 days</span>
+        </div>
+        <div class="floating-badge badge-2 reveal" style="--delay:800ms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          <span>100 PageSpeed Score</span>
         </div>
       </div>
     </div>
-    <div class="hero__scroll-hint">Scroll to explore ↓</div>
   </section>
 
-  <!-- SERVICES -->
-  <section class="services section" id="services">
+  <!-- TRUSTED BY -->
+  <section class="logos section-sm">
+    <div class="container">
+      <p class="logos__label reveal">Trusted by local businesses across the US</p>
+      <div class="logos__row reveal" style="--delay:100ms">
+        <span>AutoShine Detailing</span>
+        <span>Metro Plumbing Co.</span>
+        <span>Bright Smile Dental</span>
+        <span>Peak Roofing</span>
+        <span>Verde Landscaping</span>
+        <span>Iron Fitness Gym</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio section" id="portfolio">
     <div class="container">
       <div class="section-header reveal">
-        <p class="section-label">What We Do</p>
-        <h2 class="section-title">Complete Roofing Services</h2>
-        <p class="section-sub">From minor repairs to full replacements, we handle every roofing need with precision and care.</p>
+        <p class="section-label">Selected Work</p>
+        <h2 class="section-title">Projects That Perform</h2>
+        <p class="section-sub">Real websites for real businesses — each built to convert visitors into paying customers.</p>
       </div>
-      <div class="services__grid">
+      <div class="portfolio__grid">
 
-        <div class="service-card reveal" style="--delay:0ms">
-          <div class="service-card__img img-repair"></div>
-          <div class="service-card__body">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+        <div class="project-card reveal" style="--delay:0ms">
+          <div class="project-card__preview preview--auto">
+            <div class="preview-ui">
+              <div class="pui-bar"><span></span><span></span><span></span></div>
+              <div class="pui-hero pui-hero--orange"></div>
+              <div class="pui-row">
+                <div class="pui-card"></div>
+                <div class="pui-card"></div>
+                <div class="pui-card"></div>
+              </div>
             </div>
-            <h3>Roof Repair</h3>
-            <p>From missing shingles to active leaks, we diagnose and fix roof issues fast — preventing costly water damage before it spreads.</p>
-            <a href="#contact" class="service-link">Request Repair →</a>
+            <div class="project-card__overlay">
+              <a href="#cta" class="btn btn--primary">View Project</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <div class="project-tag">Auto Detailing</div>
+            <h3>AutoShine Detailing</h3>
+            <p>Premium booking-focused website with online scheduling, service packages, and before/after gallery — generating 60+ bookings/month.</p>
           </div>
         </div>
 
-        <div class="service-card reveal" style="--delay:100ms">
-          <div class="service-card__img img-replace"></div>
-          <div class="service-card__body">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <div class="project-card reveal" style="--delay:150ms">
+          <div class="project-card__preview preview--plumb">
+            <div class="preview-ui">
+              <div class="pui-bar"><span></span><span></span><span></span></div>
+              <div class="pui-hero pui-hero--blue"></div>
+              <div class="pui-row">
+                <div class="pui-card"></div>
+                <div class="pui-card"></div>
+                <div class="pui-card"></div>
+              </div>
             </div>
-            <h3>Roof Replacement</h3>
-            <p>Complete tear-off and installation of your new roof using premium materials — done on schedule, on budget, and built to last decades.</p>
-            <a href="#contact" class="service-link">Get Quote →</a>
+            <div class="project-card__overlay">
+              <a href="#cta" class="btn btn--primary">View Project</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <div class="project-tag">Home Services</div>
+            <h3>Metro Plumbing Co.</h3>
+            <p>Trust-first design with emergency CTA, Google Reviews integration, and service area map — doubled their inbound calls in 90 days.</p>
           </div>
         </div>
 
-        <div class="service-card reveal" style="--delay:200ms">
-          <div class="service-card__img img-storm"></div>
-          <div class="service-card__body">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 16.9A5 5 0 0018 7h-1.26A8 8 0 104 15.25"/><polyline points="16 16 12 20 8 16"/><line x1="12" y1="12" x2="12" y2="20"/></svg>
+        <div class="project-card reveal" style="--delay:300ms">
+          <div class="project-card__preview preview--dental">
+            <div class="preview-ui">
+              <div class="pui-bar"><span></span><span></span><span></span></div>
+              <div class="pui-hero pui-hero--teal"></div>
+              <div class="pui-row">
+                <div class="pui-card"></div>
+                <div class="pui-card"></div>
+                <div class="pui-card"></div>
+              </div>
             </div>
-            <h3>Storm Damage Repair</h3>
-            <p>Hail, wind, and fallen debris can destroy a roof overnight. We respond within 24 hours and work directly with your insurance adjuster.</p>
-            <a href="#contact" class="service-link">Emergency Help →</a>
+            <div class="project-card__overlay">
+              <a href="#cta" class="btn btn--primary">View Project</a>
+            </div>
           </div>
-        </div>
-
-        <div class="service-card reveal" style="--delay:300ms">
-          <div class="service-card__img img-commercial"></div>
-          <div class="service-card__body">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            </div>
-            <h3>Commercial Roofing</h3>
-            <p>Flat roofs, membrane systems, and large-scale replacements for businesses. Minimal disruption, maximum durability.</p>
-            <a href="#contact" class="service-link">Learn More →</a>
+          <div class="project-card__info">
+            <div class="project-tag">Healthcare</div>
+            <h3>Bright Smile Dental</h3>
+            <p>Calming, professional design with online appointment booking, patient FAQ, and insurance info — reduced front desk calls by 40%.</p>
           </div>
         </div>
 
@@ -149,202 +217,166 @@
     </div>
   </section>
 
-  <!-- WHY CHOOSE US -->
+  <!-- WHY WORK WITH ME -->
   <section class="why section" id="why">
-    <div class="container why__inner">
-      <div class="why__text reveal">
-        <p class="section-label">Why ApexRoof</p>
-        <h2 class="section-title">Contractors You Can Actually Trust</h2>
-        <p class="why__sub">We know there's no shortage of roofing companies. Here's why homeowners and property managers across the region keep choosing us — and referring us to everyone they know.</p>
-        <a href="#contact" class="btn btn--accent btn--lg" style="margin-top:16px">Start My Project</a>
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What You Get</p>
+        <h2 class="section-title">Not Just a Website.<br />A Business Asset.</h2>
+        <p class="section-sub">Everything local businesses need to look credible online and turn visitors into customers — nothing they don't.</p>
       </div>
       <div class="why__grid">
         <div class="why-card reveal" style="--delay:0ms">
           <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           </div>
-          <h3>Licensed &amp; Insured</h3>
-          <p>Fully licensed in all states we operate. Carrying full general liability and workers' comp — you are 100% protected.</p>
+          <h3>Premium UI/UX</h3>
+          <p>Designs inspired by Apple and Stripe — modern, clean, and built to make your business look like the obvious choice.</p>
         </div>
         <div class="why-card reveal" style="--delay:100ms">
           <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
           </div>
-          <h3>24-Hour Response</h3>
-          <p>Storm hit overnight? We'll be on-site within 24 hours. Emergency tarping and temporary repairs available around the clock.</p>
+          <h3>Mobile Optimized</h3>
+          <p>80% of your customers will visit from their phone. Every site I build is flawless on every screen size — from iPhone to iPad.</p>
         </div>
         <div class="why-card reveal" style="--delay:200ms">
           <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
           </div>
-          <h3>Lifetime Warranty</h3>
-          <p>We stand behind our work. All full roof replacements come with a transferable lifetime workmanship warranty — no fine print.</p>
+          <h3>7-Day Delivery</h3>
+          <p>No 3-month agency timelines. Most projects go from concept to live website in under 7 business days — without cutting corners.</p>
         </div>
         <div class="why-card reveal" style="--delay:300ms">
           <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
           </div>
-          <h3>Local Experts</h3>
-          <p>We're your neighbors — not a national chain. We know local codes, weather patterns, and what materials perform best in our climate.</p>
+          <h3>Conversion Focused</h3>
+          <p>Every button, headline, and layout decision is made with one goal: turning visitors into leads, calls, and bookings for your business.</p>
         </div>
         <div class="why-card reveal" style="--delay:400ms">
           <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </div>
-          <h3>No Hidden Costs</h3>
-          <p>Your estimate is your final price. We document everything upfront — materials, labor, cleanup — and stick to it.</p>
+          <h3>Local SEO Ready</h3>
+          <p>Built with proper structure so your business shows up on Google when local customers search for services you offer.</p>
         </div>
         <div class="why-card reveal" style="--delay:500ms">
           <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           </div>
-          <h3>Insurance Claims Help</h3>
-          <p>We work directly with your insurance company and handle all the paperwork — maximizing your claim, minimizing your stress.</p>
+          <h3>Ongoing Support</h3>
+          <p>I don't disappear after launch. Text me anytime for updates, changes, or questions — I'm your long-term design partner.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- REVIEWS -->
+  <!-- PROCESS -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">How It Works</p>
+        <h2 class="section-title">Simple. Fast. Done Right.</h2>
+        <p class="section-sub">From first message to live website — here's exactly what working with me looks like.</p>
+      </div>
+      <div class="process__steps">
+        <div class="process-step reveal" style="--delay:0ms">
+          <div class="step-num">01</div>
+          <div class="step-connector"></div>
+          <div class="step-body">
+            <h3>Free Demo Concept</h3>
+            <p>Tell me about your business and I'll create a free design mockup of your homepage — no commitment, no credit card. Just a real preview of what your site could look like.</p>
+          </div>
+        </div>
+        <div class="process-step reveal" style="--delay:150ms">
+          <div class="step-num">02</div>
+          <div class="step-connector"></div>
+          <div class="step-body">
+            <h3>Revisions & Refinements</h3>
+            <p>Once you approve the direction, I build out the full site and walk you through every page. We refine together until it's exactly right — unlimited revisions included.</p>
+          </div>
+        </div>
+        <div class="process-step reveal" style="--delay:300ms">
+          <div class="step-num">03</div>
+          <div class="step-connector last"></div>
+          <div class="step-body">
+            <h3>Launch & Support</h3>
+            <p>Your site goes live with domain setup, hosting, and a Google Analytics dashboard. Then I hand you everything — and stay available for questions, updates, and growth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
   <section class="reviews section" id="reviews">
     <div class="container">
       <div class="section-header reveal">
-        <p class="section-label">Customer Reviews</p>
-        <h2 class="section-title">What Homeowners Say</h2>
-        <div class="reviews__rating">
-          <span class="stars">★★★★★</span>
-          <strong>4.9 out of 5</strong>
-          <span>based on 312 reviews</span>
-        </div>
+        <p class="section-label">Testimonials</p>
+        <h2 class="section-title">Real Results, Real People</h2>
       </div>
       <div class="reviews__grid">
         <div class="review-card reveal" style="--delay:0ms">
           <div class="review-card__stars">★★★★★</div>
-          <p class="review-card__text">"After a massive hailstorm ripped through our neighborhood, ApexRoof was on our property the very next morning. They worked with our insurance company and had a brand new roof on within a week. Absolutely outstanding service."</p>
+          <p class="review-card__quote">"Alex built our auto detailing website in under a week and it looks better than any competitor in our city. Within the first month we were getting 20+ online booking requests we never would have gotten before."</p>
           <div class="review-card__author">
-            <div class="avatar">DM</div>
+            <div class="r-avatar" style="background:linear-gradient(135deg,#f97316,#ea580c)">JM</div>
             <div>
-              <strong>David M.</strong>
-              <span>Homeowner, Austin TX</span>
+              <strong>Jake M.</strong>
+              <span>Owner, AutoShine Detailing · Tampa, FL</span>
             </div>
           </div>
         </div>
         <div class="review-card review-card--featured reveal" style="--delay:150ms">
           <div class="review-card__stars">★★★★★</div>
-          <p class="review-card__text">"I got four quotes and ApexRoof wasn't the cheapest — but they were the most thorough. They found damage two other contractors missed. The roof looks incredible and they cleaned up every single nail. Worth every penny."</p>
+          <p class="review-card__quote">"I was skeptical at first, but Alex sent me a free mockup that blew me away. The final site looks like something a Fortune 500 company would have. Our calls doubled in 90 days. Absolutely worth it."</p>
           <div class="review-card__author">
-            <div class="avatar">KR</div>
+            <div class="r-avatar" style="background:linear-gradient(135deg,#6366f1,#4f46e5)">SR</div>
             <div>
-              <strong>Karen R.</strong>
-              <span>Homeowner, Denver CO</span>
+              <strong>Sandra R.</strong>
+              <span>Owner, Metro Plumbing · Denver, CO</span>
             </div>
           </div>
         </div>
         <div class="review-card reveal" style="--delay:300ms">
           <div class="review-card__stars">★★★★★</div>
-          <p class="review-card__text">"We manage a 14-unit apartment complex and have used ApexRoof for three projects now. Professional, on time, and they've never gone over budget. They're the only roofing company we'll ever call."</p>
+          <p class="review-card__quote">"Our old website was embarrassing. Alex completely transformed our online presence — patients actually compliment us on how professional our website looks. Online bookings went up 65% in two months."</p>
           <div class="review-card__author">
-            <div class="avatar">TL</div>
+            <div class="r-avatar" style="background:linear-gradient(135deg,#0ea5e9,#0284c7)">TK</div>
             <div>
-              <strong>Thomas L.</strong>
-              <span>Property Manager, Dallas TX</span>
+              <strong>Dr. T. Kim</strong>
+              <span>Owner, Bright Smile Dental · Seattle, WA</span>
             </div>
           </div>
         </div>
       </div>
-      <div class="reviews__logos reveal">
-        <span>As seen on:</span>
-        <ul>
-          <li>Google</li>
-          <li>HomeAdvisor</li>
-          <li>Angi</li>
-          <li>BBB A+</li>
-          <li>Houzz</li>
-        </ul>
-      </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="contact section" id="contact">
-    <div class="container contact__inner">
-      <div class="contact__info reveal">
-        <p class="section-label">Free Estimate</p>
-        <h2 class="section-title">Get Your Roof Inspected — Free</h2>
-        <p class="contact__sub">Fill out the form and a certified roofing specialist will contact you within 2 business hours to schedule your no-obligation inspection.</p>
-        <ul class="contact__perks">
-          <li>
-            <span class="perk-icon">✓</span>
-            No-obligation, 100% free inspection
-          </li>
-          <li>
-            <span class="perk-icon">✓</span>
-            Written estimate delivered same day
-          </li>
-          <li>
-            <span class="perk-icon">✓</span>
-            We handle insurance claims from A to Z
-          </li>
-          <li>
-            <span class="perk-icon">✓</span>
-            Financing options available (0% for 12 months)
-          </li>
-        </ul>
-        <div class="contact__phone">
-          <p>Or call us directly:</p>
-          <a href="tel:+15550001234" class="phone-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-            (555) 000-1234
-          </a>
+  <!-- FINAL CTA -->
+  <section class="cta-section section" id="cta">
+    <div class="container cta-section__inner">
+      <div class="cta-section__glow"></div>
+      <div class="reveal">
+        <p class="section-label">Let's Work Together</p>
+        <h2 class="cta-section__title">Ready To Upgrade<br />Your Online Presence?</h2>
+        <p class="cta-section__sub">I'll build you a free demo of your homepage — no obligation, no payment. Just send me a message and see what your business could look like online.</p>
+        <div class="cta-section__form" id="ctaForm">
+          <input type="text" id="ctaName" placeholder="Your name" />
+          <input type="text" id="ctaBusiness" placeholder="Business type (e.g. plumber, gym)" />
+          <input type="email" id="ctaEmail" placeholder="Your email address" />
+          <button class="btn btn--primary btn--lg" id="ctaSubmit">
+            Get My Free Demo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <div class="cta-form__success" id="ctaSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Done! I'll send your free demo within 24 hours.
+          </div>
         </div>
+        <p class="cta-section__note">100% free · No credit card · No commitment · Reply within 24hrs</p>
       </div>
-      <form class="contact__form reveal" id="contactForm" novalidate>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="fname">First Name</label>
-            <input type="text" id="fname" name="fname" placeholder="John" required />
-          </div>
-          <div class="form-group">
-            <label for="lname">Last Name</label>
-            <input type="text" id="lname" name="lname" placeholder="Smith" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="john@email.com" required />
-        </div>
-        <div class="form-group">
-          <label for="phone">Phone Number</label>
-          <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required />
-        </div>
-        <div class="form-group">
-          <label for="service">Service Needed</label>
-          <select id="service" name="service" required>
-            <option value="" disabled selected>Select a service…</option>
-            <option>Roof Repair</option>
-            <option>Roof Replacement</option>
-            <option>Storm Damage Repair</option>
-            <option>Commercial Roofing</option>
-            <option>Free Inspection</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="message">Additional Details</label>
-          <textarea id="message" name="message" rows="4" placeholder="Tell us more about your roofing situation…"></textarea>
-        </div>
-        <button type="submit" class="btn btn--accent btn--lg btn--full">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          Request My Free Estimate
-        </button>
-        <p class="form__note">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Your information is private and secure. No spam, ever.
-        </p>
-        <div class="form__success" id="formSuccess">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Request received! We'll call you within 2 hours.
-        </div>
-      </form>
     </div>
   </section>
 
@@ -352,59 +384,54 @@
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <a href="#home" class="nav__logo footer__logo">
-          <span class="logo-icon">▲</span> ApexRoof
-        </a>
-        <p>Licensed, insured, and committed to protecting your home with the highest quality roofing in the region.</p>
-        <a href="tel:+15550001234" class="footer__phone">(555) 000-1234</a>
+        <a href="#home" class="nav__logo">ar<span class="dot">.</span></a>
+        <p>Premium web design for local businesses across the United States.</p>
       </div>
-      <div class="footer__cols">
-        <div class="footer__col">
-          <h4>Services</h4>
-          <ul>
-            <li><a href="#services">Roof Repair</a></li>
-            <li><a href="#services">Roof Replacement</a></li>
-            <li><a href="#services">Storm Damage</a></li>
-            <li><a href="#services">Commercial Roofing</a></li>
-          </ul>
-        </div>
-        <div class="footer__col">
-          <h4>Company</h4>
-          <ul>
-            <li><a href="#why">Why Us</a></li>
-            <li><a href="#reviews">Reviews</a></li>
-            <li><a href="#contact">Free Estimate</a></li>
-          </ul>
-        </div>
-        <div class="footer__col">
-          <h4>Service Areas</h4>
-          <ul>
-            <li><a href="#contact">Austin, TX</a></li>
-            <li><a href="#contact">Denver, CO</a></li>
-            <li><a href="#contact">Dallas, TX</a></li>
-            <li><a href="#contact">Phoenix, AZ</a></li>
-          </ul>
-        </div>
+      <div class="footer__contact">
+        <h4>Get In Touch</h4>
+        <ul>
+          <li>
+            <a href="mailto:hello@alexrivera.design">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              hello@alexrivera.design
+            </a>
+          </li>
+          <li>
+            <a href="https://t.me/alexrivera" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 3L3 10.5l6.75 2.25L21 3zM3 10.5l6.75 2.25 2.25 6.75L21 3"/></svg>
+              @alexrivera
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com/alexrivera.design" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              @alexrivera.design
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#portfolio">Work</a></li>
+          <li><a href="#why">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#cta">Contact</a></li>
+        </ul>
       </div>
     </div>
     <div class="footer__bottom container">
-      <p>© 2026 ApexRoof. All rights reserved. Licensed Contractor #ROF-2024-7734</p>
-      <div class="footer__legal">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-      </div>
+      <p>© 2026 Alex Rivera · All rights reserved</p>
+      <p>Designed &amp; built by Alex Rivera</p>
     </div>
   </footer>
 
   <!-- STICKY MOBILE CTA -->
   <div class="sticky-cta" id="stickyCta">
-    <a href="tel:+15550001234" class="btn btn--outline-dark">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-      Call Now
-    </a>
-    <a href="#contact" class="btn btn--accent">
+    <a href="#cta" class="btn btn--primary btn--full">
+      Get Free Demo
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      Free Estimate
     </a>
   </div>
 
