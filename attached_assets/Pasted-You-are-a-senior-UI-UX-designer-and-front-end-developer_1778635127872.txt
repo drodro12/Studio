@@ -1,0 +1,78 @@
+You are a senior UI/UX designer and front-end developer.
+
+You are improving an ALREADY EXISTING website project.
+
+IMPORTANT:
+- DO NOT rebuild the project from scratch
+- DO NOT create new frameworks or app structures
+- KEEP the existing file structure
+- ONLY improve the current design, layout, responsiveness, spacing, and visual quality
+- Keep the project simple and editable
+- Maintain HTML/CSS/JS only
+- Do not add unnecessary files
+
+MAIN GOAL:
+Transform the existing website into a PREMIUM, MODERN, HIGH-CONVERSION business website that looks like a professional agency created it.
+
+STYLE DIRECTION:
+- Inspired by Apple, Stripe, Tesla, Linear
+- Modern dark luxury style
+- Strong contrast and depth
+- Premium spacing and typography
+- Smooth subtle animations
+- Professional business aesthetic
+
+DESIGN IMPROVEMENTS REQUIRED:
+
+1. VISUAL HIERARCHY
+- Improve spacing between sections
+- Add clear typography hierarchy
+- Make headlines larger and bolder
+- Improve readability
+
+2. COLOR & CONTRAST
+- Replace pure black backgrounds with premium dark tones
+- Use layered backgrounds
+- Add subtle gradients
+- Add accent colors (blue or gold)
+- Improve button visibility
+
+3. CARD & SECTION DESIGN
+- Add rounded corners
+- Add soft shadows
+- Add subtle borders
+- Create visual separation between sections
+
+4. PREMIUM EFFECTS
+- Add glow effects to CTA buttons
+- Add hover animations
+- Add smooth transitions
+- Add subtle blur/glassmorphism where appropriate
+
+5. RESPONSIVENESS
+- Ensure perfect mobile layout
+- Improve tablet responsiveness
+- Fix spacing on small screens
+
+6. UX IMPROVEMENTS
+- Improve call-to-action visibility
+- Improve button placement
+- Improve scrolling experience
+- Add sticky mobile CTA if appropriate
+
+7. PERFORMANCE
+- Keep code clean and lightweight
+- Avoid unnecessary complexity
+- Keep animations smooth and minimal
+
+IMPORTANT CODE RULES:
+- Keep the existing project structure
+- Modify existing files instead of creating many new ones
+- Maximum simplicity
+- Clean production-ready code
+- No React, no Next.js, no frameworks
+
+OUTPUT FORMAT:
+- First explain briefly what improvements you are making
+- Then output ONLY the UPDATED CODE for each modified file
+- Keep files minimal and organized
