@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alex Rivera — Premium Web Designer for Local Businesses</title>
+  <title>Studio — Premium Web Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -13,427 +13,215 @@
 
   <!-- NAV -->
   <nav class="nav" id="nav">
-    <div class="nav__inner container">
-      <a href="#home" class="nav__logo">ar<span class="dot">.</span></a>
-      <ul class="nav__links">
-        <li><a href="#portfolio">Work</a></li>
-        <li><a href="#why">Services</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-      </ul>
-      <a href="#cta" class="btn btn--primary nav__cta">Get Free Demo</a>
-      <button class="nav__burger" id="burger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">Studio<span>.</span></a>
+      <div class="nav__right">
+        <a href="#work" class="nav__link">Work</a>
+        <a href="#contact" class="btn-pill">Get Free Demo</a>
+      </div>
+      <button class="nav__burger" id="burger">
+        <span></span><span></span>
       </button>
     </div>
-    <div class="nav__mobile" id="mobileMenu">
-      <ul>
-        <li><a href="#portfolio" class="mobile-link">Work</a></li>
-        <li><a href="#why" class="mobile-link">Services</a></li>
-        <li><a href="#process" class="mobile-link">Process</a></li>
-        <li><a href="#reviews" class="mobile-link">Reviews</a></li>
-      </ul>
-      <a href="#cta" class="btn btn--primary mobile-link">Get Free Demo</a>
+    <div class="nav__drawer" id="drawer">
+      <a href="#work" class="drawer-link">Work</a>
+      <a href="#value" class="drawer-link">Services</a>
+      <a href="#contact" class="drawer-link">Contact</a>
     </div>
   </nav>
 
   <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero__bg">
-      <div class="hero__orb orb1"></div>
-      <div class="hero__orb orb2"></div>
-      <div class="hero__grid"></div>
-    </div>
-    <div class="container hero__inner">
-      <div class="hero__text reveal">
-        <div class="hero__pill">
-          <span class="pill-dot"></span>
-          Available for new projects · US-Based Designer
-        </div>
-        <h1 class="hero__headline">
-          Modern Websites<br />
-          That Bring More<br />
-          <span class="hero__highlight">Customers.</span>
-        </h1>
-        <p class="hero__sub">
-          Premium websites for local businesses — designed to increase trust, generate leads, and make your competition look outdated.
-        </p>
-        <div class="hero__actions">
-          <a href="#cta" class="btn btn--primary btn--lg">
-            Get Free Demo
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="#portfolio" class="btn btn--ghost btn--lg">View Projects</a>
-        </div>
-        <div class="hero__social-proof">
-          <div class="proof-avatars">
-            <div class="proof-av" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">JM</div>
-            <div class="proof-av" style="background:linear-gradient(135deg,#3b82f6,#06b6d4)">SR</div>
-            <div class="proof-av" style="background:linear-gradient(135deg,#10b981,#059669)">TK</div>
-          </div>
-          <p><strong>40+ happy clients</strong> across the US · ⭐⭐⭐⭐⭐</p>
-        </div>
+    <div class="hero__content">
+      <div class="hero__eyebrow reveal">Available for new projects</div>
+      <h1 class="hero__headline reveal">
+        Modern Websites<br />
+        That Make Businesses<br />
+        Look <em>Premium.</em>
+      </h1>
+      <p class="hero__sub reveal">
+        Minimal, modern websites designed to increase<br class="br-d" /> trust and conversions.
+      </p>
+      <div class="hero__btns reveal">
+        <a href="#work" class="btn-primary">View Work</a>
+        <a href="#contact" class="btn-ghost">Get Free Demo</a>
       </div>
-      <div class="hero__visual reveal" style="--delay:200ms">
-        <div class="device device--laptop">
-          <div class="device__screen">
-            <div class="mock-browser">
-              <div class="mock-browser__bar">
+    </div>
+    <div class="hero__scroll reveal">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- SHOWCASE — Apple TV style -->
+  <section class="showcase" id="work">
+    <div class="showcase__header reveal">
+      <p class="section-eyebrow">Selected Work</p>
+      <h2 class="showcase__title">Projects Built to Perform.</h2>
+    </div>
+    <div class="showcase__track-wrap">
+      <div class="showcase__track" id="track">
+
+        <div class="slide">
+          <div class="slide__screen screen--auto">
+            <div class="screen__chrome">
+              <div class="chrome__dots">
                 <span></span><span></span><span></span>
-                <div class="mock-url">mybusiness.com</div>
               </div>
-              <div class="mock-content">
-                <div class="mock-nav"></div>
-                <div class="mock-hero-block">
-                  <div class="mock-headline"></div>
-                  <div class="mock-sub"></div>
-                  <div class="mock-btn"></div>
+              <div class="chrome__url">autoshine.com</div>
+            </div>
+            <div class="screen__body">
+              <div class="sb-nav"></div>
+              <div class="sb-hero sb-hero--warm"></div>
+              <div class="sb-grid">
+                <div class="sb-card"></div>
+                <div class="sb-card"></div>
+                <div class="sb-card"></div>
+              </div>
+              <div class="sb-section">
+                <div class="sb-text-block">
+                  <div class="sb-line w80"></div>
+                  <div class="sb-line w60"></div>
+                  <div class="sb-line w40"></div>
                 </div>
-                <div class="mock-cards">
-                  <div class="mock-card"></div>
-                  <div class="mock-card"></div>
-                  <div class="mock-card"></div>
+                <div class="sb-img-block"></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide__meta">
+            <span class="slide__num">01</span>
+            <h3 class="slide__name">Auto Detailing</h3>
+            <p class="slide__desc">Booking-focused site generating 60+ reservations/month</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="slide__screen screen--dental">
+            <div class="screen__chrome">
+              <div class="chrome__dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="chrome__url">brightsmiledental.com</div>
+            </div>
+            <div class="screen__body">
+              <div class="sb-nav"></div>
+              <div class="sb-hero sb-hero--cool"></div>
+              <div class="sb-grid">
+                <div class="sb-card"></div>
+                <div class="sb-card"></div>
+                <div class="sb-card"></div>
+              </div>
+              <div class="sb-section">
+                <div class="sb-img-block"></div>
+                <div class="sb-text-block">
+                  <div class="sb-line w70"></div>
+                  <div class="sb-line w55"></div>
+                  <div class="sb-line w45"></div>
                 </div>
               </div>
             </div>
           </div>
-          <div class="device__base"></div>
-          <div class="device__stand"></div>
-        </div>
-        <div class="device device--phone">
-          <div class="device__screen phone-screen">
-            <div class="ph-status"></div>
-            <div class="ph-hero"></div>
-            <div class="ph-cards">
-              <div class="ph-card"></div>
-              <div class="ph-card"></div>
-            </div>
+          <div class="slide__meta">
+            <span class="slide__num">02</span>
+            <h3 class="slide__name">Dental Clinic</h3>
+            <p class="slide__desc">Trust-first design — online bookings up 65% in 60 days</p>
           </div>
         </div>
-        <div class="floating-badge badge-1 reveal" style="--delay:600ms">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Launched in 7 days</span>
-        </div>
-        <div class="floating-badge badge-2 reveal" style="--delay:800ms">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          <span>100 PageSpeed Score</span>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- TRUSTED BY -->
-  <section class="logos section-sm">
-    <div class="container">
-      <p class="logos__label reveal">Trusted by local businesses across the US</p>
-      <div class="logos__row reveal" style="--delay:100ms">
-        <span>AutoShine Detailing</span>
-        <span>Metro Plumbing Co.</span>
-        <span>Bright Smile Dental</span>
-        <span>Peak Roofing</span>
-        <span>Verde Landscaping</span>
-        <span>Iron Fitness Gym</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- PORTFOLIO -->
-  <section class="portfolio section" id="portfolio">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-label">Selected Work</p>
-        <h2 class="section-title">Projects That Perform</h2>
-        <p class="section-sub">Real websites for real businesses — each built to convert visitors into paying customers.</p>
-      </div>
-      <div class="portfolio__grid">
-
-        <div class="project-card reveal" style="--delay:0ms">
-          <div class="project-card__preview preview--auto">
-            <div class="preview-ui">
-              <div class="pui-bar"><span></span><span></span><span></span></div>
-              <div class="pui-hero pui-hero--orange"></div>
-              <div class="pui-row">
-                <div class="pui-card"></div>
-                <div class="pui-card"></div>
-                <div class="pui-card"></div>
+        <div class="slide">
+          <div class="slide__screen screen--plumb">
+            <div class="screen__chrome">
+              <div class="chrome__dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="chrome__url">metroplumbing.com</div>
+            </div>
+            <div class="screen__body">
+              <div class="sb-nav"></div>
+              <div class="sb-hero sb-hero--blue"></div>
+              <div class="sb-grid">
+                <div class="sb-card"></div>
+                <div class="sb-card"></div>
+                <div class="sb-card"></div>
+              </div>
+              <div class="sb-section">
+                <div class="sb-text-block">
+                  <div class="sb-line w75"></div>
+                  <div class="sb-line w58"></div>
+                  <div class="sb-line w42"></div>
+                </div>
+                <div class="sb-img-block"></div>
               </div>
             </div>
-            <div class="project-card__overlay">
-              <a href="#cta" class="btn btn--primary">View Project</a>
-            </div>
           </div>
-          <div class="project-card__info">
-            <div class="project-tag">Auto Detailing</div>
-            <h3>AutoShine Detailing</h3>
-            <p>Premium booking-focused website with online scheduling, service packages, and before/after gallery — generating 60+ bookings/month.</p>
-          </div>
-        </div>
-
-        <div class="project-card reveal" style="--delay:150ms">
-          <div class="project-card__preview preview--plumb">
-            <div class="preview-ui">
-              <div class="pui-bar"><span></span><span></span><span></span></div>
-              <div class="pui-hero pui-hero--blue"></div>
-              <div class="pui-row">
-                <div class="pui-card"></div>
-                <div class="pui-card"></div>
-                <div class="pui-card"></div>
-              </div>
-            </div>
-            <div class="project-card__overlay">
-              <a href="#cta" class="btn btn--primary">View Project</a>
-            </div>
-          </div>
-          <div class="project-card__info">
-            <div class="project-tag">Home Services</div>
-            <h3>Metro Plumbing Co.</h3>
-            <p>Trust-first design with emergency CTA, Google Reviews integration, and service area map — doubled their inbound calls in 90 days.</p>
-          </div>
-        </div>
-
-        <div class="project-card reveal" style="--delay:300ms">
-          <div class="project-card__preview preview--dental">
-            <div class="preview-ui">
-              <div class="pui-bar"><span></span><span></span><span></span></div>
-              <div class="pui-hero pui-hero--teal"></div>
-              <div class="pui-row">
-                <div class="pui-card"></div>
-                <div class="pui-card"></div>
-                <div class="pui-card"></div>
-              </div>
-            </div>
-            <div class="project-card__overlay">
-              <a href="#cta" class="btn btn--primary">View Project</a>
-            </div>
-          </div>
-          <div class="project-card__info">
-            <div class="project-tag">Healthcare</div>
-            <h3>Bright Smile Dental</h3>
-            <p>Calming, professional design with online appointment booking, patient FAQ, and insurance info — reduced front desk calls by 40%.</p>
+          <div class="slide__meta">
+            <span class="slide__num">03</span>
+            <h3 class="slide__name">Plumbing Company</h3>
+            <p class="slide__desc">Emergency CTA + reviews — doubled inbound calls in 90 days</p>
           </div>
         </div>
 
       </div>
     </div>
+
+    <div class="showcase__nav">
+      <button class="snav-btn" id="prevBtn" aria-label="Previous">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="snav-dots" id="snavDots">
+        <button class="dot active" data-i="0"></button>
+        <button class="dot" data-i="1"></button>
+        <button class="dot" data-i="2"></button>
+      </div>
+      <button class="snav-btn" id="nextBtn" aria-label="Next">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
   </section>
 
-  <!-- WHY WORK WITH ME -->
-  <section class="why section" id="why">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-label">What You Get</p>
-        <h2 class="section-title">Not Just a Website.<br />A Business Asset.</h2>
-        <p class="section-sub">Everything local businesses need to look credible online and turn visitors into customers — nothing they don't.</p>
+  <!-- VALUE -->
+  <section class="value" id="value">
+    <div class="value__header reveal">
+      <p class="section-eyebrow">What You Get</p>
+      <h2 class="value__title">Every site I build<br />does three things.</h2>
+    </div>
+    <div class="value__cards">
+      <div class="v-card reveal" style="--d:0ms">
+        <div class="v-card__num">01</div>
+        <h3 class="v-card__title">Mobile<br />Optimized</h3>
+        <p class="v-card__text">80% of your customers browse on their phone. Every pixel is crafted to be flawless on any screen, from iPhone to desktop.</p>
       </div>
-      <div class="why__grid">
-        <div class="why-card reveal" style="--delay:0ms">
-          <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <h3>Premium UI/UX</h3>
-          <p>Designs inspired by Apple and Stripe — modern, clean, and built to make your business look like the obvious choice.</p>
-        </div>
-        <div class="why-card reveal" style="--delay:100ms">
-          <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-          </div>
-          <h3>Mobile Optimized</h3>
-          <p>80% of your customers will visit from their phone. Every site I build is flawless on every screen size — from iPhone to iPad.</p>
-        </div>
-        <div class="why-card reveal" style="--delay:200ms">
-          <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          </div>
-          <h3>7-Day Delivery</h3>
-          <p>No 3-month agency timelines. Most projects go from concept to live website in under 7 business days — without cutting corners.</p>
-        </div>
-        <div class="why-card reveal" style="--delay:300ms">
-          <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-          </div>
-          <h3>Conversion Focused</h3>
-          <p>Every button, headline, and layout decision is made with one goal: turning visitors into leads, calls, and bookings for your business.</p>
-        </div>
-        <div class="why-card reveal" style="--delay:400ms">
-          <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <h3>Local SEO Ready</h3>
-          <p>Built with proper structure so your business shows up on Google when local customers search for services you offer.</p>
-        </div>
-        <div class="why-card reveal" style="--delay:500ms">
-          <div class="why-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          </div>
-          <h3>Ongoing Support</h3>
-          <p>I don't disappear after launch. Text me anytime for updates, changes, or questions — I'm your long-term design partner.</p>
-        </div>
+      <div class="v-card reveal" style="--d:120ms">
+        <div class="v-card__num">02</div>
+        <h3 class="v-card__title">Fast<br />Delivery</h3>
+        <p class="v-card__text">Most projects go from concept to live in under 7 days. No agency timelines, no waiting months to see results.</p>
+      </div>
+      <div class="v-card reveal" style="--d:240ms">
+        <div class="v-card__num">03</div>
+        <h3 class="v-card__title">Built To<br />Convert</h3>
+        <p class="v-card__text">Every headline, button, and layout decision is made with one goal — turning visitors into leads, calls, and bookings.</p>
       </div>
     </div>
   </section>
 
-  <!-- PROCESS -->
-  <section class="process section" id="process">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-label">How It Works</p>
-        <h2 class="section-title">Simple. Fast. Done Right.</h2>
-        <p class="section-sub">From first message to live website — here's exactly what working with me looks like.</p>
-      </div>
-      <div class="process__steps">
-        <div class="process-step reveal" style="--delay:0ms">
-          <div class="step-num">01</div>
-          <div class="step-connector"></div>
-          <div class="step-body">
-            <h3>Free Demo Concept</h3>
-            <p>Tell me about your business and I'll create a free design mockup of your homepage — no commitment, no credit card. Just a real preview of what your site could look like.</p>
-          </div>
-        </div>
-        <div class="process-step reveal" style="--delay:150ms">
-          <div class="step-num">02</div>
-          <div class="step-connector"></div>
-          <div class="step-body">
-            <h3>Revisions & Refinements</h3>
-            <p>Once you approve the direction, I build out the full site and walk you through every page. We refine together until it's exactly right — unlimited revisions included.</p>
-          </div>
-        </div>
-        <div class="process-step reveal" style="--delay:300ms">
-          <div class="step-num">03</div>
-          <div class="step-connector last"></div>
-          <div class="step-body">
-            <h3>Launch & Support</h3>
-            <p>Your site goes live with domain setup, hosting, and a Google Analytics dashboard. Then I hand you everything — and stay available for questions, updates, and growth.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="reviews section" id="reviews">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-label">Testimonials</p>
-        <h2 class="section-title">Real Results, Real People</h2>
-      </div>
-      <div class="reviews__grid">
-        <div class="review-card reveal" style="--delay:0ms">
-          <div class="review-card__stars">★★★★★</div>
-          <p class="review-card__quote">"Alex built our auto detailing website in under a week and it looks better than any competitor in our city. Within the first month we were getting 20+ online booking requests we never would have gotten before."</p>
-          <div class="review-card__author">
-            <div class="r-avatar" style="background:linear-gradient(135deg,#f97316,#ea580c)">JM</div>
-            <div>
-              <strong>Jake M.</strong>
-              <span>Owner, AutoShine Detailing · Tampa, FL</span>
-            </div>
-          </div>
-        </div>
-        <div class="review-card review-card--featured reveal" style="--delay:150ms">
-          <div class="review-card__stars">★★★★★</div>
-          <p class="review-card__quote">"I was skeptical at first, but Alex sent me a free mockup that blew me away. The final site looks like something a Fortune 500 company would have. Our calls doubled in 90 days. Absolutely worth it."</p>
-          <div class="review-card__author">
-            <div class="r-avatar" style="background:linear-gradient(135deg,#6366f1,#4f46e5)">SR</div>
-            <div>
-              <strong>Sandra R.</strong>
-              <span>Owner, Metro Plumbing · Denver, CO</span>
-            </div>
-          </div>
-        </div>
-        <div class="review-card reveal" style="--delay:300ms">
-          <div class="review-card__stars">★★★★★</div>
-          <p class="review-card__quote">"Our old website was embarrassing. Alex completely transformed our online presence — patients actually compliment us on how professional our website looks. Online bookings went up 65% in two months."</p>
-          <div class="review-card__author">
-            <div class="r-avatar" style="background:linear-gradient(135deg,#0ea5e9,#0284c7)">TK</div>
-            <div>
-              <strong>Dr. T. Kim</strong>
-              <span>Owner, Bright Smile Dental · Seattle, WA</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="cta-section section" id="cta">
-    <div class="container cta-section__inner">
-      <div class="cta-section__glow"></div>
-      <div class="reveal">
-        <p class="section-label">Let's Work Together</p>
-        <h2 class="cta-section__title">Ready To Upgrade<br />Your Online Presence?</h2>
-        <p class="cta-section__sub">I'll build you a free demo of your homepage — no obligation, no payment. Just send me a message and see what your business could look like online.</p>
-        <div class="cta-section__form" id="ctaForm">
-          <input type="text" id="ctaName" placeholder="Your name" />
-          <input type="text" id="ctaBusiness" placeholder="Business type (e.g. plumber, gym)" />
-          <input type="email" id="ctaEmail" placeholder="Your email address" />
-          <button class="btn btn--primary btn--lg" id="ctaSubmit">
-            Get My Free Demo
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </button>
-          <div class="cta-form__success" id="ctaSuccess">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Done! I'll send your free demo within 24 hours.
-          </div>
-        </div>
-        <p class="cta-section__note">100% free · No credit card · No commitment · Reply within 24hrs</p>
-      </div>
+  <!-- CTA -->
+  <section class="cta-final" id="contact">
+    <div class="cta-final__inner reveal">
+      <p class="section-eyebrow">Let's Work Together</p>
+      <h2 class="cta-final__title">Need a Modern<br />Website?</h2>
+      <p class="cta-final__sub">I'll send you a free homepage concept within 24 hours. No commitment required.</p>
+      <a href="mailto:hello@studio.design" class="btn-primary btn-primary--lg">Contact Me</a>
+      <p class="cta-final__note">hello@studio.design · Reply within 24 hours</p>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <a href="#home" class="nav__logo">ar<span class="dot">.</span></a>
-        <p>Premium web design for local businesses across the United States.</p>
-      </div>
-      <div class="footer__contact">
-        <h4>Get In Touch</h4>
-        <ul>
-          <li>
-            <a href="mailto:hello@alexrivera.design">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              hello@alexrivera.design
-            </a>
-          </li>
-          <li>
-            <a href="https://t.me/alexrivera" target="_blank">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 3L3 10.5l6.75 2.25L21 3zM3 10.5l6.75 2.25 2.25 6.75L21 3"/></svg>
-              @alexrivera
-            </a>
-          </li>
-          <li>
-            <a href="https://instagram.com/alexrivera.design" target="_blank">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-              @alexrivera.design
-            </a>
-          </li>
-        </ul>
-      </div>
-      <div class="footer__links">
-        <h4>Navigate</h4>
-        <ul>
-          <li><a href="#portfolio">Work</a></li>
-          <li><a href="#why">Services</a></li>
-          <li><a href="#process">Process</a></li>
-          <li><a href="#reviews">Reviews</a></li>
-          <li><a href="#cta">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer__bottom container">
-      <p>© 2026 Alex Rivera · All rights reserved</p>
-      <p>Designed &amp; built by Alex Rivera</p>
+    <div class="footer__inner">
+      <span class="nav__logo">Studio<span>.</span></span>
+      <p>© 2026 Studio. All rights reserved.</p>
     </div>
   </footer>
-
-  <!-- STICKY MOBILE CTA -->
-  <div class="sticky-cta" id="stickyCta">
-    <a href="#cta" class="btn btn--primary btn--full">
-      Get Free Demo
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-  </div>
 
   <script src="script.js"></script>
 </body>

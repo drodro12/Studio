@@ -1,25 +1,24 @@
 /* =============================================
-   NAV — scroll state & mobile menu
+   NAV — scroll state & mobile drawer
    ============================================= */
-const nav        = document.getElementById('nav');
-const burger     = document.getElementById('burger');
-const mobileMenu = document.getElementById('mobileMenu');
+const nav    = document.getElementById('nav');
+const burger = document.getElementById('burger');
+const drawer = document.getElementById('drawer');
 
 window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 20);
-  handleStickyCta();
+  nav.classList.toggle('scrolled', window.scrollY > 40);
 }, { passive: true });
 
 burger.addEventListener('click', () => {
   burger.classList.toggle('open');
-  mobileMenu.classList.toggle('open');
-  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+  drawer.classList.toggle('open');
+  document.body.style.overflow = drawer.classList.contains('open') ? 'hidden' : '';
 });
 
-document.querySelectorAll('.mobile-link').forEach(link => {
+drawer.querySelectorAll('.drawer-link').forEach(link => {
   link.addEventListener('click', () => {
     burger.classList.remove('open');
-    mobileMenu.classList.remove('open');
+    drawer.classList.remove('open');
     document.body.style.overflow = '';
   });
 });
@@ -27,168 +26,158 @@ document.querySelectorAll('.mobile-link').forEach(link => {
 /* =============================================
    SMOOTH SCROLL
    ============================================= */
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function (e) {
     const id = this.getAttribute('href');
     if (id === '#') return;
-    const target = document.querySelector(id);
-    if (!target) return;
+    const el = document.querySelector(id);
+    if (!el) return;
     e.preventDefault();
-    const navH = parseInt(
-      getComputedStyle(document.documentElement).getPropertyValue('--nav-h')
-    ) || 72;
-    const top = target.getBoundingClientRect().top + window.scrollY - navH;
-    window.scrollTo({ top, behavior: 'smooth' });
+    const navH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 68;
+    window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - navH, behavior: 'smooth' });
   });
 });
 
 /* =============================================
    REVEAL ON SCROLL
    ============================================= */
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      observer.unobserve(e.target);
     }
   });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
-document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 /* =============================================
-   STICKY CTA — hide near footer
+   SHOWCASE SLIDER
    ============================================= */
-const stickyCta = document.getElementById('stickyCta');
-const footer    = document.querySelector('.footer');
+const track    = document.getElementById('track');
+const prevBtn  = document.getElementById('prevBtn');
+const nextBtn  = document.getElementById('nextBtn');
+const dots     = document.querySelectorAll('.dot');
+const slides   = document.querySelectorAll('.slide');
+const total    = slides.length;
+let current    = 0;
+let isDragging = false;
+let startX     = 0;
+let scrollStart = 0;
 
-function handleStickyCta() {
-  if (!stickyCta) return;
-  const footerTop   = footer ? footer.getBoundingClientRect().top : Infinity;
-  const nearBottom  = footerTop < window.innerHeight + 80;
-  const pastHero    = window.scrollY > 400;
-  stickyCta.style.opacity      = (!nearBottom && pastHero) ? '1' : '0';
-  stickyCta.style.pointerEvents = (!nearBottom && pastHero) ? 'auto' : 'none';
+function getSlideWidth() {
+  const slide = slides[0];
+  const gap   = 24;
+  return slide.offsetWidth + gap;
 }
-handleStickyCta();
 
-/* =============================================
-   ACTIVE NAV LINK ON SCROLL
-   ============================================= */
-const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav__links a');
+function goTo(index) {
+  current = Math.max(0, Math.min(index, total - 1));
+  track.style.transform = `translateX(-${current * getSlideWidth()}px)`;
+  dots.forEach((d, i) => d.classList.toggle('active', i === current));
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === total - 1;
+}
 
-const sectionObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      navLinks.forEach(link => {
-        link.style.color = link.getAttribute('href') === '#' + entry.target.id
-          ? '#ffffff' : '';
-      });
-    }
-  });
-}, { rootMargin: '-40% 0px -55% 0px' });
+prevBtn.addEventListener('click', () => goTo(current - 1));
+nextBtn.addEventListener('click', () => goTo(current + 1));
+dots.forEach(d => d.addEventListener('click', () => goTo(+d.dataset.i)));
 
-sections.forEach(s => sectionObserver.observe(s));
+/* Keyboard */
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') goTo(current + 1);
+  if (e.key === 'ArrowLeft')  goTo(current - 1);
+});
 
-/* =============================================
-   HERO DEVICE — subtle float animation
-   ============================================= */
-const laptopScreen = document.querySelector('.device--laptop');
-if (laptopScreen) {
-  let tick = 0;
-  function floatDevice() {
-    tick += 0.01;
-    const y = Math.sin(tick) * 6;
-    laptopScreen.style.transform = `translateY(${y}px)`;
-    requestAnimationFrame(floatDevice);
+/* Drag to scroll */
+const wrap = document.querySelector('.showcase__track-wrap');
+
+wrap.addEventListener('mousedown', e => {
+  isDragging = true;
+  startX     = e.clientX;
+  scrollStart = current;
+  wrap.style.cursor = 'grabbing';
+});
+window.addEventListener('mousemove', e => {
+  if (!isDragging) return;
+  const dx = e.clientX - startX;
+  if (Math.abs(dx) > 60) {
+    isDragging = false;
+    wrap.style.cursor = 'grab';
+    goTo(dx < 0 ? scrollStart + 1 : scrollStart - 1);
   }
-  floatDevice();
-}
-
-/* =============================================
-   CTA FORM — validation & submit
-   ============================================= */
-const ctaSubmit  = document.getElementById('ctaSubmit');
-const ctaSuccess = document.getElementById('ctaSuccess');
-
-if (ctaSubmit) {
-  ctaSubmit.addEventListener('click', function () {
-    const name     = document.getElementById('ctaName');
-    const business = document.getElementById('ctaBusiness');
-    const email    = document.getElementById('ctaEmail');
-
-    clearCtaErrors();
-
-    let valid = true;
-
-    if (!name.value.trim()) { highlightError(name); valid = false; }
-    if (!business.value.trim()) { highlightError(business); valid = false; }
-    if (!email.value.trim() || !validEmail(email.value)) { highlightError(email); valid = false; }
-
-    if (!valid) return;
-
-    ctaSubmit.textContent = 'Sending…';
-    ctaSubmit.disabled = true;
-
-    setTimeout(() => {
-      name.value = '';
-      business.value = '';
-      email.value = '';
-      ctaSubmit.innerHTML = 'Get My Free Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:17px;height:17px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
-      ctaSubmit.disabled = false;
-      if (ctaSuccess) {
-        ctaSuccess.classList.add('visible');
-        setTimeout(() => ctaSuccess.classList.remove('visible'), 6000);
-      }
-    }, 1400);
-  });
-}
-
-function validEmail(val) {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
-}
-
-function highlightError(input) {
-  input.style.borderColor = '#f87171';
-  input.style.boxShadow   = '0 0 0 3px rgba(248,113,113,0.12)';
-  input.addEventListener('input', () => {
-    input.style.borderColor = '';
-    input.style.boxShadow   = '';
-  }, { once: true });
-}
-
-function clearCtaErrors() {
-  ['ctaName','ctaBusiness','ctaEmail'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) { el.style.borderColor = ''; el.style.boxShadow = ''; }
-  });
-}
-
-/* =============================================
-   PROCESS STEP — hover accent
-   ============================================= */
-document.querySelectorAll('.process-step').forEach((step, i) => {
-  step.addEventListener('mouseenter', () => {
-    step.querySelector('.step-num').style.background = 'var(--blue)';
-    step.querySelector('.step-num').style.color      = '#fff';
-  });
-  step.addEventListener('mouseleave', () => {
-    step.querySelector('.step-num').style.background = '';
-    step.querySelector('.step-num').style.color      = '';
-  });
+});
+window.addEventListener('mouseup', () => {
+  isDragging = false;
+  wrap.style.cursor = 'grab';
 });
 
+/* Touch */
+let touchStartX = 0;
+wrap.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+wrap.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  if (Math.abs(dx) > 50) goTo(dx < 0 ? current + 1 : current - 1);
+});
+
+/* Auto-play */
+let autoPlay = setInterval(() => goTo(current < total - 1 ? current + 1 : 0), 5000);
+wrap.addEventListener('mouseenter', () => clearInterval(autoPlay));
+wrap.addEventListener('mouseleave', () => {
+  autoPlay = setInterval(() => goTo(current < total - 1 ? current + 1 : 0), 5000);
+});
+
+/* Resize recalculate */
+window.addEventListener('resize', () => goTo(current), { passive: true });
+
+/* Init */
+goTo(0);
+
 /* =============================================
-   WHY CARD — top accent line on hover (CSS handles it)
-   Keyboard accessibility — enter triggers link
+   HERO HEADLINE — staggered word reveal
    ============================================= */
-document.querySelectorAll('.project-card').forEach(card => {
-  card.setAttribute('tabindex', '0');
-  card.addEventListener('keydown', e => {
-    if (e.key === 'Enter') {
-      const link = card.querySelector('a');
-      if (link) link.click();
+function wrapWords(el) {
+  if (!el) return;
+  const html = el.innerHTML;
+  const parts = html.split(/(<[^>]+>|&[^;]+;)/g);
+  let out = '';
+  parts.forEach(part => {
+    if (part.startsWith('<') || part.startsWith('&')) {
+      out += part;
+    } else {
+      out += part.split(/\s+/).filter(Boolean).map((w, i) =>
+        `<span class="word-wrap"><span class="word" style="transition-delay:${i * 60}ms">${w}</span></span>`
+      ).join(' ');
     }
   });
-});
+  el.innerHTML = out;
+}
+
+const headline = document.querySelector('.hero__headline');
+wrapWords(headline);
+
+const headlineObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.word').forEach(w => w.classList.add('word-in'));
+      headlineObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+if (headline) headlineObserver.observe(headline);
+
+/* Word styles injected once */
+const wordStyle = document.createElement('style');
+wordStyle.textContent = `
+  .word-wrap { display: inline-block; overflow: hidden; vertical-align: bottom; }
+  .word {
+    display: inline-block;
+    transform: translateY(110%);
+    opacity: 0;
+    transition: transform 0.8s cubic-bezier(0.16,1,0.3,1), opacity 0.8s ease;
+  }
+  .word-in { transform: translateY(0); opacity: 1; }
+`;
+document.head.appendChild(wordStyle);
