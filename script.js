@@ -1,13 +1,13 @@
 /* =============================================
-   NAVIGATION — scroll state & mobile menu
+   NAV — scroll state & mobile menu
    ============================================= */
-const nav      = document.getElementById('nav');
-const burger   = document.getElementById('burger');
+const nav        = document.getElementById('nav');
+const burger     = document.getElementById('burger');
 const mobileMenu = document.getElementById('mobileMenu');
 
 window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 20);
-  toggleStickyCta();
+  handleStickyCta();
 }, { passive: true });
 
 burger.addEventListener('click', () => {
@@ -25,22 +25,25 @@ document.querySelectorAll('.mobile-link').forEach(link => {
 });
 
 /* =============================================
-   SMOOTH SCROLL (anchor links)
+   SMOOTH SCROLL
    ============================================= */
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
-    const target = document.querySelector(this.getAttribute('href'));
+    const id = this.getAttribute('href');
+    if (id === '#') return;
+    const target = document.querySelector(id);
     if (!target) return;
     e.preventDefault();
-    const offset = parseInt(getComputedStyle(document.documentElement)
-      .getPropertyValue('--nav-h')) || 72;
-    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+    const navH = parseInt(
+      getComputedStyle(document.documentElement).getPropertyValue('--nav-h')
+    ) || 72;
+    const top = target.getBoundingClientRect().top + window.scrollY - navH;
     window.scrollTo({ top, behavior: 'smooth' });
   });
 });
 
 /* =============================================
-   REVEAL ON SCROLL (IntersectionObserver)
+   REVEAL ON SCROLL
    ============================================= */
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
@@ -49,128 +52,59 @@ const revealObserver = new IntersectionObserver((entries) => {
       revealObserver.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 /* =============================================
-   STICKY CTA (mobile — hide near footer)
+   STICKY CTA — hide near footer
    ============================================= */
 const stickyCta = document.getElementById('stickyCta');
 const footer    = document.querySelector('.footer');
 
-function toggleStickyCta() {
+function handleStickyCta() {
   if (!stickyCta) return;
   const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
-  const nearBottom = footerTop < window.innerHeight + 100;
-  stickyCta.style.opacity   = nearBottom ? '0' : '1';
+  const nearBottom = footerTop < window.innerHeight + 80;
+  stickyCta.style.opacity      = nearBottom ? '0' : '1';
   stickyCta.style.pointerEvents = nearBottom ? 'none' : 'auto';
 }
-toggleStickyCta();
+handleStickyCta();
 
 /* =============================================
-   CONTACT FORM — validation & submit
+   STAT COUNT-UP ANIMATION
    ============================================= */
-const form        = document.getElementById('contactForm');
-const formSuccess = document.getElementById('formSuccess');
-
-form.addEventListener('submit', function (e) {
-  e.preventDefault();
-
-  const name    = form.querySelector('#name');
-  const email   = form.querySelector('#email');
-  const message = form.querySelector('#message');
-
-  clearErrors();
-
-  let valid = true;
-
-  if (!name.value.trim()) {
-    showError(name, 'Please enter your name.');
-    valid = false;
-  }
-
-  if (!email.value.trim() || !isValidEmail(email.value)) {
-    showError(email, 'Please enter a valid email address.');
-    valid = false;
-  }
-
-  if (!message.value.trim() || message.value.trim().length < 10) {
-    showError(message, 'Please enter a message (at least 10 characters).');
-    valid = false;
-  }
-
-  if (!valid) return;
-
-  const btn = form.querySelector('button[type="submit"]');
-  btn.textContent = 'Sending…';
-  btn.disabled = true;
-
-  setTimeout(() => {
-    form.reset();
-    btn.textContent = 'Send Message';
-    btn.disabled = false;
-    formSuccess.classList.add('visible');
-    setTimeout(() => formSuccess.classList.remove('visible'), 5000);
-  }, 1200);
-});
-
-function isValidEmail(val) {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
-}
-
-function showError(input, msg) {
-  input.style.borderColor = '#f87171';
-  const err = document.createElement('span');
-  err.className = 'field-error';
-  err.textContent = msg;
-  err.style.cssText = 'font-size:0.78rem;color:#f87171;margin-top:4px;display:block;';
-  input.parentNode.appendChild(err);
-}
-
-function clearErrors() {
-  form.querySelectorAll('.field-error').forEach(el => el.remove());
-  form.querySelectorAll('input, textarea').forEach(el => {
-    el.style.borderColor = '';
-  });
-}
-
-/* =============================================
-   STAT NUMBER COUNT-UP ANIMATION
-   ============================================= */
-function animateCountUp(el) {
-  const raw   = el.textContent.trim();
-  const isPlus = raw.startsWith('+');
-  const pct    = raw.endsWith('%');
-  const num    = parseFloat(raw.replace(/[^0-9.]/g, ''));
-  if (isNaN(num)) return;
+function countUp(el) {
+  const raw     = el.textContent.trim();
+  const hasPlus = raw.includes('+');
+  const hasStar = raw.includes('★');
+  const hasK    = raw.toLowerCase().includes('k');
+  const num     = parseFloat(raw.replace(/[^0-9.]/g, ''));
+  if (isNaN(num) || hasStar) return;
 
   const duration = 1800;
   const start    = performance.now();
 
-  function update(now) {
+  requestAnimationFrame(function tick(now) {
     const progress = Math.min((now - start) / duration, 1);
     const eased    = 1 - Math.pow(1 - progress, 3);
     const current  = Math.round(eased * num);
-    el.textContent = (isPlus ? '+' : '') + current + (pct ? '%' : (raw.endsWith('+') ? '+' : ''));
-    if (progress < 1) requestAnimationFrame(update);
+    el.textContent = (hasPlus ? '' : '') + current + (hasK ? 'k+' : hasPlus ? '+' : '');
+    if (progress < 1) requestAnimationFrame(tick);
     else el.textContent = raw;
-  }
-  requestAnimationFrame(update);
+  });
 }
 
-const statObserver = new IntersectionObserver((entries) => {
+const countObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      animateCountUp(entry.target);
-      statObserver.unobserve(entry.target);
+      countUp(entry.target);
+      countObserver.unobserve(entry.target);
     }
   });
-}, { threshold: 0.6 });
+}, { threshold: 0.7 });
 
-document.querySelectorAll('.stat__num, .vc__val').forEach(el => {
-  statObserver.observe(el);
-});
+document.querySelectorAll('.trust-item strong').forEach(el => countObserver.observe(el));
 
 /* =============================================
    ACTIVE NAV LINK ON SCROLL
@@ -182,12 +116,81 @@ const sectionObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       navLinks.forEach(link => {
-        link.style.color = link.getAttribute('href') === '#' + entry.target.id
-          ? '#ffffff'
-          : '';
+        const isActive = link.getAttribute('href') === '#' + entry.target.id;
+        link.style.color = isActive ? '#ffffff' : '';
       });
     }
   });
 }, { rootMargin: '-40% 0px -55% 0px' });
 
 sections.forEach(s => sectionObserver.observe(s));
+
+/* =============================================
+   CONTACT FORM — validation & submit
+   ============================================= */
+const form        = document.getElementById('contactForm');
+const formSuccess = document.getElementById('formSuccess');
+
+if (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearErrors();
+
+    const fname   = form.querySelector('#fname');
+    const lname   = form.querySelector('#lname');
+    const email   = form.querySelector('#email');
+    const phone   = form.querySelector('#phone');
+    const service = form.querySelector('#service');
+
+    let valid = true;
+
+    if (!fname.value.trim()) { showError(fname, 'First name is required.'); valid = false; }
+    if (!lname.value.trim()) { showError(lname, 'Last name is required.'); valid = false; }
+    if (!email.value.trim() || !validEmail(email.value)) { showError(email, 'Enter a valid email address.'); valid = false; }
+    if (!phone.value.trim()) { showError(phone, 'Phone number is required.'); valid = false; }
+    if (!service.value) { showError(service, 'Please select a service.'); valid = false; }
+
+    if (!valid) return;
+
+    const btn = form.querySelector('button[type="submit"]');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+
+    setTimeout(() => {
+      form.reset();
+      btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:18px;height:18px"><path d="M5 12h14M12 5l7 7-7 7"/></svg> Request My Free Estimate';
+      btn.disabled = false;
+      formSuccess.classList.add('visible');
+      setTimeout(() => formSuccess.classList.remove('visible'), 6000);
+    }, 1400);
+  });
+}
+
+function validEmail(val) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+}
+
+function showError(input, msg) {
+  input.style.borderColor = '#f87171';
+  const err = document.createElement('span');
+  err.className = 'field-error';
+  err.textContent = msg;
+  err.style.cssText = 'font-size:0.76rem;color:#f87171;margin-top:4px;display:block;';
+  input.parentNode.appendChild(err);
+}
+
+function clearErrors() {
+  form.querySelectorAll('.field-error').forEach(el => el.remove());
+  form.querySelectorAll('input, textarea, select').forEach(el => {
+    el.style.borderColor = '';
+  });
+}
+
+/* =============================================
+   SERVICE CARD IMAGE PATTERNS (CSS grid lines)
+   ============================================= */
+document.querySelectorAll('.service-card__img').forEach(el => {
+  el.style.backgroundImage =
+    `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='none'/%3E%3Cpath d='M0 40 L20 0 L40 40' fill='rgba(255,255,255,0.04)' stroke='none'/%3E%3C/svg%3E"), ` +
+    getComputedStyle(el).backgroundImage;
+});
