@@ -41,16 +41,16 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 /* =============================================
    REVEAL ON SCROLL
    ============================================= */
-const observer = new IntersectionObserver(entries => {
+const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(e => {
     if (e.isIntersecting) {
       e.target.classList.add('in');
-      observer.unobserve(e.target);
+      revealObserver.unobserve(e.target);
     }
   });
 }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 /* =============================================
    SHOWCASE SLIDER
@@ -81,12 +81,6 @@ function goTo(index) {
 prevBtn.addEventListener('click', () => goTo(current - 1));
 nextBtn.addEventListener('click', () => goTo(current + 1));
 dots.forEach(d => d.addEventListener('click', () => goTo(+d.dataset.i)));
-
-document.addEventListener('keydown', e => {
-  if (document.getElementById('pmOverlay').classList.contains('open')) return;
-  if (e.key === 'ArrowRight') goTo(current + 1);
-  if (e.key === 'ArrowLeft')  goTo(current - 1);
-});
 
 const wrap = document.querySelector('.showcase__track-wrap');
 
@@ -126,6 +120,15 @@ wrap.addEventListener('mouseleave', () => {
 window.addEventListener('resize', () => goTo(current), { passive: true });
 goTo(0);
 
+/* Keyboard — showcase (blocked when modal open) */
+document.addEventListener('keydown', e => {
+  const modalOpen = document.getElementById('pmOverlay').classList.contains('open');
+  if (!modalOpen) {
+    if (e.key === 'ArrowRight') goTo(current + 1);
+    if (e.key === 'ArrowLeft')  goTo(current - 1);
+  }
+});
+
 /* =============================================
    HERO HEADLINE — staggered word reveal
    ============================================= */
@@ -146,6 +149,15 @@ function wrapWords(el) {
   el.innerHTML = out;
 }
 
+const wordStyle = document.createElement('style');
+wordStyle.textContent = `
+  .word-wrap { display: inline-block; overflow: hidden; vertical-align: bottom; }
+  .word { display: inline-block; transform: translateY(110%); opacity: 0;
+    transition: transform 0.8s cubic-bezier(0.16,1,0.3,1), opacity 0.8s ease; }
+  .word-in { transform: translateY(0); opacity: 1; }
+`;
+document.head.appendChild(wordStyle);
+
 const headline = document.querySelector('.hero__headline');
 wrapWords(headline);
 
@@ -160,27 +172,14 @@ const headlineObserver = new IntersectionObserver(entries => {
 
 if (headline) headlineObserver.observe(headline);
 
-const wordStyle = document.createElement('style');
-wordStyle.textContent = `
-  .word-wrap { display: inline-block; overflow: hidden; vertical-align: bottom; }
-  .word {
-    display: inline-block;
-    transform: translateY(110%);
-    opacity: 0;
-    transition: transform 0.8s cubic-bezier(0.16,1,0.3,1), opacity 0.8s ease;
-  }
-  .word-in { transform: translateY(0); opacity: 1; }
-`;
-document.head.appendChild(wordStyle);
-
 /* =============================================
    PORTFOLIO MODAL
    ============================================= */
 const PROJECTS = {
   auto: {
-    eyebrow:  'Auto Detailing · Project 01',
-    title:    'AutoShine Detailing',
-    desc:     'A conversion-focused booking site for a premium mobile auto detailing company. Designed to build trust fast and drive online reservations — with a clear service menu, before/after gallery, and a sticky booking CTA.',
+    eyebrow: 'Auto Detailing · Project 01',
+    title:   'AutoShine Detailing',
+    desc:    'A conversion-focused booking site for a premium mobile auto detailing company. Designed to build trust fast and drive online reservations — with a clear service menu, before/after gallery, and a sticky booking CTA.',
     stats: [
       { num: '60+', label: 'Reservations / month' },
       { num: '3×',  label: 'More leads vs old site' },
@@ -200,12 +199,12 @@ const PROJECTS = {
     ]
   },
   dental: {
-    eyebrow:  'Dental Clinic · Project 02',
-    title:    'BrightSmile Dental',
-    desc:     'A trust-first website for a growing dental practice. Soft, clinical color palette with clear service categories, patient testimonials, and an online appointment booking system that reduced no-shows by 40%.',
+    eyebrow: 'Dental Clinic · Project 02',
+    title:   'BrightSmile Dental',
+    desc:    'A trust-first website for a growing dental practice. Soft, clinical color palette with clear service categories, patient testimonials, and an online appointment booking system that reduced no-shows by 40%.',
     stats: [
-      { num: '65%', label: 'More online bookings' },
-      { num: '40%', label: 'Fewer no-shows' },
+      { num: '65%',  label: 'More online bookings' },
+      { num: '40%',  label: 'Fewer no-shows' },
       { num: '4.9★', label: 'Patient satisfaction' }
     ],
     features: [
@@ -222,13 +221,13 @@ const PROJECTS = {
     ]
   },
   plumb: {
-    eyebrow:  'Plumbing Co. · Project 03',
-    title:    'Metro Plumbing',
-    desc:     'An emergency-first website for a 24/7 plumbing company. Bold, high-contrast design with a prominent emergency call button, fast-load performance, and a review-driven trust section that doubled inbound calls.',
+    eyebrow: 'Plumbing Co. · Project 03',
+    title:   'Metro Plumbing',
+    desc:    'An emergency-first website for a 24/7 plumbing company. Bold, high-contrast design with a prominent emergency call button, fast-load performance, and a review-driven trust section that doubled inbound calls.',
     stats: [
-      { num: '2×',  label: 'More inbound calls' },
-      { num: '#1',  label: 'Google rank — local area' },
-      { num: '98',  label: 'PageSpeed score' }
+      { num: '2×', label: 'More inbound calls' },
+      { num: '#1', label: 'Google rank — local area' },
+      { num: '98', label: 'PageSpeed score' }
     ],
     features: [
       '24/7 emergency call button',
@@ -246,24 +245,22 @@ const PROJECTS = {
 };
 
 function buildLayout(frame) {
-  const nav   = `<div class="pm-f-nav"></div>`;
+  const fnav  = `<div class="pm-f-nav"></div>`;
   const hero  = `<div class="pm-f-hero ${frame.heroClass}"></div>`;
   const grid  = `<div class="pm-f-grid">
-    <div class="pm-f-block"></div>
-    <div class="pm-f-block"></div>
-    <div class="pm-f-block"></div>
+    <div class="pm-f-block"></div><div class="pm-f-block"></div><div class="pm-f-block"></div>
   </div>`;
   const lines = `<div class="pm-f-lines">
     <div class="pm-f-line" style="width:78%"></div>
     <div class="pm-f-line" style="width:60%"></div>
     <div class="pm-f-line" style="width:44%"></div>
   </div>`;
-  const img   = `<div class="pm-f-block pm-f-block--tall"></div>`;
-  const row2  = `<div class="pm-f-row"><div class="pm-f-block"></div><div class="pm-f-block"></div></div>`;
+  const img  = `<div class="pm-f-block pm-f-block--tall"></div>`;
+  const row2 = `<div class="pm-f-row"><div class="pm-f-block"></div><div class="pm-f-block"></div></div>`;
 
-  if (frame.layout === 'hero-grid-section') return nav + hero + grid + row2;
-  if (frame.layout === 'grid-text')         return nav + hero + `<div class="pm-f-row">${lines}${img}</div>` + grid;
-  return                                           nav + hero + `<div class="pm-f-row">${img}${lines}</div>` + row2;
+  if (frame.layout === 'hero-grid-section') return fnav + hero + grid + row2;
+  if (frame.layout === 'grid-text')         return fnav + hero + `<div class="pm-f-row">${lines}${img}</div>` + grid;
+  return                                           fnav + hero + `<div class="pm-f-row">${img}${lines}</div>` + row2;
 }
 
 function buildFrame(frame, url) {
@@ -281,17 +278,17 @@ function buildFrame(frame, url) {
 
 let gCurrent = 0;
 let gTotal   = 0;
-let pmPrevHandler, pmNextHandler;
+let pmPrevFn, pmNextFn;
 
 function openModal(key) {
-  const project  = PROJECTS[key];
+  const project = PROJECTS[key];
   if (!project) return;
 
-  const overlay  = document.getElementById('pmOverlay');
-  const pmTrack  = document.getElementById('pmTrack');
-  const pmDots   = document.getElementById('pmDots');
-  const pmPrev   = document.getElementById('pmPrev');
-  const pmNext   = document.getElementById('pmNext');
+  const overlay = document.getElementById('pmOverlay');
+  const pmTrack = document.getElementById('pmTrack');
+  const pmDots  = document.getElementById('pmDots');
+  const pmPrev  = document.getElementById('pmPrev');
+  const pmNext  = document.getElementById('pmNext');
 
   document.getElementById('pmEyebrow').textContent = project.eyebrow;
   document.getElementById('pmTitle').textContent   = project.title;
@@ -299,9 +296,9 @@ function openModal(key) {
 
   document.getElementById('pmStats').innerHTML = project.stats.map(s =>
     `<div class="pm-stat">
-       <div class="pm-stat__num">${s.num}</div>
-       <div class="pm-stat__label">${s.label}</div>
-     </div>`
+      <div class="pm-stat__num">${s.num}</div>
+      <div class="pm-stat__label">${s.label}</div>
+    </div>`
   ).join('');
 
   document.getElementById('pmTags').innerHTML = project.features.map(f =>
@@ -309,7 +306,7 @@ function openModal(key) {
   ).join('');
 
   pmTrack.innerHTML = '';
-  project.frames.forEach(frame => pmTrack.appendChild(buildFrame(frame, project.url)));
+  project.frames.forEach(f => pmTrack.appendChild(buildFrame(f, project.url)));
 
   gCurrent = 0;
   gTotal   = project.frames.length;
@@ -327,28 +324,27 @@ function openModal(key) {
     pmNext.disabled = gCurrent === gTotal - 1;
   }
 
-  if (pmPrevHandler) pmPrev.removeEventListener('click', pmPrevHandler);
-  if (pmNextHandler) pmNext.removeEventListener('click', pmNextHandler);
-  pmPrevHandler = () => gGoTo(gCurrent - 1);
-  pmNextHandler = () => gGoTo(gCurrent + 1);
-  pmPrev.addEventListener('click', pmPrevHandler);
-  pmNext.addEventListener('click', pmNextHandler);
+  if (pmPrevFn) pmPrev.removeEventListener('click', pmPrevFn);
+  if (pmNextFn) pmNext.removeEventListener('click', pmNextFn);
+  pmPrevFn = () => gGoTo(gCurrent - 1);
+  pmNextFn = () => gGoTo(gCurrent + 1);
+  pmPrev.addEventListener('click', pmPrevFn);
+  pmNext.addEventListener('click', pmNextFn);
 
   pmDots.querySelectorAll('.pm-dot').forEach(d => {
     d.addEventListener('click', () => gGoTo(+d.dataset.gi));
   });
 
-  /* Gallery touch swipe */
-  const trackWrap = document.querySelector('.pm-gallery__track-wrap');
-  let pmTouchX = 0;
-  trackWrap.addEventListener('touchstart', e => { pmTouchX = e.touches[0].clientX; }, { passive: true });
-  trackWrap.addEventListener('touchend', e => {
-    const dx = e.changedTouches[0].clientX - pmTouchX;
+  /* Touch swipe inside gallery */
+  const gWrap = document.querySelector('.pm-gallery__track-wrap');
+  let gTouchX = 0;
+  gWrap.addEventListener('touchstart', e => { gTouchX = e.touches[0].clientX; }, { passive: true, once: true });
+  gWrap.addEventListener('touchend',   e => {
+    const dx = e.changedTouches[0].clientX - gTouchX;
     if (Math.abs(dx) > 40) gGoTo(dx < 0 ? gCurrent + 1 : gCurrent - 1);
-  });
+  }, { once: true });
 
   gGoTo(0);
-
   document.body.style.overflow = 'hidden';
   overlay.classList.add('open');
 }
@@ -362,17 +358,13 @@ document.getElementById('pmClose').addEventListener('click', closeModal);
 document.getElementById('pmOverlay').addEventListener('click', e => {
   if (e.target === e.currentTarget) closeModal();
 });
+
 document.addEventListener('keydown', e => {
-  const open = document.getElementById('pmOverlay').classList.contains('open');
-  if (e.key === 'Escape' && open) { closeModal(); return; }
-  if (open && e.key === 'ArrowRight') {
-    const pmNext = document.getElementById('pmNext');
-    if (!pmNext.disabled) pmNext.click();
-  }
-  if (open && e.key === 'ArrowLeft') {
-    const pmPrev = document.getElementById('pmPrev');
-    if (!pmPrev.disabled) pmPrev.click();
-  }
+  const isOpen = document.getElementById('pmOverlay').classList.contains('open');
+  if (!isOpen) return;
+  if (e.key === 'Escape') { closeModal(); return; }
+  if (e.key === 'ArrowRight' && !document.getElementById('pmNext').disabled) document.getElementById('pmNext').click();
+  if (e.key === 'ArrowLeft'  && !document.getElementById('pmPrev').disabled) document.getElementById('pmPrev').click();
 });
 
 document.querySelectorAll('.slide__trigger').forEach(trigger => {
