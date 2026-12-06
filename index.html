@@ -1,311 +1,498 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studio — Premium Web Design</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Studio. — Diseño web a medida en Alicante y la Costa Blanca</title>
+  <meta name="description" content="Diseño y desarrollo de webs a medida para restaurantes, hoteles, inmobiliarias y negocios locales de Alicante y la Costa Blanca. Estudio independiente, trato directo." />
+  <meta name="theme-color" content="#efebe3" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Studio." />
+  <meta property="og:title" content="Studio. — Diseño web a medida en Alicante y la Costa Blanca" />
+  <meta property="og:description" content="Webs a medida para restaurantes, hoteles, inmobiliarias y negocios locales de la Costa Blanca." />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23151413'/%3E%3Ctext x='6' y='23' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='700' fill='%23efebe3'%3ES%3C/text%3E%3Crect x='21' y='19' width='4' height='4' fill='%23c4602f'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Studio.",
+    "description": "Diseño y desarrollo de webs a medida para negocios locales.",
+    "areaServed": ["Alicante", "Costa Blanca", "España"],
+    "knowsLanguage": ["es", "en"],
+    "serviceType": ["Diseño web a medida", "Rediseño web", "Landing pages", "Webs para restauración y hostelería", "Webs de presentación", "Desarrollo responsive"]
+  }
+  </script>
 </head>
 <body>
 
-  <!-- NAV -->
-  <nav class="nav" id="nav">
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
     <div class="nav__inner">
-      <a href="#" class="nav__logo">Studio<span>.</span></a>
-      <div class="nav__right">
-        <a href="#work" class="nav__link">Work</a>
-        <a href="#value" class="nav__link">Services</a>
-        <a href="#contact" class="btn-pill">Get Free Demo</a>
-      </div>
-      <button class="nav__burger" id="burger">
-        <span></span><span></span>
-      </button>
-    </div>
-    <div class="nav__drawer" id="drawer">
-      <a href="#work" class="drawer-link">Work</a>
-      <a href="#value" class="drawer-link">Services</a>
-      <a href="#contact" class="drawer-link">Contact</a>
-    </div>
-  </nav>
+      <a href="#top" class="wordmark" aria-label="Studio. — inicio" data-i18n-aria="aria.home">Studio<span>.</span></a>
 
-  <!-- STRIPE-STYLE GRADIENT BLOB -->
-  <div class="hero-blob" aria-hidden="true">
-    <svg viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <radialGradient id="g1" cx="60%" cy="30%" r="55%">
-          <stop offset="0%"   stop-color="#ff914d" stop-opacity="0.9"/>
-          <stop offset="40%"  stop-color="#ff5c87" stop-opacity="0.7"/>
-          <stop offset="100%" stop-color="#7c5cfc" stop-opacity="0"/>
-        </radialGradient>
-        <radialGradient id="g2" cx="30%" cy="70%" r="55%">
-          <stop offset="0%"   stop-color="#7c5cfc" stop-opacity="0.8"/>
-          <stop offset="50%"  stop-color="#5c87ff" stop-opacity="0.4"/>
-          <stop offset="100%" stop-color="#ff5c87" stop-opacity="0"/>
-        </radialGradient>
-        <radialGradient id="g3" cx="70%" cy="75%" r="40%">
-          <stop offset="0%"   stop-color="#ff7c5c" stop-opacity="0.6"/>
-          <stop offset="100%" stop-color="#ffb347" stop-opacity="0"/>
-        </radialGradient>
-        <filter id="blur">
-          <feGaussianBlur stdDeviation="28"/>
-        </filter>
-      </defs>
-      <g filter="url(#blur)">
-        <ellipse cx="500" cy="280" rx="340" ry="420" fill="url(#g1)"/>
-        <ellipse cx="300" cy="600" rx="300" ry="360" fill="url(#g2)"/>
-        <ellipse cx="580" cy="650" rx="240" ry="280" fill="url(#g3)"/>
-      </g>
-    </svg>
-  </div>
+      <nav class="nav__links" aria-label="Principal" data-i18n-aria="aria.mainnav">
+        <a href="#portfolio" data-i18n="nav.work">Portfolio</a>
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="hero__content">
-      <div class="hero__eyebrow reveal">Available for new projects</div>
-      <h1 class="hero__headline reveal">
-        Modern Websites<br />
-        That Make Businesses<br />
-        Look <em>Premium.</em>
-      </h1>
-      <p class="hero__sub reveal">
-        Minimal, modern websites designed to increase<br class="br-d" /> trust and conversions.
-      </p>
-      <div class="hero__btns reveal">
-        <a href="#work" class="btn-primary">View Work</a>
-        <a href="#contact" class="btn-ghost">Get Free Demo</a>
+      <div class="nav__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contacto" class="btn btn--ink nav__cta" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
+        <button type="button" class="nav__burger" id="burger" aria-label="Abrir menú" data-i18n-aria="aria.menu" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span>
+        </button>
       </div>
-      <div class="hero__clients reveal" style="--d:200ms">
-        <span class="hero__clients-label">Trusted by</span>
-        <div class="client-chips">
-          <span class="chip">Auto Detailing</span>
-          <span class="chip">Dental Clinics</span>
-          <span class="chip">Plumbing</span>
-          <span class="chip">Real Estate</span>
-          <span class="chip">Law Firms</span>
+    </div>
+
+    <div class="drawer" id="drawer">
+      <nav class="drawer__links" aria-label="Móvil" data-i18n-aria="aria.mobilenav">
+        <a href="#portfolio"><small>01</small><span data-i18n="nav.work">Portfolio</span></a>
+        <a href="#servicios"><small>02</small><span data-i18n="nav.services">Servicios</span></a>
+        <a href="#sobre-mi"><small>03</small><span data-i18n="nav.about">Sobre mí</span></a>
+        <a href="#proceso"><small>04</small><span data-i18n="nav.process">Proceso</span></a>
+        <a href="#contacto"><small>05</small><span data-i18n="nav.contact">Contacto</span></a>
+      </nav>
+      <div class="drawer__foot">
+        <a href="#contacto" class="btn btn--accent" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
+        <div class="lang lang--light" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
       </div>
     </div>
-    <div class="hero__scroll reveal">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
+  </header>
 
-  <!-- SHOWCASE — Apple TV style -->
-  <section class="showcase" id="work">
-    <div class="showcase__header reveal">
-      <p class="section-eyebrow">Selected Work</p>
-      <h2 class="showcase__title">Projects Built to Perform.</h2>
-    </div>
-    <div class="showcase__track-wrap">
-      <div class="showcase__track" id="track">
+  <main id="main">
 
-        <div class="slide" data-project="auto">
-          <div class="slide__screen screen--auto slide__trigger">
-            <div class="screen__chrome">
-              <div class="chrome__dots">
-                <span></span><span></span><span></span>
-              </div>
-              <div class="chrome__url">autoshine.com</div>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero__meta reveal">
+          <span data-i18n="hero.meta1">Diseño y desarrollo web</span>
+          <span data-i18n="hero.meta2">Alicante · Costa Blanca</span>
+          <span data-i18n="hero.meta3">Estudio independiente</span>
+        </div>
+
+        <h1 class="hero__title" id="heroTitle" data-i18n="hero.title">Tu negocio ya es bueno.<br /> Tu web debería <em>demostrarlo.</em></h1>
+
+        <div class="hero__row">
+          <div class="hero__intro reveal">
+            <p class="hero__lead" data-i18n="hero.lead">Diseño y desarrollo webs a medida para restaurantes, hoteles, inmobiliarias y negocios locales de Alicante y la Costa Blanca. Una sola persona responsable, desde la primera conversación hasta el lanzamiento.</p>
+            <div class="hero__actions">
+              <a href="#contacto" class="btn btn--accent" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
+              <a href="#portfolio" class="link-u" data-i18n="hero.seework">Ver proyectos</a>
             </div>
-            <div class="screen__body">
-              <div class="sb-nav"></div>
-              <div class="sb-hero sb-hero--warm"></div>
-              <div class="sb-grid">
-                <div class="sb-card"></div>
-                <div class="sb-card"></div>
-                <div class="sb-card"></div>
+          </div>
+
+          <figure class="plan reveal d2">
+            <div class="plan__sheet" aria-hidden="true">
+              <div class="plan__head">
+                <span data-i18n="plan.ref">Plano nº 01</span>
+                <span data-i18n="plan.scale">Móvil + escritorio</span>
               </div>
-              <div class="sb-section">
-                <div class="sb-text-block">
-                  <div class="sb-line w80"></div>
-                  <div class="sb-line w60"></div>
-                  <div class="sb-line w40"></div>
+              <div class="plan__page">
+                <div class="plan__block plan__block--nav"><i data-i18n="plan.b1">Navegación</i></div>
+                <div class="plan__block plan__block--hero"><i data-i18n="plan.b2">Qué ofreces y a quién</i></div>
+                <div class="plan__split">
+                  <div class="plan__block"><i data-i18n="plan.b3">Servicios</i></div>
+                  <div class="plan__block"><i data-i18n="plan.b4">Trabajo</i></div>
                 </div>
-                <div class="sb-img-block"></div>
+                <div class="plan__block plan__block--cta"><i data-i18n="plan.b5">Contacto</i></div>
+              </div>
+              <div class="plan__dim">
+                <span data-i18n="plan.goal">1 objetivo: que te contacten</span>
               </div>
             </div>
-          </div>
-          <div class="slide__meta">
-            <span class="slide__num">01</span>
-            <h3 class="slide__name">Auto Detailing</h3>
-            <p class="slide__desc">Booking-focused site generating 60+ reservations/month</p>
-          </div>
+            <figcaption data-i18n="plan.caption">Cada web empieza como un plano: estructura antes que decoración.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="work" id="portfolio" aria-labelledby="workTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">01</span>
+          <span class="sec-head__label" data-i18n="nav.work">Portfolio</span>
         </div>
 
-        <div class="slide" data-project="dental">
-          <div class="slide__screen screen--dental slide__trigger">
-            <div class="screen__chrome">
-              <div class="chrome__dots">
-                <span></span><span></span><span></span>
+        <div class="work__intro">
+          <h2 class="work__title reveal" id="workTitle" data-i18n="work.title">Proyectos <em>conceptuales</em></h2>
+          <p class="work__note reveal d1" data-i18n="work.note">Diseños de concepto creados para mostrar cómo abordaría la web de distintos tipos de negocio. No son encargos de clientes reales.</p>
+        </div>
+      </div>
+
+      <div class="work__stage">
+        <div class="work__track" id="track">
+
+          <article class="slide" data-project="rest">
+            <div class="screen screen--rest slide__trigger">
+              <div class="screen__bar"><i></i><i></i><i></i><span>concepto · casa brisa</span></div>
+              <div class="screen__body">
+                <div class="s-nav"><b>Casa Brisa</b><span>Carta</span><span>Reservas</span><span>Contacto</span></div>
+                <div class="s-hero">
+                  <div class="s-hero__text">
+                    <small>Cocina mediterránea · Dénia</small>
+                    <strong>Cocina de mercado frente al mar.</strong>
+                    <em class="s-btn">Reservar mesa</em>
+                  </div>
+                  <div class="s-photo s-photo--sea"></div>
+                </div>
+                <div class="s-row"><span>Arroces</span><span>Pescado del día</span><span>Postres de la casa</span></div>
               </div>
-              <div class="chrome__url">brightsmiledental.com</div>
             </div>
-            <div class="screen__body">
-              <div class="sb-nav"></div>
-              <div class="sb-hero sb-hero--cool"></div>
-              <div class="sb-grid">
-                <div class="sb-card"></div>
-                <div class="sb-card"></div>
-                <div class="sb-card"></div>
+            <div class="slide__meta">
+              <span class="slide__num">01</span>
+              <div>
+                <h3 class="slide__name">Casa Brisa</h3>
+                <p class="slide__sector" data-i18n="p.rest.sector">Restaurante · Concepto</p>
               </div>
-              <div class="sb-section">
-                <div class="sb-img-block"></div>
-                <div class="sb-text-block">
-                  <div class="sb-line w70"></div>
-                  <div class="sb-line w55"></div>
-                  <div class="sb-line w45"></div>
+              <button type="button" class="slide__open link-u" data-i18n="work.open">Ver proyecto</button>
+            </div>
+          </article>
+
+          <article class="slide" data-project="home">
+            <div class="screen screen--home slide__trigger">
+              <div class="screen__bar"><i></i><i></i><i></i><span>concepto · mirador</span></div>
+              <div class="screen__body">
+                <div class="s-nav"><b>Mirador</b><span>Viviendas</span><span>Vender</span><span>Contacto</span></div>
+                <div class="s-head">
+                  <strong>Viviendas con vistas en la Costa Blanca.</strong>
+                  <div class="s-search"><span>Zona</span><span>Tipo</span><span>Precio</span><em>Buscar</em></div>
+                </div>
+                <div class="s-cards">
+                  <div><div class="s-photo s-photo--villa"></div><span>Villa · Jávea</span><small>4 hab · 220 m²</small></div>
+                  <div><div class="s-photo s-photo--flat"></div><span>Ático · Altea</span><small>3 hab · 140 m²</small></div>
+                  <div><div class="s-photo s-photo--town"></div><span>Casa · Calpe</span><small>3 hab · 160 m²</small></div>
                 </div>
               </div>
             </div>
-          </div>
-          <div class="slide__meta">
-            <span class="slide__num">02</span>
-            <h3 class="slide__name">Dental Clinic</h3>
-            <p class="slide__desc">Trust-first design — online bookings up 65% in 60 days</p>
-          </div>
-        </div>
-
-        <div class="slide" data-project="plumb">
-          <div class="slide__screen screen--plumb slide__trigger">
-            <div class="screen__chrome">
-              <div class="chrome__dots">
-                <span></span><span></span><span></span>
+            <div class="slide__meta">
+              <span class="slide__num">02</span>
+              <div>
+                <h3 class="slide__name">Mirador</h3>
+                <p class="slide__sector" data-i18n="p.home.sector">Inmobiliaria · Concepto</p>
               </div>
-              <div class="chrome__url">metroplumbing.com</div>
+              <button type="button" class="slide__open link-u" data-i18n="work.open">Ver proyecto</button>
             </div>
-            <div class="screen__body">
-              <div class="sb-nav"></div>
-              <div class="sb-hero sb-hero--blue"></div>
-              <div class="sb-grid">
-                <div class="sb-card"></div>
-                <div class="sb-card"></div>
-                <div class="sb-card"></div>
-              </div>
-              <div class="sb-section">
-                <div class="sb-text-block">
-                  <div class="sb-line w75"></div>
-                  <div class="sb-line w58"></div>
-                  <div class="sb-line w42"></div>
+          </article>
+
+          <article class="slide" data-project="barb">
+            <div class="screen screen--barb slide__trigger">
+              <div class="screen__bar"><i></i><i></i><i></i><span>concepto · navaja</span></div>
+              <div class="screen__body">
+                <div class="s-nav"><b>Navaja</b><span>Servicios</span><span>Equipo</span><span>Cita</span></div>
+                <div class="s-split">
+                  <div>
+                    <small>Barbería · Alicante centro</small>
+                    <strong>Corte, barba y calma.</strong>
+                    <em class="s-btn">Pedir cita</em>
+                  </div>
+                  <ul class="s-list">
+                    <li><span>Corte clásico</span><span>30 min</span></li>
+                    <li><span>Arreglo de barba</span><span>20 min</span></li>
+                    <li><span>Afeitado a navaja</span><span>40 min</span></li>
+                    <li><span>Corte + barba</span><span>50 min</span></li>
+                  </ul>
                 </div>
-                <div class="sb-img-block"></div>
               </div>
             </div>
+            <div class="slide__meta">
+              <span class="slide__num">03</span>
+              <div>
+                <h3 class="slide__name">Navaja</h3>
+                <p class="slide__sector" data-i18n="p.barb.sector">Barbería · Concepto</p>
+              </div>
+              <button type="button" class="slide__open link-u" data-i18n="work.open">Ver proyecto</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="work__controls">
+          <button type="button" class="ctrl" id="prevBtn" aria-label="Proyecto anterior" data-i18n-aria="aria.prev">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <span class="work__count" id="workCount" aria-live="polite">01 / 03</span>
+          <button type="button" class="ctrl" id="nextBtn" aria-label="Proyecto siguiente" data-i18n-aria="aria.next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          <div class="work__progress" aria-hidden="true"><span id="workBar"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="servicios" aria-labelledby="servTitle">
+      <div class="wrap services__grid">
+        <div class="services__aside">
+          <div class="sec-head reveal">
+            <span class="sec-head__num">02</span>
+            <span class="sec-head__label" data-i18n="nav.services">Servicios</span>
           </div>
-          <div class="slide__meta">
-            <span class="slide__num">03</span>
-            <h3 class="slide__name">Plumbing Company</h3>
-            <p class="slide__desc">Emergency CTA + reviews — doubled inbound calls in 90 days</p>
-          </div>
+          <h2 class="services__title reveal" id="servTitle" data-i18n="serv.title">Qué puedo hacer por <em>tu negocio</em></h2>
+          <p class="services__intro reveal d1" data-i18n="serv.intro">Cada proyecto se diseña desde cero para tu negocio y tus clientes. Sin plantillas compradas y sin paquetes cerrados.</p>
         </div>
 
+        <ol class="services__list">
+          <li class="svc reveal">
+            <span class="svc__num">01</span>
+            <h3 class="svc__title" data-i18n="s1.t">Webs a medida para empresas</h3>
+            <p class="svc__text" data-i18n="s1.d">Una web pensada alrededor de tu negocio: lo que ofreces, a quién se lo ofreces y qué quieres que haga quien la visita.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">02</span>
+            <h3 class="svc__title" data-i18n="s2.t">Rediseño web</h3>
+            <p class="svc__text" data-i18n="s2.d">Si tu web actual se ha quedado anticuada, carga lenta o no se ve bien en el móvil, la renuevo conservando lo que ya funciona.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">03</span>
+            <h3 class="svc__title" data-i18n="s3.t">Landing pages</h3>
+            <p class="svc__text" data-i18n="s3.d">Páginas con un único objetivo: una campaña, un servicio nuevo, una temporada o un evento concreto.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">04</span>
+            <h3 class="svc__title" data-i18n="s4.t">Restauración y hostelería</h3>
+            <p class="svc__text" data-i18n="s4.d">Webs para restaurantes, bares y hoteles: carta, reservas, ubicación y fotografías que transmiten el ambiente antes de que llegue el cliente.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">05</span>
+            <h3 class="svc__title" data-i18n="s5.t">Webs de presentación</h3>
+            <p class="svc__text" data-i18n="s5.d">Una presencia profesional y clara para presentar tu negocio, tus servicios y la forma de contactar contigo.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">06</span>
+            <h3 class="svc__title" data-i18n="s6.t">Desarrollo responsive</h3>
+            <p class="svc__text" data-i18n="s6.d">Cada web se diseña primero para el móvil y se adapta con cuidado a tabletas y ordenadores.</p>
+          </li>
+        </ol>
       </div>
-    </div>
+    </section>
 
-    <div class="showcase__nav">
-      <button class="snav-btn" id="prevBtn" aria-label="Previous">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
-      </button>
-      <div class="snav-dots" id="snavDots">
-        <button class="dot active" data-i="0"></button>
-        <button class="dot" data-i="1"></button>
-        <button class="dot" data-i="2"></button>
+    <!-- ============ SECTORS ============ -->
+    <section class="sectors" aria-labelledby="sectorsLabel">
+      <div class="wrap">
+        <p class="sectors__label reveal" id="sectorsLabel" data-i18n="sec.label">Para quién trabajo</p>
+        <p class="sectors__list reveal d1" data-i18n="sec.list">Restaurantes <span>/</span> Hoteles <span>/</span> Inmobiliarias <span>/</span> Salones de belleza <span>/</span> Barberías <span>/</span> Construcción <span>/</span> Comercio local</p>
+        <p class="sectors__note reveal d2" data-i18n="sec.note">Pequeñas y medianas empresas donde la primera impresión pesa tanto como el servicio.</p>
       </div>
-      <button class="snav-btn" id="nextBtn" aria-label="Next">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </button>
-    </div>
-  </section>
+    </section>
 
-  <!-- VALUE -->
-  <section class="value" id="value">
-    <div class="value__header reveal">
-      <p class="section-eyebrow">What You Get</p>
-      <h2 class="value__title">Every site I build<br />does three things.</h2>
-    </div>
-    <div class="value__cards">
-      <div class="v-card reveal" style="--d:0ms">
-        <div class="v-card__num">01</div>
-        <h3 class="v-card__title">Mobile<br />Optimized</h3>
-        <p class="v-card__text">80% of your customers browse on their phone. Every pixel is crafted to be flawless on any screen, from iPhone to desktop.</p>
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="sobre-mi" aria-labelledby="aboutTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">03</span>
+          <span class="sec-head__label" data-i18n="nav.about">Sobre mí</span>
+        </div>
+        <div class="about__grid">
+          <h2 class="about__quote reveal" id="aboutTitle" data-i18n="about.quote">Hablas con la persona que diseña y programa tu web. <em>Sin intermediarios.</em></h2>
+          <div class="about__body">
+            <p class="reveal" data-i18n="about.p1">Soy diseñador y desarrollador web independiente. Trabajo con negocios de Alicante y la Costa Blanca que necesitan una web a la altura de lo que ofrecen.</p>
+            <p class="reveal d1" data-i18n="about.p2">Studio. es un estudio de una sola persona. Me ocupo del proyecto completo, desde la estructura y el diseño hasta el código y la publicación, y siempre sabes con quién estás hablando.</p>
+            <dl class="principles reveal d2">
+              <div><dt data-i18n="pr1.t">Claridad</dt><dd data-i18n="pr1.d">Que cualquiera entienda en segundos qué haces y cómo contactar contigo.</dd></div>
+              <div><dt data-i18n="pr2.t">Detalle</dt><dd data-i18n="pr2.d">Tipografía, espaciado y textos revisados en cada pantalla.</dd></div>
+              <div><dt data-i18n="pr3.t">Ligereza</dt><dd data-i18n="pr3.d">Código limpio y rápido, sin complementos innecesarios.</dd></div>
+            </dl>
+          </div>
+        </div>
       </div>
-      <div class="v-card reveal" style="--d:120ms">
-        <div class="v-card__num">02</div>
-        <h3 class="v-card__title">Fast<br />Delivery</h3>
-        <p class="v-card__text">Most projects go from concept to live in under 7 days. No agency timelines, no waiting months to see results.</p>
-      </div>
-      <div class="v-card reveal" style="--d:240ms">
-        <div class="v-card__num">03</div>
-        <h3 class="v-card__title">Built To<br />Convert</h3>
-        <p class="v-card__text">Every headline, button, and layout decision is made with one goal — turning visitors into leads, calls, and bookings.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA -->
-  <section class="cta-final" id="contact">
-    <div class="cta-final__inner reveal">
-      <p class="section-eyebrow">Let's Work Together</p>
-      <h2 class="cta-final__title">Need a Modern<br />Website?</h2>
-      <p class="cta-final__sub">I'll send you a free homepage concept within 24 hours. No commitment required.</p>
-      <a href="mailto:hello@studio.design" class="btn-primary btn-primary--lg">Contact Me</a>
-      <p class="cta-final__note">hello@studio.design · Reply within 24 hours</p>
-    </div>
-  </section>
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="proceso" aria-labelledby="procTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">04</span>
+          <span class="sec-head__label" data-i18n="nav.process">Proceso</span>
+        </div>
+        <h2 class="process__title reveal" id="procTitle" data-i18n="proc.title">De la primera conversación a la web <em>publicada.</em></h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title" data-i18n="st1.t">Conversación</h3>
+            <p data-i18n="st1.d">Me cuentas cómo es tu negocio, a quién te diriges y qué necesitas que consiga la web. Sin compromiso.</p>
+          </li>
+          <li class="step reveal d1">
+            <span class="step__num">02</span>
+            <h3 class="step__title" data-i18n="st2.t">Propuesta</h3>
+            <p data-i18n="st2.d">Te envío por escrito el alcance, la estructura de páginas, el plazo y el presupuesto.</p>
+          </li>
+          <li class="step reveal d2">
+            <span class="step__num">03</span>
+            <h3 class="step__title" data-i18n="st3.t">Diseño y desarrollo</h3>
+            <p data-i18n="st3.d">Diseño las pantallas, las revisamos juntos y, cuando estás conforme, desarrollo la web y la pruebo en móvil y ordenador.</p>
+          </li>
+          <li class="step reveal d3">
+            <span class="step__num">04</span>
+            <h3 class="step__title" data-i18n="st4.t">Lanzamiento</h3>
+            <p data-i18n="st4.d">Publicamos la web en tu dominio, comprobamos que todo funciona y te explico cómo mantenerla al día.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-  <!-- FOOTER -->
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contacto" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">05</span>
+          <span class="sec-head__label" data-i18n="nav.contact">Contacto</span>
+        </div>
+        <div class="contact__grid">
+          <h2 class="contact__title reveal" id="contactTitle" data-i18n="contact.title">¿Tienes un proyecto <em>en mente?</em></h2>
+          <div class="contact__side reveal d1">
+            <p class="contact__lead" data-i18n="contact.lead">Cuéntame qué necesitas y en qué punto está tu negocio. Respondo personalmente a cada mensaje.</p>
+            <ul class="channels" id="channels"></ul>
+            <p class="contact__pending" id="contactPending" hidden data-i18n="contact.pending">Los datos de contacto estarán disponibles muy pronto.</p>
+            <p class="owner-note" id="ownerNote" hidden data-i18n="contact.owner">Nota para el propietario (solo visible en la vista previa): añade tu email y tu WhatsApp en el bloque CONTACT al principio de script.js.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="footer__inner">
-      <span class="nav__logo">Studio<span>.</span></span>
-      <p>© 2026 Studio. All rights reserved.</p>
+    <div class="wrap">
+      <div class="footer__top">
+        <a href="#top" class="wordmark wordmark--xl">Studio<span>.</span></a>
+        <p class="footer__tag" data-i18n="footer.tag">Diseño y desarrollo web a medida · Alicante y Costa Blanca</p>
+      </div>
+      <div class="footer__cols">
+        <nav aria-label="Pie de página" data-i18n-aria="aria.footnav">
+          <h3 data-i18n="footer.nav">Navegación</h3>
+          <a href="#portfolio" data-i18n="nav.work">Portfolio</a>
+          <a href="#servicios" data-i18n="nav.services">Servicios</a>
+          <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+          <a href="#proceso" data-i18n="nav.process">Proceso</a>
+          <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+        </nav>
+        <div id="footerContact" hidden>
+          <h3 data-i18n="nav.contact">Contacto</h3>
+          <div id="footerChannels"></div>
+        </div>
+        <div>
+          <h3 data-i18n="footer.legal">Legal</h3>
+          <button type="button" class="footer__btn" data-dialog="dlgPrivacy" data-i18n="legal.privacy">Política de privacidad</button>
+          <button type="button" class="footer__btn" data-dialog="dlgLegal" data-i18n="legal.notice">Aviso legal</button>
+        </div>
+        <div>
+          <h3 data-i18n="footer.lang">Idioma</h3>
+          <div class="lang lang--light" role="group" aria-label="Idioma / Language">
+            <button type="button" data-lang="es" aria-pressed="true">Español</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-lang="en" aria-pressed="false">English</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Studio.</p>
+        <p data-i18n="footer.note">Esta web no usa cookies de seguimiento.</p>
+      </div>
     </div>
   </footer>
 
-  <!-- PORTFOLIO MODAL -->
-  <div class="pm-overlay" id="pmOverlay" role="dialog" aria-modal="true" aria-label="Project details">
-    <div class="pm" id="pm">
-
-      <button class="pm-close" id="pmClose" aria-label="Close">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  <!-- ============ PROJECT MODAL ============ -->
+  <div class="pm-overlay" id="pmOverlay" aria-hidden="true">
+    <div class="pm" id="pm" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+      <button type="button" class="pm-close" id="pmClose" aria-label="Cerrar" data-i18n-aria="aria.close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
       </button>
 
-      <!-- Gallery side -->
       <div class="pm-gallery">
-        <div class="pm-gallery__track-wrap">
+        <div class="pm-gallery__wrap" id="pmWrap">
           <div class="pm-gallery__track" id="pmTrack"></div>
         </div>
         <div class="pm-gallery__nav">
-          <button class="pm-nav-btn" id="pmPrev" aria-label="Previous screen">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          <button type="button" class="ctrl ctrl--dark" id="pmPrev" aria-label="Pantalla anterior" data-i18n-aria="aria.prevscreen">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
           </button>
-          <div class="pm-dots" id="pmDots"></div>
-          <button class="pm-nav-btn" id="pmNext" aria-label="Next screen">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          <span class="pm-counter" id="pmCounter" aria-live="polite">1 / 3</span>
+          <button type="button" class="ctrl ctrl--dark" id="pmNext" aria-label="Pantalla siguiente" data-i18n-aria="aria.nextscreen">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
           </button>
+          <span class="pm-page" id="pmPage"></span>
         </div>
-        <div class="pm-counter" id="pmCounter">1 / 3</div>
       </div>
 
-      <!-- Info side -->
       <div class="pm-info">
         <p class="pm-info__eyebrow" id="pmEyebrow"></p>
         <h2 class="pm-info__title" id="pmTitle"></h2>
         <p class="pm-info__desc" id="pmDesc"></p>
-        <div class="pm-info__stats" id="pmStats"></div>
-        <div class="pm-info__tags" id="pmTags"></div>
-        <a href="#contact" class="pm-info__cta btn-primary" id="pmCta">Start a Similar Project</a>
+        <h3 class="pm-info__h" data-i18n="pm.goals">Objetivos del diseño</h3>
+        <ul class="pm-info__list" id="pmGoals"></ul>
+        <h3 class="pm-info__h" data-i18n="pm.includes">Incluye</h3>
+        <ul class="pm-info__tags" id="pmTags"></ul>
+        <a href="#contacto" class="btn btn--ink pm-info__cta" id="pmCta" data-i18n="pm.cta">Quiero una web así</a>
       </div>
-
     </div>
   </div>
 
-  <!-- MOBILE STICKY CTA -->
+  <!-- ============ LEGAL DIALOGS ============ -->
+  <dialog class="legal" id="dlgPrivacy" aria-labelledby="privTitle">
+    <div class="legal__inner">
+      <button type="button" class="legal__close" data-close aria-label="Cerrar" data-i18n-aria="aria.close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div data-i18n="legal.privacyBody">
+        <h2 id="privTitle">Política de privacidad</h2>
+        <p class="pending">Borrador pendiente de revisión. Completa los datos marcados y revísalo con un profesional antes de publicar la web.</p>
+        <h3>Responsable</h3>
+        <p><span class="pending">[Pendiente: nombre o razón social, NIF y domicilio]</span><br />Email: <span class="pending" data-fill="email">[Pendiente: email de contacto]</span></p>
+        <h3>Qué datos recoge esta web</h3>
+        <p>Esta web no tiene formularios, no usa cookies de análisis ni de publicidad y no carga servicios de terceros. Solo guarda en tu navegador el idioma que eliges (almacenamiento local), para recordarlo en tu próxima visita. Ese dato no se envía a ningún servidor.</p>
+        <h3>Si me contactas</h3>
+        <p>Si me escribes por email o WhatsApp, usaré tus datos únicamente para responder a tu consulta y, si llegamos a un acuerdo, para gestionar el proyecto. WhatsApp es un servicio de Meta Platforms sujeto a su propia política de privacidad.</p>
+        <h3>Alojamiento</h3>
+        <p>El proveedor de alojamiento de la web puede registrar datos técnicos, como la dirección IP, por motivos de seguridad y funcionamiento.</p>
+        <h3>Tus derechos</h3>
+        <p>Puedes solicitar el acceso, la rectificación o la supresión de tus datos escribiendo al email indicado arriba. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="legal" id="dlgLegal" aria-labelledby="legalTitle">
+    <div class="legal__inner">
+      <button type="button" class="legal__close" data-close aria-label="Cerrar" data-i18n-aria="aria.close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div data-i18n="legal.noticeBody">
+        <h2 id="legalTitle">Aviso legal</h2>
+        <p class="pending">Borrador pendiente de revisión. La Ley 34/2002 (LSSI) exige mostrar los datos identificativos del titular.</p>
+        <h3>Titular</h3>
+        <p>Nombre: <span class="pending">[Pendiente]</span><br />NIF: <span class="pending">[Pendiente]</span><br />Domicilio: <span class="pending">[Pendiente]</span><br />Email: <span class="pending" data-fill="email">[Pendiente]</span></p>
+        <h3>Actividad</h3>
+        <p>Diseño y desarrollo de sitios web.</p>
+        <h3>Propiedad intelectual</h3>
+        <p>Los proyectos del portfolio son conceptos de diseño propios creados con fines demostrativos. Los nombres de negocio que aparecen en ellos son ficticios.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ MOBILE CTA BAR ============ -->
   <div class="sticky-cta" id="stickyCta">
-    <a href="#work" class="sticky-cta__ghost">View Work</a>
-    <a href="#contact" class="sticky-cta__primary">Get Free Demo</a>
+    <a href="#contacto" class="btn btn--accent" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
   </div>
 
   <script src="script.js"></script>

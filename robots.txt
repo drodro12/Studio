@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace TU-DOMINIO with the final published address, then uncomment:
+# Sitemap: https://TU-DOMINIO/sitemap.xml

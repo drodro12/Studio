@@ -1,0 +1,1 @@
+- [Static three-file constraint](static-three-file-constraint.md) — site must stay 3 static files, no backend/build/deps; contact via config links; CSP forbids inline styles; no invented facts.
