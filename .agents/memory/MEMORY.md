@@ -1,1 +1,2 @@
 - [Static three-file constraint](static-three-file-constraint.md) — site must stay 3 static files, no backend/build/deps; contact via config links; CSP forbids inline styles; no invented facts.
+- [GitHub remote object format](github-remote-hash-format.md) — use the connected GitHub API when the Replit Git transport rejects object-format pushes.
