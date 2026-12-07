@@ -3,22 +3,21 @@
    ================================================================= */
 
 /* -----------------------------------------------------------------
-   CONTACT — fill these in to show the contact buttons.
+   CONTACT — shared by the contact section, footer and legal panels.
    Leave a value empty ('') and its button stays hidden.
-   email:    'hola@tudominio.es'
-   whatsapp: international format, digits only, e.g. '34600000000'
+   whatsapp: international format, digits only.
    ----------------------------------------------------------------- */
 const CONTACT = {
-  email: '',
-  whatsapp: ''
+  email: 'daniildrozdov443@gmail.com',
+  whatsapp: '37257825507'
 };
 
 /* =================================================================
    TRANSLATIONS — Spanish lives in index.html, English lives here.
    ================================================================= */
 const EN = {
-  'meta.title': 'Studio. — Custom web design in Alicante & the Costa Blanca',
-  'meta.desc': 'Custom websites for restaurants, hotels, estate agents and local businesses in Alicante and the Costa Blanca. An independent studio with a direct, personal approach.',
+  'meta.title': 'Studio. — Daniil Drozdov · Web Designer & Developer',
+  'meta.desc': 'I’m Daniil Drozdov, an independent web designer and developer. I create custom websites and work remotely with clients anywhere, with no intermediaries.',
 
   'skip': 'Skip to content',
   'aria.home': 'Studio. — home',
@@ -41,10 +40,10 @@ const EN = {
   'cta.discuss': 'Discuss a project',
 
   'hero.meta1': 'Web design & development',
-  'hero.meta2': 'Alicante · Costa Blanca',
+  'hero.meta2': 'Remote · Worldwide',
   'hero.meta3': 'Independent studio',
   'hero.title': 'Your business is already good.<br /> Your website should <em>prove it.</em>',
-  'hero.lead': 'I design and build custom websites for restaurants, hotels, estate agents and local businesses across Alicante and the Costa Blanca. One person responsible for your project, from the first conversation to launch day.',
+  'hero.lead': 'I design and build custom websites for restaurants, hotels, estate agents and other businesses. I work remotely, wherever you are, and handle your project personally, from the first conversation to launch.',
   'hero.seework': 'See the work',
 
   'plan.ref': 'Plan no. 01',
@@ -63,6 +62,12 @@ const EN = {
   'p.rest.sector': 'Restaurant · Concept',
   'p.barb.sector': 'Barbershop · Concept',
   'p.hotel.sector': 'Boutique hotel · Concept',
+  'p.rest.label': 'CONCEPT · RESTAURANT',
+  'p.barb.label': 'CONCEPT · BARBERSHOP',
+  'p.hotel.label': 'CONCEPT · BOUTIQUE HOTEL',
+  'p.rest.cover': 'Market-led cooking,<br />made with care.',
+  'p.barb.cover': 'Hair, beard<br />and a little calm.',
+  'p.hotel.cover': 'A pause.<br />Room to unwind.',
   'p.rest.desc': 'Seasonal dining, an interactive menu and a table-booking demo.',
   'p.barb.desc': 'Contemporary craft, clear services and a guided appointment demo.',
   'p.hotel.desc': 'Quiet hospitality, room discovery and an interactive stay finder.',
@@ -84,12 +89,12 @@ const EN = {
   's6.d': 'Every site is designed for mobile first, then carefully adapted for tablets and desktops.',
 
   'sec.label': 'Who I work with',
-  'sec.list': 'Restaurants <span>/</span> Hotels <span>/</span> Estate agents <span>/</span> Beauty salons <span>/</span> Barbershops <span>/</span> Construction <span>/</span> Local shops',
+  'sec.list': 'Restaurants <span>/</span> Hotels <span>/</span> Estate agents <span>/</span> Beauty salons <span>/</span> Barbershops <span>/</span> Construction <span>/</span> Retail',
   'sec.note': 'Small and medium-sized businesses where the first impression matters as much as the service itself.',
 
-  'about.quote': 'You talk to the person who designs and builds your website. <em>No middlemen.</em>',
-  'about.p1': 'I’m an independent web designer and developer. I work with businesses in Alicante and the Costa Blanca that need a website as good as what they offer.',
-  'about.p2': 'Studio. is a one-person studio. I handle the whole project, from structure and design to code and launch, so you always know who you’re talking to.',
+  'about.quote': 'You talk to the person who designs and builds your website. <em>No intermediaries.</em>',
+  'about.p1': 'I’m <strong>Daniil Drozdov</strong>, an independent Web Designer & Developer. I work remotely with clients wherever they are.',
+  'about.p2': 'Studio. is just me, not a large agency. I handle both the design and development of your website, from its structure to launch. You work directly with me throughout the project, with no intermediaries.',
   'pr1.t': 'Clarity',
   'pr1.d': 'Anyone should understand within seconds what you do and how to reach you.',
   'pr2.t': 'Detail',
@@ -108,7 +113,7 @@ const EN = {
   'st4.d': 'We publish the site on your domain, check everything works and I show you how to keep it up to date.',
 
   'contact.title': 'Have a project <em>in mind?</em>',
-  'contact.lead': 'Tell me what you need and where your business is at. I reply to every message personally.',
+  'contact.lead': 'Tell me what you need by email or WhatsApp. You’ll speak directly with me, Daniil—the same person who will design and build your website. We can work together remotely, wherever you are.',
   'contact.pending': 'Contact details will be available very soon.',
   'contact.owner': 'Note for the owner (only visible in the preview): add your email and WhatsApp in the CONTACT block at the top of script.js.',
   'ch.email': 'Email',
@@ -116,7 +121,7 @@ const EN = {
   'ch.subject': 'Website project enquiry',
   'ch.waText': 'Hi, I’d like to talk about a website project.',
 
-  'footer.tag': 'Custom web design & development · Alicante and the Costa Blanca',
+  'footer.tag': 'Daniil Drozdov · Custom web design & development · Remote, worldwide',
   'footer.nav': 'Navigation',
   'footer.legal': 'Legal',
   'footer.lang': 'Language',
@@ -132,7 +137,7 @@ const EN = {
     <h2 id="privTitle">Privacy policy</h2>
     <p class="pending">Draft pending review. Complete the marked details and have it checked by a professional before publishing the website.</p>
     <h3>Data controller</h3>
-    <p><span class="pending">[Pending: name or company name, tax ID (NIF) and address]</span><br />Email: <span class="pending" data-fill="email">[Pending: contact email]</span></p>
+    <p>Daniil Drozdov<br /><span class="pending">[Pending: tax and address details required under applicable law]</span><br />Email: <span class="pending" data-fill="email">[Pending: contact email]</span></p>
     <h3>What data this website collects</h3>
     <p>The concept-project forms are demonstrations: they do not send or store reservations. This website uses no analytics or advertising cookies and loads no third-party services. It only stores your chosen language in your browser (local storage) to remember it on your next visit.</p>
     <h3>If you contact me</h3>
@@ -140,12 +145,12 @@ const EN = {
     <h3>Hosting</h3>
     <p>The website’s hosting provider may log technical data, such as IP addresses, for security and operational purposes.</p>
     <h3>Your rights</h3>
-    <p>You can request access to, correction or deletion of your data by writing to the email above. You can also file a complaint with the Spanish Data Protection Agency (www.aepd.es).</p>`,
+    <p>You can request access to, correction or deletion of your data by writing to the email above. You can also file a complaint with the relevant data protection authority under applicable law.</p>`,
   'legal.noticeBody': `
     <h2 id="legalTitle">Legal notice</h2>
-    <p class="pending">Draft pending review. Spanish Law 34/2002 (LSSI) requires the owner’s identifying details to be shown.</p>
+    <p class="pending">Draft pending review. Complete the marked details and review the identification requirements under applicable law before publishing the website.</p>
     <h3>Owner</h3>
-    <p>Name: <span class="pending">[Pending]</span><br />Tax ID (NIF): <span class="pending">[Pending]</span><br />Address: <span class="pending">[Pending]</span><br />Email: <span class="pending" data-fill="email">[Pending]</span></p>
+    <p>Name: Daniil Drozdov<br />Tax ID, if required: <span class="pending">[Pending]</span><br />Address, if required: <span class="pending">[Pending]</span><br />Email: <span class="pending" data-fill="email">[Pending]</span></p>
     <h3>Activity</h3>
     <p>Website design and development.</p>
     <h3>Intellectual property</h3>
@@ -234,7 +239,7 @@ const EXPERIENCE_COPY = {
     opens: 'Horario conceptual',
     location: 'Ubicación conceptual',
     instagram: 'Un vistazo más de cerca',
-    visitCta: 'Cómo llegar',
+    visitCta: 'Información de visita',
     note: 'Todos los nombres, precios, horarios y datos de este sitio son ficticios y forman parte de un concepto de diseño.',
     choose: 'Elegir habitación',
     selected: 'Seleccionada',
@@ -269,13 +274,13 @@ const EXPERIENCE_COPY = {
     hotelHero: 'Un lugar para<br>volver a la calma.',
     hotelIntro: 'Arquitectura serena, materiales naturales y un refugio pensado para desconectar.',
     hotelStory: 'La arquitectura<br>de bajar el ritmo.',
-    hotelStoryText: 'Casa Llum imagina una pequeña casa de huéspedes entre piedra clara, sombra y mar. Cada estancia está pensada para dejar espacio al paisaje.',
+    hotelStoryText: 'Casa Llum imagina una pequeña casa de huéspedes entre piedra clara, sombra y luz. Cada estancia está pensada para dejar espacio a la calma.',
     hotelRoomTitle: 'Dormir despacio.',
     hotelRoomIntro: 'Dos maneras de habitar la casa. Tarifas ficticias por noche.',
     hotelBookingTitle: 'Empieza por<br>elegir las fechas.',
     hotelBookingIntro: 'Prueba el buscador de estancias. No consulta disponibilidad real.',
     hotelExperiencesTitle: 'Más allá de la habitación.',
-    hotelExperiencesText: 'Desayuno de temporada, un baño al atardecer y rutas para descubrir la costa sin prisa.',
+    hotelExperiencesText: 'Desayuno de temporada, una tarde de lectura y paseos sin prisa.',
     hotelDiningTitle: 'Una mesa que forma parte de la estancia.',
     hotelDiningText: 'Una propuesta breve para empezar el día y alargar la sobremesa: producto de temporada, cocina sencilla y una carta que cambia con el mercado.',
     menuCategories: [
@@ -324,7 +329,7 @@ const EXPERIENCE_COPY = {
     opens: 'Concept opening hours',
     location: 'Concept location',
     instagram: 'A closer look',
-    visitCta: 'Get directions',
+    visitCta: 'Visitor information',
     note: 'All names, prices, opening times and details on this website are fictional and part of a design concept.',
     choose: 'Choose room',
     selected: 'Selected',
@@ -359,15 +364,15 @@ const EXPERIENCE_COPY = {
     hotelHero: 'A place to<br>find your quiet.',
     hotelIntro: 'Calm architecture, natural materials and a place designed to slow down.',
     hotelStory: 'Architecture<br>for slowing down.',
-    hotelStoryText: 'Casa Llum imagines a small guesthouse of pale stone, shade and sea. Each stay leaves room for the landscape.',
+    hotelStoryText: 'Casa Llum imagines a small guesthouse of pale stone, shade and light. Each room is designed to give you space to unwind.',
     hotelRoomTitle: 'Sleep a little slower.',
     hotelRoomIntro: 'Two ways to stay in the house. Fictional rates per night.',
     hotelBookingTitle: 'Start with<br>your dates.',
     hotelBookingIntro: 'Try the stay finder. It does not check real availability.',
     hotelExperiencesTitle: 'Beyond the room.',
-    hotelExperiencesText: 'A seasonal breakfast, a swim at dusk and routes for discovering the coast without rushing.',
+    hotelExperiencesText: 'A seasonal breakfast, an afternoon with a book and unhurried walks.',
     hotelDiningTitle: 'A table that is part of the stay.',
-    hotelDiningText: 'A short offering for the start of the day and a longer lunch: seasonal produce, simple cooking and a menu that follows the market.',
+    hotelDiningText: 'A small menu for breakfast and leisurely lunches: seasonal produce, simple cooking and dishes shaped by the market.',
     menuCategories: [
       { id:'starters', label:'To begin', items:[['Seasonal tomato, cured fish and basil','€14'],['Charred artichoke, almond','€16'],['Sourdough and olive oil','€6']] },
       { id:'main', label:'From the fire', items:[['Senyoret rice (min. 2 people)','€24'],['Market fish from the grill','m.p.'],['Seasonal vegetable rice','€21']] },
@@ -537,7 +542,9 @@ function renderContact() {
   /* Fill the email into the legal texts once it is configured */
   if (validEmail(CONTACT.email)) {
     $$('[data-fill="email"]').forEach(el => {
-      el.textContent = CONTACT.email.trim();
+      const link = makeLink(links.find(c => !c.external), '');
+      link.textContent = CONTACT.email.trim();
+      el.replaceChildren(link);
       el.classList.remove('pending');
     });
   }
@@ -557,7 +564,9 @@ function applyLang(next, persist) {
   document.title = t('meta.title');
   $('meta[name="description"]').content = t('meta.desc');
   $('meta[property="og:title"]').content = t('meta.title');
+  $('meta[property="og:description"]').content = t('meta.desc');
   $('meta[property="og:locale"]').content = lang === 'en' ? 'en_GB' : 'es_ES';
+  $('meta[property="og:locale:alternate"]').content = lang === 'en' ? 'es_ES' : 'en_GB';
 
   $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
 
@@ -790,8 +799,8 @@ function renderHotel(copy) {
       </div>
     </article>`).join('');
   const amenities = lang === 'es'
-    ? ['Desayuno de temporada','Patio de olivos','Acceso a calas cercanas','Bicicletas para huéspedes']
-    : ['Seasonal breakfast','Olive courtyard','Access to nearby coves','Guest bicycles'];
+    ? ['Desayuno de temporada','Patio de olivos','Rincón de lectura','Bicicletas para huéspedes']
+    : ['Seasonal breakfast','Olive courtyard','Reading nook','Guest bicycles'];
   return `
     <div class="experience experience--hotel" id="exp-top">
       ${expHeader('hotel', [['exp-rooms',copy.rooms],['exp-house',copy.amenities],['exp-gallery',copy.gallery],['exp-booking',copy.book]])}
