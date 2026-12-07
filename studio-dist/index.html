@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Studio. — Daniil Drozdov · Diseño y desarrollo web</title>
+  <meta name="description" content="Soy Daniil Drozdov, diseñador y desarrollador web independiente. Creo webs a medida y trabajo en remoto con clientes de cualquier lugar, sin intermediarios." />
+  <meta name="theme-color" content="#efebe3" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Studio." />
+  <meta property="og:title" content="Studio. — Daniil Drozdov · Diseño y desarrollo web" />
+  <meta property="og:description" content="Soy Daniil Drozdov, diseñador y desarrollador web independiente. Creo webs a medida y trabajo en remoto con clientes de cualquier lugar, sin intermediarios." />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23151413'/%3E%3Ctext x='6' y='23' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='700' fill='%23efebe3'%3ES%3C/text%3E%3Crect x='21' y='19' width='4' height='4' fill='%23c4602f'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Studio.",
+    "description": "Diseño y desarrollo web a medida por Daniil Drozdov. Trabajo en remoto con clientes de cualquier lugar, sin intermediarios.",
+    "knowsLanguage": ["es", "en"],
+    "serviceType": ["Diseño web a medida", "Rediseño web", "Landing pages", "Webs para restauración y hostelería", "Webs de presentación", "Desarrollo responsive"]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="wordmark" aria-label="Studio. — inicio" data-i18n-aria="aria.home">Studio<span>.</span></a>
+
+      <nav class="nav__links" aria-label="Principal" data-i18n-aria="aria.mainnav">
+        <a href="#portfolio" data-i18n="nav.work">Portfolio</a>
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contacto" class="btn btn--ink nav__cta" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
+        <button type="button" class="nav__burger" id="burger" aria-label="Abrir menú" data-i18n-aria="aria.menu" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="drawer" id="drawer">
+      <nav class="drawer__links" aria-label="Móvil" data-i18n-aria="aria.mobilenav">
+        <a href="#portfolio"><small>01</small><span data-i18n="nav.work">Portfolio</span></a>
+        <a href="#servicios"><small>02</small><span data-i18n="nav.services">Servicios</span></a>
+        <a href="#sobre-mi"><small>03</small><span data-i18n="nav.about">Sobre mí</span></a>
+        <a href="#proceso"><small>04</small><span data-i18n="nav.process">Proceso</span></a>
+        <a href="#contacto"><small>05</small><span data-i18n="nav.contact">Contacto</span></a>
+      </nav>
+      <div class="drawer__foot">
+        <a href="#contacto" class="btn btn--accent" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
+        <div class="lang lang--light" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero__meta reveal">
+          <span data-i18n="hero.meta1">Diseño y desarrollo web</span>
+          <span data-i18n="hero.meta2">En remoto · Sin fronteras</span>
+          <span data-i18n="hero.meta3">Estudio independiente</span>
+        </div>
+
+        <h1 class="hero__title" id="heroTitle" data-i18n="hero.title">Tu negocio ya es bueno.<br /> Tu web debería <em>demostrarlo.</em></h1>
+
+        <div class="hero__row">
+          <div class="hero__intro reveal">
+            <p class="hero__lead" data-i18n="hero.lead">Diseño y desarrollo webs a medida para restaurantes, hoteles, inmobiliarias y otros negocios. Trabajo en remoto, estés donde estés, y me ocupo personalmente de tu proyecto, desde la primera conversación hasta el lanzamiento.</p>
+            <div class="hero__actions">
+              <a href="#contacto" class="btn btn--accent" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
+              <a href="#portfolio" class="link-u" data-i18n="hero.seework">Ver proyectos</a>
+            </div>
+          </div>
+
+          <figure class="plan reveal d2">
+            <div class="plan__sheet" aria-hidden="true">
+              <div class="plan__head">
+                <span data-i18n="plan.ref">Plano nº 01</span>
+                <span data-i18n="plan.scale">Móvil + escritorio</span>
+              </div>
+              <div class="plan__page">
+                <div class="plan__block plan__block--nav"><i data-i18n="plan.b1">Navegación</i></div>
+                <div class="plan__block plan__block--hero"><i data-i18n="plan.b2">Qué ofreces y a quién</i></div>
+                <div class="plan__split">
+                  <div class="plan__block"><i data-i18n="plan.b3">Servicios</i></div>
+                  <div class="plan__block"><i data-i18n="plan.b4">Trabajo</i></div>
+                </div>
+                <div class="plan__block plan__block--cta"><i data-i18n="plan.b5">Contacto</i></div>
+              </div>
+              <div class="plan__dim">
+                <span data-i18n="plan.goal">1 objetivo: que te contacten</span>
+              </div>
+            </div>
+            <figcaption data-i18n="plan.caption">Cada web empieza como un plano: estructura antes que decoración.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="work" id="portfolio" aria-labelledby="workTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">01</span>
+          <span class="sec-head__label" data-i18n="nav.work">Portfolio</span>
+        </div>
+
+        <div class="work__intro">
+          <h2 class="work__title reveal" id="workTitle" data-i18n="work.title">Proyectos <em>conceptuales</em></h2>
+          <p class="work__note reveal d1" data-i18n="work.note">Diseños de concepto creados para mostrar cómo abordaría la web de distintos tipos de negocio. No son encargos de clientes reales.</p>
+        </div>
+      </div>
+
+      <div class="work__stage">
+        <div class="work__track" id="track">
+
+          <article class="slide" data-project="rest">
+            <button type="button" class="concept-cover cover--rest slide__trigger" data-project-open="rest">
+              <img src="attached_assets/generated_images/casa-brisa-room.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <span class="concept-cover__shade"></span>
+              <span class="concept-cover__top" data-i18n="p.rest.label">CONCEPTO · RESTAURANTE</span>
+              <span class="concept-cover__copy"><small>Casa Brisa</small><strong data-i18n="p.rest.cover">Cocina de mercado,<br />hecha con tiempo.</strong></span>
+              <span class="concept-cover__open" data-i18n="work.open">Explorar la web</span>
+            </button>
+            <div class="slide__meta">
+              <span class="slide__num">01</span>
+              <div>
+                <h3 class="slide__name">Casa Brisa</h3>
+                <p class="slide__sector" data-i18n="p.rest.sector">Restaurante · Concepto</p>
+                <p class="slide__description" data-i18n="p.rest.desc">Cocina de temporada, carta interactiva y una demo de reserva de mesa.</p>
+              </div>
+              <button type="button" class="slide__open link-u" data-i18n="work.open">Explorar la web</button>
+            </div>
+          </article>
+
+          <article class="slide" data-project="barb">
+            <button type="button" class="concept-cover cover--barb slide__trigger" data-project-open="barb">
+              <img src="attached_assets/generated_images/navaja-barber.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <span class="concept-cover__shade"></span>
+              <span class="concept-cover__top" data-i18n="p.barb.label">CONCEPTO · BARBERÍA</span>
+              <span class="concept-cover__copy"><small>Navaja</small><strong data-i18n="p.barb.cover">Corte, barba<br />y calma.</strong></span>
+              <span class="concept-cover__open" data-i18n="work.open">Explorar la web</span>
+            </button>
+            <div class="slide__meta">
+              <span class="slide__num">02</span>
+              <div>
+                <h3 class="slide__name">Navaja</h3>
+                <p class="slide__sector" data-i18n="p.barb.sector">Barbería · Concepto</p>
+                <p class="slide__description" data-i18n="p.barb.desc">Oficio contemporáneo, servicios claros y una demo guiada de cita.</p>
+              </div>
+              <button type="button" class="slide__open link-u" data-i18n="work.open">Explorar la web</button>
+            </div>
+          </article>
+
+          <article class="slide" data-project="hotel">
+            <button type="button" class="concept-cover cover--hotel slide__trigger" data-project-open="hotel">
+              <img src="attached_assets/generated_images/casa-llum-architecture.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <span class="concept-cover__shade"></span>
+              <span class="concept-cover__top" data-i18n="p.hotel.label">CONCEPTO · HOTEL BOUTIQUE</span>
+              <span class="concept-cover__copy"><small>Casa Llum</small><strong data-i18n="p.hotel.cover">Una pausa<br />para desconectar.</strong></span>
+              <span class="concept-cover__open" data-i18n="work.open">Explorar la web</span>
+            </button>
+            <div class="slide__meta">
+              <span class="slide__num">03</span>
+              <div>
+                <h3 class="slide__name">Casa Llum</h3>
+                <p class="slide__sector" data-i18n="p.hotel.sector">Hotel boutique · Concepto</p>
+                <p class="slide__description" data-i18n="p.hotel.desc">Hospitalidad serena, habitaciones y un buscador de estancias interactivo.</p>
+              </div>
+              <button type="button" class="slide__open link-u" data-i18n="work.open">Explorar la web</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="work__controls">
+          <button type="button" class="ctrl" id="prevBtn" aria-label="Proyecto anterior" data-i18n-aria="aria.prev">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <span class="work__count" id="workCount" aria-live="polite">01 / 03</span>
+          <button type="button" class="ctrl" id="nextBtn" aria-label="Proyecto siguiente" data-i18n-aria="aria.next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          <div class="work__progress" aria-hidden="true"><span id="workBar"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="servicios" aria-labelledby="servTitle">
+      <div class="wrap services__grid">
+        <div class="services__aside">
+          <div class="sec-head reveal">
+            <span class="sec-head__num">02</span>
+            <span class="sec-head__label" data-i18n="nav.services">Servicios</span>
+          </div>
+          <h2 class="services__title reveal" id="servTitle" data-i18n="serv.title">Qué puedo hacer por <em>tu negocio</em></h2>
+          <p class="services__intro reveal d1" data-i18n="serv.intro">Cada proyecto se diseña desde cero para tu negocio y tus clientes. Sin plantillas compradas y sin paquetes cerrados.</p>
+        </div>
+
+        <ol class="services__list">
+          <li class="svc reveal">
+            <span class="svc__num">01</span>
+            <h3 class="svc__title" data-i18n="s1.t">Webs a medida para empresas</h3>
+            <p class="svc__text" data-i18n="s1.d">Una web pensada alrededor de tu negocio: lo que ofreces, a quién se lo ofreces y qué quieres que haga quien la visita.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">02</span>
+            <h3 class="svc__title" data-i18n="s2.t">Rediseño web</h3>
+            <p class="svc__text" data-i18n="s2.d">Si tu web actual se ha quedado anticuada, carga lenta o no se ve bien en el móvil, la renuevo conservando lo que ya funciona.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">03</span>
+            <h3 class="svc__title" data-i18n="s3.t">Landing pages</h3>
+            <p class="svc__text" data-i18n="s3.d">Páginas con un único objetivo: una campaña, un servicio nuevo, una temporada o un evento concreto.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">04</span>
+            <h3 class="svc__title" data-i18n="s4.t">Restauración y hostelería</h3>
+            <p class="svc__text" data-i18n="s4.d">Webs para restaurantes, bares y hoteles: carta, reservas, ubicación y fotografías que transmiten el ambiente antes de que llegue el cliente.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">05</span>
+            <h3 class="svc__title" data-i18n="s5.t">Webs de presentación</h3>
+            <p class="svc__text" data-i18n="s5.d">Una presencia profesional y clara para presentar tu negocio, tus servicios y la forma de contactar contigo.</p>
+          </li>
+          <li class="svc reveal">
+            <span class="svc__num">06</span>
+            <h3 class="svc__title" data-i18n="s6.t">Desarrollo responsive</h3>
+            <p class="svc__text" data-i18n="s6.d">Cada web se diseña primero para el móvil y se adapta con cuidado a tabletas y ordenadores.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SECTORS ============ -->
+    <section class="sectors" aria-labelledby="sectorsLabel">
+      <div class="wrap">
+        <p class="sectors__label reveal" id="sectorsLabel" data-i18n="sec.label">Para quién trabajo</p>
+        <p class="sectors__list reveal d1" data-i18n="sec.list">Restaurantes <span>/</span> Hoteles <span>/</span> Inmobiliarias <span>/</span> Salones de belleza <span>/</span> Barberías <span>/</span> Construcción <span>/</span> Comercios</p>
+        <p class="sectors__note reveal d2" data-i18n="sec.note">Pequeñas y medianas empresas donde la primera impresión pesa tanto como el servicio.</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="sobre-mi" aria-labelledby="aboutTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">03</span>
+          <span class="sec-head__label" data-i18n="nav.about">Sobre mí</span>
+        </div>
+        <div class="about__grid">
+          <h2 class="about__quote reveal" id="aboutTitle" data-i18n="about.quote">Hablas con la persona que diseña y programa tu web. <em>Sin intermediarios.</em></h2>
+          <div class="about__body">
+            <p class="reveal" data-i18n="about.p1">Soy <strong>Daniil Drozdov</strong>, diseñador y desarrollador web independiente. Trabajo en remoto con clientes de cualquier lugar.</p>
+            <p class="reveal d1" data-i18n="about.p2">Detrás de Studio. estoy yo, no una gran agencia. Me encargo tanto del diseño como del desarrollo de tu web, desde la estructura hasta la publicación. Trabajas directamente conmigo durante todo el proyecto, sin intermediarios.</p>
+            <dl class="principles reveal d2">
+              <div><dt data-i18n="pr1.t">Claridad</dt><dd data-i18n="pr1.d">Que cualquiera entienda en segundos qué haces y cómo contactar contigo.</dd></div>
+              <div><dt data-i18n="pr2.t">Detalle</dt><dd data-i18n="pr2.d">Tipografía, espaciado y textos revisados en cada pantalla.</dd></div>
+              <div><dt data-i18n="pr3.t">Ligereza</dt><dd data-i18n="pr3.d">Código limpio y rápido, sin complementos innecesarios.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="proceso" aria-labelledby="procTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">04</span>
+          <span class="sec-head__label" data-i18n="nav.process">Proceso</span>
+        </div>
+        <h2 class="process__title reveal" id="procTitle" data-i18n="proc.title">De la primera conversación a la web <em>publicada.</em></h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title" data-i18n="st1.t">Conversación</h3>
+            <p data-i18n="st1.d">Me cuentas cómo es tu negocio, a quién te diriges y qué necesitas que consiga la web. Sin compromiso.</p>
+          </li>
+          <li class="step reveal d1">
+            <span class="step__num">02</span>
+            <h3 class="step__title" data-i18n="st2.t">Propuesta</h3>
+            <p data-i18n="st2.d">Te envío por escrito el alcance, la estructura de páginas, el plazo y el presupuesto.</p>
+          </li>
+          <li class="step reveal d2">
+            <span class="step__num">03</span>
+            <h3 class="step__title" data-i18n="st3.t">Diseño y desarrollo</h3>
+            <p data-i18n="st3.d">Diseño las pantallas, las revisamos juntos y, cuando estás conforme, desarrollo la web y la pruebo en móvil y ordenador.</p>
+          </li>
+          <li class="step reveal d3">
+            <span class="step__num">04</span>
+            <h3 class="step__title" data-i18n="st4.t">Lanzamiento</h3>
+            <p data-i18n="st4.d">Publicamos la web en tu dominio, comprobamos que todo funciona y te explico cómo mantenerla al día.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contacto" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">05</span>
+          <span class="sec-head__label" data-i18n="nav.contact">Contacto</span>
+        </div>
+        <div class="contact__grid">
+          <h2 class="contact__title reveal" id="contactTitle" data-i18n="contact.title">¿Tienes un proyecto <em>en mente?</em></h2>
+          <div class="contact__side reveal d1">
+            <p class="contact__lead" data-i18n="contact.lead">Cuéntame qué necesitas por email o WhatsApp. Hablarás directamente conmigo, Daniil, la misma persona que diseñará y desarrollará tu web. Podemos trabajar juntos en remoto, estés donde estés.</p>
+            <ul class="channels" id="channels"></ul>
+            <p class="contact__pending" id="contactPending" hidden data-i18n="contact.pending">Los datos de contacto estarán disponibles muy pronto.</p>
+            <p class="owner-note" id="ownerNote" hidden data-i18n="contact.owner">Nota para el propietario (solo visible en la vista previa): añade tu email y tu WhatsApp en el bloque CONTACT al principio de script.js.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <a href="#top" class="wordmark wordmark--xl">Studio<span>.</span></a>
+        <p class="footer__tag" data-i18n="footer.tag">Daniil Drozdov · Diseño y desarrollo web a medida · En remoto, sin fronteras</p>
+      </div>
+      <div class="footer__cols">
+        <nav aria-label="Pie de página" data-i18n-aria="aria.footnav">
+          <h3 data-i18n="footer.nav">Navegación</h3>
+          <a href="#portfolio" data-i18n="nav.work">Portfolio</a>
+          <a href="#servicios" data-i18n="nav.services">Servicios</a>
+          <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+          <a href="#proceso" data-i18n="nav.process">Proceso</a>
+          <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+        </nav>
+        <div id="footerContact" hidden>
+          <h3 data-i18n="nav.contact">Contacto</h3>
+          <div id="footerChannels"></div>
+        </div>
+        <div>
+          <h3 data-i18n="footer.legal">Legal</h3>
+          <button type="button" class="footer__btn" data-dialog="dlgPrivacy" data-i18n="legal.privacy">Política de privacidad</button>
+          <button type="button" class="footer__btn" data-dialog="dlgLegal" data-i18n="legal.notice">Aviso legal</button>
+        </div>
+        <div>
+          <h3 data-i18n="footer.lang">Idioma</h3>
+          <div class="lang lang--light" role="group" aria-label="Idioma / Language">
+            <button type="button" data-lang="es" aria-pressed="true">Español</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-lang="en" aria-pressed="false">English</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Studio.</p>
+        <p data-i18n="footer.note">Esta web no usa cookies de seguimiento.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT MODAL ============ -->
+  <div class="pm-overlay" id="pmOverlay" aria-hidden="true">
+      <div class="pm" id="pm" role="dialog" aria-modal="true" aria-label="Concept website preview">
+      <button type="button" class="pm-close" id="pmClose" aria-label="Cerrar" data-i18n-aria="aria.close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          <span class="pm-close__label" data-i18n="pm.back">Volver al portfolio</span>
+      </button>
+        <div id="experienceRoot"></div>
+    </div>
+  </div>
+
+  <!-- ============ LEGAL DIALOGS ============ -->
+  <dialog class="legal" id="dlgPrivacy" aria-labelledby="privTitle">
+    <div class="legal__inner">
+      <button type="button" class="legal__close" data-close aria-label="Cerrar" data-i18n-aria="aria.close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div data-i18n="legal.privacyBody">
+        <h2 id="privTitle">Política de privacidad</h2>
+        <p class="pending">Borrador pendiente de revisión. Completa los datos marcados y revísalo con un profesional antes de publicar la web.</p>
+        <h3>Responsable</h3>
+        <p>Daniil Drozdov<br /><span class="pending">[Pendiente: datos fiscales y domicilio que correspondan según la normativa aplicable]</span><br />Email: <span class="pending" data-fill="email">[Pendiente: email de contacto]</span></p>
+        <h3>Qué datos recoge esta web</h3>
+        <p>Los formularios de los proyectos conceptuales son demostraciones: no envían ni guardan reservas. Esta web no usa cookies de análisis ni de publicidad y no carga servicios de terceros. Solo guarda en tu navegador el idioma que eliges (almacenamiento local), para recordarlo en tu próxima visita.</p>
+        <h3>Si me contactas</h3>
+        <p>Si me escribes por email o WhatsApp, usaré tus datos únicamente para responder a tu consulta y, si llegamos a un acuerdo, para gestionar el proyecto. WhatsApp es un servicio de Meta Platforms sujeto a su propia política de privacidad.</p>
+        <h3>Alojamiento</h3>
+        <p>El proveedor de alojamiento de la web puede registrar datos técnicos, como la dirección IP, por motivos de seguridad y funcionamiento.</p>
+        <h3>Tus derechos</h3>
+        <p>Puedes solicitar el acceso, la rectificación o la supresión de tus datos escribiendo al email indicado arriba. También puedes presentar una reclamación ante la autoridad de protección de datos que corresponda según la normativa aplicable.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="legal" id="dlgLegal" aria-labelledby="legalTitle">
+    <div class="legal__inner">
+      <button type="button" class="legal__close" data-close aria-label="Cerrar" data-i18n-aria="aria.close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div data-i18n="legal.noticeBody">
+        <h2 id="legalTitle">Aviso legal</h2>
+        <p class="pending">Borrador pendiente de revisión. Completa los datos marcados y revisa los requisitos de identificación según la normativa aplicable antes de publicar la web.</p>
+        <h3>Titular</h3>
+        <p>Nombre: Daniil Drozdov<br />Identificación fiscal, si procede: <span class="pending">[Pendiente]</span><br />Domicilio, si procede: <span class="pending">[Pendiente]</span><br />Email: <span class="pending" data-fill="email">[Pendiente]</span></p>
+        <h3>Actividad</h3>
+        <p>Diseño y desarrollo de sitios web.</p>
+        <h3>Propiedad intelectual</h3>
+        <p>Los proyectos del portfolio son conceptos de diseño propios creados con fines demostrativos. Los nombres de negocio que aparecen en ellos son ficticios.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ MOBILE CTA BAR ============ -->
+  <div class="sticky-cta" id="stickyCta">
+    <a href="#contacto" class="btn btn--accent" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
