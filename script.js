@@ -59,10 +59,14 @@ const EN = {
 
   'work.title': 'Concept <em>projects</em>',
   'work.note': 'Design concepts created to show how I would approach the website for different kinds of business. They are not commissioned client work.',
-  'work.open': 'View project',
+  'work.open': 'Explore website',
   'p.rest.sector': 'Restaurant · Concept',
-  'p.home.sector': 'Estate agency · Concept',
   'p.barb.sector': 'Barbershop · Concept',
+  'p.hotel.sector': 'Boutique hotel · Concept',
+  'p.rest.desc': 'Seasonal dining, an interactive menu and a table-booking demo.',
+  'p.barb.desc': 'Contemporary craft, clear services and a guided appointment demo.',
+  'p.hotel.desc': 'Quiet hospitality, room discovery and an interactive stay finder.',
+  'pm.back': 'Back to portfolio',
 
   'serv.title': 'What I can do for <em>your business</em>',
   'serv.intro': 'Every project is designed from scratch around your business and your customers. No bought templates, no fixed packages.',
@@ -130,7 +134,7 @@ const EN = {
     <h3>Data controller</h3>
     <p><span class="pending">[Pending: name or company name, tax ID (NIF) and address]</span><br />Email: <span class="pending" data-fill="email">[Pending: contact email]</span></p>
     <h3>What data this website collects</h3>
-    <p>This website has no forms, uses no analytics or advertising cookies and loads no third-party services. It only stores the language you choose in your browser (local storage) so it is remembered on your next visit. This is never sent to any server.</p>
+    <p>The concept-project forms are demonstrations: they do not send or store reservations. This website uses no analytics or advertising cookies and loads no third-party services. It only stores your chosen language in your browser (local storage) to remember it on your next visit.</p>
     <h3>If you contact me</h3>
     <p>If you write to me by email or WhatsApp, I will use your details only to reply to your enquiry and, if we agree to work together, to manage the project. WhatsApp is a Meta Platforms service subject to its own privacy policy.</p>
     <h3>Hosting</h3>
@@ -157,6 +161,7 @@ const ES_EXTRA = {
   'ch.subject': 'Consulta sobre un proyecto web',
   'ch.waText': 'Hola, me gustaría hablar sobre un proyecto web.'
 };
+ES_EXTRA['pm.back'] = 'Volver al portfolio';
 
 /* Capture the Spanish originals straight from the markup */
 const ES = { ...ES_EXTRA };
@@ -173,118 +178,206 @@ let lang = 'es';
 const t = key => (lang === 'en' ? EN[key] : ES[key]) ?? ES[key] ?? '';
 
 /* =================================================================
-   PROJECTS (concept work — clearly labelled, no invented results)
+   PROJECTS (fictional concepts, clearly labelled)
    ================================================================= */
 const PROJECTS = {
   rest: {
     title: 'Casa Brisa',
-    es: {
-      eyebrow: 'Proyecto conceptual · Restaurante',
-      desc: 'Concepto de web para un restaurante de cocina mediterránea en la costa. La carta y la reserva están siempre a un toque, y la fotografía del local marca el tono desde la primera pantalla.',
-      goals: ['Que reservar mesa sea la acción más visible en cada página', 'Carta legible en el móvil, sin archivos PDF', 'Transmitir el ambiente del local antes de la visita'],
-      tags: ['Carta digital', 'Reservas', 'Ubicación y horarios', 'Versión en inglés'],
-      pages: ['Inicio', 'Carta', 'Móvil']
-    },
-    en: {
-      eyebrow: 'Concept project · Restaurant',
-      desc: 'A website concept for a Mediterranean restaurant on the coast. The menu and bookings are always one tap away, and photography of the venue sets the tone from the first screen.',
-      goals: ['Make booking a table the most visible action on every page', 'A menu that reads well on phones, no PDFs', 'Convey the atmosphere before guests arrive'],
-      tags: ['Digital menu', 'Bookings', 'Location & opening hours', 'Spanish/English'],
-      pages: ['Home', 'Menu', 'Mobile']
-    },
-    page: `
-      <div class="s-nav"><b>Casa Brisa</b><span>Carta</span><span>Reservas</span><span>Contacto</span></div>
-      <strong class="s-page-title">La carta</strong>
-      <ul class="s-menu">
-        <li><span>Arroz del senyoret</span><span>18</span></li>
-        <li><span>Pescado del día a la brasa</span><span>24</span></li>
-        <li><span>Arroz negro</span><span>17</span></li>
-        <li><span>Gamba roja de Dénia</span><span>s/m</span></li>
-        <li><span>Fideuà</span><span>16</span></li>
-        <li><span>Ensalada de tomate y salazones</span><span>12</span></li>
-        <li><span>Coca de verduras</span><span>9</span></li>
-        <li><span>Flan de la casa</span><span>6</span></li>
-      </ul>`,
-    mobile: `
-      <div class="s-nav"><b>Casa Brisa</b><span>☰</span></div>
-      <strong class="s-m-title">Cocina de mercado frente al mar.</strong>
-      <p class="s-m-text">Arroces, pescado del día y producto local.</p>
-      <div class="s-photo s-photo--sea"></div>
-      <em class="s-btn">Reservar mesa</em>`
-  },
-  home: {
-    title: 'Mirador',
-    es: {
-      eyebrow: 'Proyecto conceptual · Inmobiliaria',
-      desc: 'Concepto de web para una inmobiliaria de la Costa Blanca. Búsqueda sencilla, fichas de vivienda claras y contacto directo con el agente desde cada propiedad.',
-      goals: ['Encontrar una vivienda en pocos pasos', 'Fichas con la información que el comprador busca primero', 'Contacto directo con el agente desde cada ficha'],
-      tags: ['Buscador', 'Fichas de propiedad', 'Captación de vendedores', 'Multidioma'],
-      pages: ['Inicio', 'Ficha de vivienda', 'Móvil']
-    },
-    en: {
-      eyebrow: 'Concept project · Estate agency',
-      desc: 'A website concept for a Costa Blanca estate agency. Simple search, clear property pages and a direct line to the agent from every listing.',
-      goals: ['Find a property in just a few steps', 'Listings that show what buyers look for first', 'Contact the agent directly from every listing'],
-      tags: ['Property search', 'Listing pages', 'Seller enquiries', 'Multilingual'],
-      pages: ['Home', 'Property page', 'Mobile']
-    },
-    page: `
-      <div class="s-nav"><b>Mirador</b><span>Viviendas</span><span>Vender</span><span>Contacto</span></div>
-      <strong class="s-page-title">Villa en Jávea</strong>
-      <div class="s-detail">
-        <div class="s-photo s-photo--villa"></div>
-        <ul class="s-facts">
-          <li><span>Habitaciones</span><span>4</span></li>
-          <li><span>Baños</span><span>3</span></li>
-          <li><span>Superficie</span><span>220 m²</span></li>
-          <li><span>Parcela</span><span>900 m²</span></li>
-          <li><span>Vistas</span><span>Mar</span></li>
-          <em class="s-btn">Contactar con el agente</em>
-        </ul>
-      </div>`,
-    mobile: `
-      <div class="s-nav"><b>Mirador</b><span>☰</span></div>
-      <strong class="s-m-title">Viviendas con vistas en la Costa Blanca.</strong>
-      <div class="s-photo s-photo--villa"></div>
-      <p class="s-m-text">Villa · Jávea — 4 hab · 220 m²</p>
-      <em class="s-btn">Buscar vivienda</em>`
+    category: 'restaurant',
+    cover: 'attached_assets/generated_images/casa-brisa-room.jpg'
   },
   barb: {
     title: 'Navaja',
-    es: {
-      eyebrow: 'Proyecto conceptual · Barbería',
-      desc: 'Concepto de web para una barbería de barrio. Servicios y duración a la vista, y una cita que se pide en segundos desde el móvil.',
-      goals: ['Pedir cita en menos de un minuto', 'Servicios y duraciones claros, sin letra pequeña', 'Una identidad reconocible a primera vista'],
-      tags: ['Cita online', 'Servicios', 'Equipo', 'Horarios'],
-      pages: ['Inicio', 'Pedir cita', 'Móvil']
-    },
-    en: {
-      eyebrow: 'Concept project · Barbershop',
-      desc: 'A website concept for a neighbourhood barbershop. Services and timings in plain sight, and an appointment that takes seconds to book from a phone.',
-      goals: ['Book an appointment in under a minute', 'Clear services and timings, no small print', 'An identity you recognise at first glance'],
-      tags: ['Online booking', 'Services', 'Team', 'Opening hours'],
-      pages: ['Home', 'Book', 'Mobile']
-    },
-    page: `
-      <div class="s-nav"><b>Navaja</b><span>Servicios</span><span>Equipo</span><span>Cita</span></div>
-      <strong class="s-page-title">PIDE TU CITA</strong>
-      <div class="s-slots">
-        <span>Lun 10:00</span><span>Lun 11:30</span><span class="on">Mar 10:30</span><span>Mar 17:00</span>
-        <span>Mié 12:00</span><span>Jue 18:30</span><span>Vie 16:00</span><span>Sáb 10:00</span>
-      </div>
-      <ul class="s-list">
-        <li><span>Corte clásico</span><span>30 min</span></li>
-        <li><span>Corte + barba</span><span>50 min</span></li>
-      </ul>`,
-    mobile: `
-      <div class="s-nav"><b>Navaja</b><span>☰</span></div>
-      <strong class="s-m-title">Corte, barba y calma.</strong>
-      <ul class="s-list">
-        <li><span>Corte clásico</span><span>30 min</span></li>
-        <li><span>Arreglo de barba</span><span>20 min</span></li>
-        <li><span>Afeitado a navaja</span><span>40 min</span></li>
-      </ul>
-      <em class="s-btn">Pedir cita</em>`
+    category: 'barbershop',
+    cover: 'attached_assets/generated_images/navaja-barber.jpg'
+  },
+  hotel: {
+    title: 'Casa Llum',
+    category: 'hotel',
+    cover: 'attached_assets/generated_images/casa-llum-architecture.jpg'
+  }
+};
+
+const EXPERIENCE_COPY = {
+  es: {
+    concept: 'Concepto ficticio · Experiencia demostrativa',
+    demo: 'Demostración: no se envían reservas reales.',
+    explore: 'Explorar la web',
+    book: 'Reservar',
+    menu: 'Carta',
+    story: 'Filosofía',
+    visit: 'Visítanos',
+    services: 'Servicios',
+    team: 'Equipo',
+    gallery: 'Galería',
+    rooms: 'Habitaciones',
+    amenities: 'La casa',
+    experiences: 'Experiencias',
+    demoTitle: 'Solo una demostración',
+    demoSent: 'Solicitud de ejemplo completada. No se ha enviado ni guardado ninguna reserva.',
+    select: 'Selecciona',
+    date: 'Fecha',
+    time: 'Hora',
+    guests: 'Personas',
+    name: 'Nombre',
+    email: 'Email',
+    send: 'Comprobar disponibilidad',
+    sendBooking: 'Solicitar cita',
+    checkin: 'Entrada',
+    checkout: 'Salida',
+    room: 'Habitación',
+    details: 'Ver detalles',
+    hide: 'Ocultar detalles',
+    from: 'Desde',
+    perNight: '/ noche · precio conceptual',
+    perService: 'precio conceptual',
+    opens: 'Horario conceptual',
+    location: 'Ubicación conceptual',
+    instagram: 'Un vistazo más de cerca',
+    visitCta: 'Cómo llegar',
+    note: 'Todos los nombres, precios, horarios y datos de este sitio son ficticios y forman parte de un concepto de diseño.',
+    choose: 'Elegir habitación',
+    selected: 'Seleccionada',
+    kind: 'Concepto de diseño',
+    phone: 'Sin teléfono real en esta demo',
+    address: 'Ubicación por definir',
+    opening: 'Mar–dom · 13:00–16:00 y 20:00–23:00',
+    barberHours: 'Mar–sáb · 10:00–20:00',
+    hotelHours: 'Recepción · 08:00–22:00',
+    hotelAddress: 'Ubicación por definir',
+    restaurantHero: 'Cocina de mercado,<br>hecha con tiempo.',
+    restaurantIntro: 'Producto de temporada, brasas y una mesa bañada por la luz.',
+    restaurantStory: 'Cocina honesta,<br>lugar para quedarse.',
+    restaurantStoryText: 'Una carta breve que sigue el mercado. Pescado de lonja, arroces hechos al momento y verduras de pequeños productores. Este relato y sus platos son parte del concepto.',
+    restaurantFeature: 'Del mercado<br>a la mesa.',
+    restaurantFeatureText: 'Pescado de temporada, fuego lento y producto de pequeños productores.',
+    menuTitle: 'La carta',
+    menuIntro: 'Una selección de temporada. Precios orientativos de este concepto.',
+    reserveTitle: 'Guarda sitio<br>en la mesa.',
+    reserveIntro: 'Elige día, hora y comensales para probar el flujo de reserva.',
+    galleryNote: 'La luz cambia, la mesa permanece.',
+    barberHero: 'Precisión.<br>Sin prisa.',
+    barberIntro: 'Barbería contemporánea, atención sin prisa y un corte pensado para ti.',
+    barberStory: 'El detalle<br>está en el oficio.',
+    barberStoryText: 'Una silla, buenas herramientas y tiempo para hacerlo bien. Navaja es una identidad ficticia creada para mostrar una experiencia de barbería directa y actual.',
+    barberBookTitle: 'Tu próxima cita,<br>sin llamadas.',
+    barberBookIntro: 'Elige un servicio y una hora para probar el flujo. Esta demo no confirma citas reales.',
+    barberTeamTitle: 'Quienes están detrás',
+    barberTeamIntro: 'Perfiles de equipo ilustrativos, no personas reales.',
+    barberRole1: 'Barbero · corte y textura',
+    barberRole2: 'Especialista · barba y acabado',
+    hotelHero: 'Un lugar para<br>volver a la calma.',
+    hotelIntro: 'Arquitectura serena, materiales naturales y un refugio pensado para desconectar.',
+    hotelStory: 'La arquitectura<br>de bajar el ritmo.',
+    hotelStoryText: 'Casa Llum imagina una pequeña casa de huéspedes entre piedra clara, sombra y mar. Cada estancia está pensada para dejar espacio al paisaje.',
+    hotelRoomTitle: 'Dormir despacio.',
+    hotelRoomIntro: 'Dos maneras de habitar la casa. Tarifas ficticias por noche.',
+    hotelBookingTitle: 'Empieza por<br>elegir las fechas.',
+    hotelBookingIntro: 'Prueba el buscador de estancias. No consulta disponibilidad real.',
+    hotelExperiencesTitle: 'Más allá de la habitación.',
+    hotelExperiencesText: 'Desayuno de temporada, un baño al atardecer y rutas para descubrir la costa sin prisa.',
+    hotelDiningTitle: 'Una mesa que forma parte de la estancia.',
+    hotelDiningText: 'Una propuesta breve para empezar el día y alargar la sobremesa: producto de temporada, cocina sencilla y una carta que cambia con el mercado.',
+    menuCategories: [
+      { id:'starters', label:'Para empezar', items:[['Tomate de temporada, salazones y albahaca','14 €'],['Alcachofa a la brasa, almendra','16 €'],['Pan de masa madre y aceite de oliva','6 €']] },
+      { id:'main', label:'Del fuego', items:[['Arroz del senyoret (mín. 2 personas)','24 €'],['Pescado de lonja a la brasa','s/m'],['Arroz de verduras de temporada','21 €']] },
+      { id:'dessert', label:'Algo dulce', items:[['Tarta tibia de almendra','9 €'],['Fruta de temporada y hierbaluisa','8 €'],['Flan de la casa','7 €']] }
+    ],
+    servicesList: [['Corte a tijera','45 min','32 €'],['Corte clásico','35 min','27 €'],['Barba y toalla caliente','30 min','22 €'],['Corte + barba','60 min','44 €']],
+    roomsList: [
+      {id:'patio',name:'Habitación Patio',detail:'Una estancia luminosa que se abre al patio de olivos. Cama king, ducha de piedra y desayuno de temporada.',price:'210 €',image:'attached_assets/generated_images/casa-llum-room.jpg',alt:'Interior sereno de una habitación del concepto hotel Casa Llum'},
+      {id:'mar',name:'Suite Llum',detail:'Una estancia amplia, cama baja y piezas artesanales en tonos de oliva y piedra.',price:'285 €',image:'attached_assets/generated_images/casa-llum-suite.jpg',alt:'Suite serena del concepto de hotel Casa Llum'}
+    ]
+  },
+  en: {
+    concept: 'Fictional concept · Demonstration',
+    demo: 'Demo only: reservations are not sent.',
+    explore: 'Explore website',
+    book: 'Book',
+    menu: 'Menu',
+    story: 'Our approach',
+    visit: 'Visit',
+    services: 'Services',
+    team: 'Team',
+    gallery: 'Gallery',
+    rooms: 'Rooms',
+    amenities: 'The house',
+    experiences: 'Experiences',
+    demoTitle: 'Demonstration only',
+    demoSent: 'Example request complete. No reservation was sent or stored.',
+    select: 'Choose',
+    date: 'Date',
+    time: 'Time',
+    guests: 'Guests',
+    name: 'Name',
+    email: 'Email',
+    send: 'Check availability',
+    sendBooking: 'Request an appointment',
+    checkin: 'Check-in',
+    checkout: 'Check-out',
+    room: 'Room',
+    details: 'View details',
+    hide: 'Hide details',
+    from: 'From',
+    perNight: '/ night · concept price',
+    perService: 'concept price',
+    opens: 'Concept opening hours',
+    location: 'Concept location',
+    instagram: 'A closer look',
+    visitCta: 'Get directions',
+    note: 'All names, prices, opening times and details on this website are fictional and part of a design concept.',
+    choose: 'Choose room',
+    selected: 'Selected',
+    kind: 'Design concept',
+    phone: 'No real phone number in this demo',
+    address: 'Location to be determined',
+    opening: 'Tue–Sun · 1–4 pm and 8–11 pm',
+    barberHours: 'Tue–Sat · 10 am–8 pm',
+    hotelHours: 'Reception · 8 am–10 pm',
+    hotelAddress: 'Location to be determined',
+    restaurantHero: 'Market-led cooking,<br>made with care.',
+    restaurantIntro: 'Seasonal produce, open fire and a table in soft natural light.',
+    restaurantStory: 'Honest cooking,<br>room to linger.',
+    restaurantStoryText: 'A short menu shaped by the market. Fresh-caught fish, rice made to order and vegetables from small growers. This story and its dishes are part of the concept.',
+    restaurantFeature: 'From the market<br>to the table.',
+    restaurantFeatureText: 'Seasonal fish, slow fire and produce from small growers.',
+    menuTitle: 'The menu',
+    menuIntro: 'A seasonal selection. Concept prices for demonstration.',
+    reserveTitle: 'Save your place<br>at the table.',
+    reserveIntro: 'Choose a date, time and party size to try the booking flow.',
+    galleryNote: 'The light changes; the table remains.',
+    barberHero: 'Precision.<br>No rush.',
+    barberIntro: 'Contemporary barbering, unhurried service and a cut made for you.',
+    barberStory: 'The detail<br>is in the craft.',
+    barberStoryText: 'One chair, good tools and time to do things properly. Navaja is a fictional identity showing a direct, contemporary barbershop experience.',
+    barberBookTitle: 'Your next appointment,<br>without a phone call.',
+    barberBookIntro: 'Choose a service and time to try the flow. This demo does not confirm real appointments.',
+    barberTeamTitle: 'The people behind it',
+    barberTeamIntro: 'Illustrative team profiles, not real people.',
+    barberRole1: 'Barber · cut and texture',
+    barberRole2: 'Specialist · beard and finish',
+    hotelHero: 'A place to<br>find your quiet.',
+    hotelIntro: 'Calm architecture, natural materials and a place designed to slow down.',
+    hotelStory: 'Architecture<br>for slowing down.',
+    hotelStoryText: 'Casa Llum imagines a small guesthouse of pale stone, shade and sea. Each stay leaves room for the landscape.',
+    hotelRoomTitle: 'Sleep a little slower.',
+    hotelRoomIntro: 'Two ways to stay in the house. Fictional rates per night.',
+    hotelBookingTitle: 'Start with<br>your dates.',
+    hotelBookingIntro: 'Try the stay finder. It does not check real availability.',
+    hotelExperiencesTitle: 'Beyond the room.',
+    hotelExperiencesText: 'A seasonal breakfast, a swim at dusk and routes for discovering the coast without rushing.',
+    hotelDiningTitle: 'A table that is part of the stay.',
+    hotelDiningText: 'A short offering for the start of the day and a longer lunch: seasonal produce, simple cooking and a menu that follows the market.',
+    menuCategories: [
+      { id:'starters', label:'To begin', items:[['Seasonal tomato, cured fish and basil','€14'],['Charred artichoke, almond','€16'],['Sourdough and olive oil','€6']] },
+      { id:'main', label:'From the fire', items:[['Senyoret rice (min. 2 people)','€24'],['Market fish from the grill','m.p.'],['Seasonal vegetable rice','€21']] },
+      { id:'dessert', label:'Something sweet', items:[['Warm almond cake','€9'],['Seasonal fruit and lemon verbena','€8'],['House flan','€7']] }
+    ],
+    servicesList: [['Scissor cut','45 min','€32'],['Classic cut','35 min','€27'],['Beard & hot towel','30 min','€22'],['Cut + beard','60 min','€44']],
+    roomsList: [
+      {id:'patio',name:'Patio Room',detail:'A light-filled room opening onto an olive courtyard. King bed, stone shower and seasonal breakfast.',price:'€210',image:'attached_assets/generated_images/casa-llum-room.jpg',alt:'Quiet interior of a Casa Llum concept hotel room'},
+      {id:'mar',name:'Llum Suite',detail:'A generous room, low bed and crafted details in olive and stone tones.',price:'€285',image:'attached_assets/generated_images/casa-llum-suite.jpg',alt:'Quiet suite in the Casa Llum hotel concept'}
+    ]
   }
 };
 
@@ -472,14 +565,15 @@ function applyLang(next, persist) {
   if (heroShown) heroTitle.classList.add('words-in');
 
   renderContact();
-  if (openKey) fillModal(openKey);
+  if (openKey) renderExperience(openKey);
 
   if (persist) { try { localStorage.setItem('lang', lang); } catch (_) { /* storage unavailable */ } }
 }
 
-$$('[data-lang]').forEach(b => b.addEventListener('click', () => {
-  if (b.dataset.lang !== lang) applyLang(b.dataset.lang, true);
-}));
+document.addEventListener('click', e => {
+  const button = e.target.closest('[data-lang]');
+  if (button && button.dataset.lang !== lang) applyLang(button.dataset.lang, true);
+});
 
 /* =================================================================
    PORTFOLIO SLIDER
@@ -555,78 +649,217 @@ document.addEventListener('keydown', e => {
 });
 
 /* =================================================================
-   PROJECT MODAL
+   INTERACTIVE CONCEPT WEBSITES
    ================================================================= */
 const overlay  = $('#pmOverlay');
-const pmTrack  = $('#pmTrack');
-const pmPrev   = $('#pmPrev');
-const pmNext   = $('#pmNext');
 const pmClose  = $('#pmClose');
+const experienceRoot = $('#experienceRoot');
 let openKey    = null;
-let gIndex     = 0;
-let gTotal     = 0;
 let lastFocus  = null;
 
-function screenEl(key, inner) {
-  const s = document.createElement('div');
-  s.className = `screen screen--${key}`;
-  s.innerHTML = `<div class="screen__bar"><i></i><i></i><i></i><span>${PROJECTS[key].title.toLowerCase()}</span></div><div class="screen__body">${inner}</div>`;
-  return s;
+function expHeader(key, nav) {
+  const project = PROJECTS[key];
+  const copy = EXPERIENCE_COPY[lang];
+  return `
+    <header class="exp-nav exp-nav--${project.category}">
+      <a href="#exp-top" class="exp-brand" data-exp-link>${project.title}<span>.</span></a>
+      <nav aria-label="${lang === 'es' ? 'Navegación del concepto' : 'Concept navigation'}">
+        ${nav.map(item => `<a href="#${item[0]}" data-exp-link>${item[1]}</a>`).join('')}
+      </nav>
+      <div class="exp-tools">
+        <span class="exp-demo-tag">${lang === 'es' ? 'Concepto' : 'Concept'}</span>
+        <div class="lang exp-lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="${lang === 'es'}">ES</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="${lang === 'en'}">EN</button>
+        </div>
+      </div>
+    </header>`;
 }
 
-function buildFrames(key) {
-  pmTrack.textContent = '';
-  const p = PROJECTS[key];
-
-  const f1 = document.createElement('div');
-  f1.className = 'pm-frame';
-  const home = $(`.slide[data-project="${key}"] .screen`).cloneNode(true);
-  home.classList.remove('slide__trigger');
-  f1.appendChild(home);
-
-  const f2 = document.createElement('div');
-  f2.className = 'pm-frame';
-  f2.appendChild(screenEl(key, p.page));
-
-  const f3 = document.createElement('div');
-  f3.className = 'pm-frame pm-frame--mobile';
-  f3.appendChild(screenEl(key, p.mobile));
-
-  [f1, f2, f3].forEach(f => { f.setAttribute('aria-hidden', 'true'); pmTrack.appendChild(f); });
-  gTotal = 3;
+function expFooter(key, copy) {
+  return `<footer class="exp-footer exp-footer--${PROJECTS[key].category}">
+    <a href="#exp-top" class="exp-footer__brand" data-exp-link>${PROJECTS[key].title}<span>.</span></a>
+    <p>${copy.note} ${lang === 'es' ? 'Imágenes generadas con IA. Las vistas sociales son ilustrativas, sin conexión a cuentas reales.' : 'AI-generated imagery. Social previews are illustrative and not connected to real accounts.'}</p><span>${copy.concept}</span>
+  </footer>`;
 }
 
-function fillModal(key) {
-  const p = PROJECTS[key];
-  const d = p[lang];
-  $('#pmEyebrow').textContent = d.eyebrow;
-  $('#pmTitle').textContent   = p.title;
-  $('#pmDesc').textContent    = d.desc;
-
-  const goals = $('#pmGoals'); goals.textContent = '';
-  d.goals.forEach(g => { const li = document.createElement('li'); li.textContent = g; goals.appendChild(li); });
-  const tags = $('#pmTags'); tags.textContent = '';
-  d.tags.forEach(g => { const li = document.createElement('li'); li.textContent = g; tags.appendChild(li); });
-
-  gGoTo(gIndex);
+function renderRestaurant(copy) {
+  const categories = copy.menuCategories;
+  const first = categories[0];
+  const menuMarkup = first.items.map(([dish, price]) => `<li><span>${dish}</span><b>${price}</b></li>`).join('');
+  const categoryButtons = categories.map((cat, i) => `<button type="button" class="exp-tab" data-menu-category="${cat.id}" aria-pressed="${i === 0}">${cat.label}</button>`).join('');
+  return `
+    <div class="experience experience--restaurant" id="exp-top">
+      ${expHeader('rest', [['exp-menu',copy.menu],['exp-story',copy.story],['exp-visit',copy.visit],['exp-booking',copy.book]])}
+      <main>
+        <section class="exp-hero exp-hero--restaurant">
+          <img class="exp-hero__image" src="${PROJECTS.rest.cover}" alt="${lang === 'es' ? 'Interior de un restaurante ficticio' : 'Interior of a fictional restaurant'}" fetchpriority="high" />
+          <div class="exp-hero__wash"></div>
+          <div class="exp-hero__content"><p class="exp-eyebrow">${copy.concept}</p><h1 id="experienceTitle">${copy.restaurantHero}</h1><p>${copy.restaurantIntro}</p><a class="exp-button exp-button--light" href="#exp-booking" data-exp-link>${copy.book}<span aria-hidden="true">↗</span></a></div>
+          <span class="exp-hero__index">01 / 03</span>
+        </section>
+        <section class="exp-section exp-menu" id="exp-menu">
+          <div class="exp-section__head"><p class="exp-eyebrow">01 — ${copy.menu}</p><div><h2>${copy.menuTitle}</h2><p>${copy.menuIntro}</p></div></div>
+          <div class="exp-tabs" role="group" aria-label="${copy.menu}">${categoryButtons}</div>
+          <ul class="exp-menu-list" id="expMenuList">${menuMarkup}</ul>
+        </section>
+        <section class="exp-feature">
+          <div class="exp-feature__text"><p class="exp-eyebrow">DEL MERCADO · DE TEMPORADA</p><h2>${copy.restaurantFeature}</h2><p>${copy.restaurantFeatureText}</p><a class="exp-text-link" href="#exp-booking" data-exp-link>${copy.book} <span aria-hidden="true">↗</span></a></div>
+          <img src="attached_assets/generated_images/casa-brisa-dish.jpg" alt="${lang === 'es' ? 'Pescado a la brasa con verduras de temporada' : 'Grilled fish with seasonal vegetables'}" loading="lazy" />
+        </section>
+        <section class="exp-story exp-story--restaurant" id="exp-story">
+          <img src="attached_assets/generated_images/casa-brisa-room.jpg" alt="${lang === 'es' ? 'Mesa preparada en el comedor del concepto Casa Brisa' : 'Set table in the Casa Brisa concept dining room'}" loading="lazy" />
+          <div><p class="exp-eyebrow">02 — ${copy.story}</p><h2>${copy.restaurantStory}</h2><p>${copy.restaurantStoryText}</p></div>
+        </section>
+        <section class="exp-booking exp-booking--restaurant" id="exp-booking">
+          <div><p class="exp-eyebrow">03 — ${copy.book}</p><h2>${copy.reserveTitle}</h2><p>${copy.reserveIntro}</p><p class="exp-demo-note">${copy.demo}</p></div>
+          <form class="exp-form" data-booking="restaurant">
+            <label>${copy.date}<input type="date" name="date" required data-min-today /></label>
+            <label>${copy.time}<select name="time" required><option value="">${copy.select}</option><option>13:30</option><option>14:30</option><option>20:00</option><option>21:00</option></select></label>
+            <label>${copy.guests}<select name="guests" required><option value="">${copy.select}</option>${[1,2,3,4,5,6].map(n => `<option value="${n}">${n}</option>`).join('')}</select></label>
+            <button class="exp-button exp-button--dark" type="submit">${copy.send}<span aria-hidden="true">↗</span></button>
+            <p class="exp-form-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="exp-visit exp-visit--restaurant" id="exp-visit">
+          <div><p class="exp-eyebrow">04 — ${copy.visit}</p><h2>${copy.galleryNote}</h2></div>
+          <div class="exp-visit__details"><p><b>${copy.location}</b><br>${copy.address}</p><p><b>${copy.opens}</b><br>${copy.opening}</p><p><b>${lang === 'es' ? 'Contacto' : 'Contact'}</b><br>${copy.phone}</p></div>
+          <div class="exp-social"><p class="exp-eyebrow">INSTAGRAM · ${lang === 'es' ? 'VISTA DE CONCEPTO' : 'CONCEPT PREVIEW'}</p><p>${copy.instagram}</p><div><img src="attached_assets/generated_images/casa-brisa-dish.jpg" alt="" loading="lazy" /><img src="attached_assets/generated_images/casa-brisa-room.jpg" alt="" loading="lazy" /><img src="attached_assets/generated_images/casa-brisa-dish.jpg" alt="" loading="lazy" /></div></div>
+        </section>
+      </main>
+      ${expFooter('rest',copy)}
+    </div>`;
 }
 
-function gGoTo(i) {
-  gIndex = Math.max(0, Math.min(i, gTotal - 1));
-  pmTrack.style.transform = `translateX(${-gIndex * 100}%)`;
-  $('#pmCounter').textContent = `${gIndex + 1} / ${gTotal}`;
-  pmPrev.disabled = gIndex === 0;
-  pmNext.disabled = gIndex === gTotal - 1;
-  if (openKey) $('#pmPage').textContent = PROJECTS[openKey][lang].pages[gIndex];
+function renderBarbershop(copy) {
+  const serviceRows = copy.servicesList.map(([name, duration, price], i) => `<li><span class="exp-service__num">0${i + 1}</span><span class="exp-service__name">${name}<small>${duration}</small></span><b>${price}</b></li>`).join('');
+  return `
+    <div class="experience experience--barbershop" id="exp-top">
+      ${expHeader('barb', [['exp-services',copy.services],['exp-team',copy.team],['exp-gallery',copy.gallery],['exp-booking',copy.book]])}
+      <main>
+        <section class="exp-hero exp-hero--barber">
+          <img class="exp-hero__image" src="${PROJECTS.barb.cover}" alt="${lang === 'es' ? 'Barbero trabajando en un corte en el concepto Navaja' : 'Barber working on a haircut in the Navaja concept'}" fetchpriority="high" />
+          <div class="exp-hero__wash"></div>
+          <div class="exp-hero__content"><p class="exp-eyebrow">${copy.concept}</p><h1 id="experienceTitle">${copy.barberHero}</h1><p>${copy.barberIntro}</p><a class="exp-button exp-button--light" href="#exp-booking" data-exp-link>${copy.book}<span aria-hidden="true">↗</span></a></div>
+          <span class="exp-hero__index">Nº 01 · NAVAJA</span>
+        </section>
+        <section class="exp-section exp-services" id="exp-services">
+          <div class="exp-section__head"><p class="exp-eyebrow">01 — ${copy.services}</p><div><h2>${lang === 'es' ? 'Un buen corte empieza escuchando.' : 'A good cut starts by listening.'}</h2><p>${lang === 'es' ? 'Servicios y tarifas ficticias para este concepto.' : 'Fictional services and prices for this concept.'}</p></div></div>
+          <ul class="exp-service-list">${serviceRows}</ul>
+        </section>
+        <section class="exp-story exp-story--barber" id="exp-team">
+          <div><p class="exp-eyebrow">02 — ${copy.team}</p><h2>${copy.barberStory}</h2><p>${copy.barberStoryText}</p><p class="exp-demo-note">${copy.barberTeamIntro}</p></div>
+          <div class="exp-barber-team">
+            <h3>${copy.barberTeamTitle}</h3>
+            <div class="exp-barber-team__grid">
+              <article class="exp-barber-card"><img src="attached_assets/generated_images/navaja-barber.jpg" alt="${lang === 'es' ? 'Barbero trabajando, perfil ilustrativo del concepto Navaja' : 'Barber at work, an illustrative profile for the Navaja concept'}" loading="lazy" /><div><span>01</span><b>${copy.barberRole1}</b></div></article>
+              <article class="exp-barber-card"><img src="attached_assets/generated_images/navaja-detail.jpg" alt="${lang === 'es' ? 'Detalle de un corte, perfil ilustrativo del concepto Navaja' : 'Haircut detail, an illustrative profile for the Navaja concept'}" loading="lazy" /><div><span>02</span><b>${copy.barberRole2}</b></div></article>
+            </div>
+          </div>
+        </section>
+        <section class="exp-gallery exp-gallery--barber" id="exp-gallery">
+          <div class="exp-gallery__head"><p class="exp-eyebrow">03 — ${copy.gallery}</p><h2>${lang === 'es' ? 'Un espacio hecho para el oficio.' : 'A space made for the craft.'}</h2></div>
+          <div class="exp-gallery__grid"><img src="attached_assets/generated_images/navaja-barber.jpg" alt="${lang === 'es' ? 'Sesión de barbería del concepto Navaja' : 'Barber session in the Navaja concept'}" loading="lazy" /><img src="attached_assets/generated_images/navaja-detail.jpg" alt="${lang === 'es' ? 'Detalle de tijeras y corte' : 'Scissors and haircut detail'}" loading="lazy" /></div>
+        </section>
+        <section class="exp-booking exp-booking--barber" id="exp-booking">
+          <div><p class="exp-eyebrow">04 — ${copy.book}</p><h2>${copy.barberBookTitle}</h2><p>${copy.barberBookIntro}</p><p class="exp-demo-note">${copy.demo}</p></div>
+          <form class="exp-form" data-booking="barber">
+            <label>${lang === 'es' ? 'Servicio' : 'Service'}<select name="service" required><option value="">${copy.select}</option>${copy.servicesList.map(([name,,price]) => `<option value="${name}">${name} — ${price}</option>`).join('')}</select></label>
+            <label>${copy.date}<input type="date" name="date" required data-min-today /></label>
+            <label>${copy.time}<select name="time" required><option value="">${copy.select}</option><option>10:00</option><option>11:30</option><option>14:00</option><option>16:30</option><option>18:00</option></select></label>
+            <button class="exp-button exp-button--brass" type="submit">${copy.sendBooking}<span aria-hidden="true">↗</span></button>
+            <p class="exp-form-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="exp-visit exp-visit--barber" id="exp-visit">
+          <div><p class="exp-eyebrow">05 — ${copy.visit}</p><h2>${lang === 'es' ? 'El barrio también forma parte del corte.' : 'The neighbourhood is part of the cut.'}</h2></div>
+          <div class="exp-visit__details"><p><b>${copy.location}</b><br>${copy.address}</p><p><b>${copy.opens}</b><br>${copy.barberHours}</p><p><b>${lang === 'es' ? 'Redes' : 'Social'}</b><br>${lang === 'es' ? 'Galería de concepto, sin cuenta real' : 'Concept gallery, no real account'}</p></div>
+        </section>
+      </main>
+      ${expFooter('barb',copy)}
+    </div>`;
+}
+
+function renderHotel(copy) {
+  const rooms = copy.roomsList.map((room, i) => `
+    <article class="exp-room">
+      <img src="${room.image}" alt="${room.alt}" loading="lazy" />
+      <div class="exp-room__info"><p class="exp-eyebrow">0${i + 1} · ${copy.rooms}</p><h3>${room.name}</h3><p>${copy.from} <b>${room.price}</b> ${copy.perNight}</p>
+        <button class="exp-room__details" type="button" data-room-details="${room.id}" aria-expanded="false">${copy.details}<span aria-hidden="true">+</span></button>
+        <p class="exp-room__description" id="room-detail-${room.id}" hidden>${room.detail}</p>
+        <button class="exp-text-link" type="button" data-room-choose="${room.id}">${copy.choose} <span aria-hidden="true">↗</span></button>
+      </div>
+    </article>`).join('');
+  const amenities = lang === 'es'
+    ? ['Desayuno de temporada','Patio de olivos','Acceso a calas cercanas','Bicicletas para huéspedes']
+    : ['Seasonal breakfast','Olive courtyard','Access to nearby coves','Guest bicycles'];
+  return `
+    <div class="experience experience--hotel" id="exp-top">
+      ${expHeader('hotel', [['exp-rooms',copy.rooms],['exp-house',copy.amenities],['exp-gallery',copy.gallery],['exp-booking',copy.book]])}
+      <main>
+        <section class="exp-hero exp-hero--hotel">
+          <img class="exp-hero__image" src="${PROJECTS.hotel.cover}" alt="${lang === 'es' ? 'Patio de piedra y olivo en el concepto Casa Llum' : 'Stone courtyard and olive tree in the Casa Llum concept'}" fetchpriority="high" />
+          <div class="exp-hero__wash"></div>
+          <div class="exp-hero__content"><p class="exp-eyebrow">${copy.concept}</p><h1 id="experienceTitle">${copy.hotelHero}</h1><p>${copy.hotelIntro}</p><a class="exp-button exp-button--light" href="#exp-booking" data-exp-link>${copy.book}<span aria-hidden="true">↗</span></a></div>
+          <span class="exp-hero__index">CASA LLUM · 03</span>
+        </section>
+        <section class="exp-stay-search" id="exp-booking">
+          <div><p class="exp-eyebrow">01 — ${copy.book}</p><h2>${copy.hotelBookingTitle}</h2><p>${copy.hotelBookingIntro}</p></div>
+          <form class="exp-form exp-form--hotel" data-booking="hotel">
+            <label>${copy.checkin}<input type="date" name="checkin" required data-min-today /></label>
+            <label>${copy.checkout}<input type="date" name="checkout" required data-min-today /></label>
+            <label>${copy.guests}<select name="guests" required><option value="">${copy.select}</option>${[1,2,3,4].map(n => `<option value="${n}">${n}</option>`).join('')}</select></label>
+            <label>${copy.room}<select name="room" id="hotelRoom" required><option value="">${copy.select}</option>${copy.roomsList.map(r => `<option value="${r.id}">${r.name}</option>`).join('')}</select></label>
+            <button class="exp-button exp-button--dark" type="submit">${copy.send}<span aria-hidden="true">↗</span></button>
+            <p class="exp-form-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="exp-section exp-rooms" id="exp-rooms">
+          <div class="exp-section__head"><p class="exp-eyebrow">02 — ${copy.rooms}</p><div><h2>${copy.hotelRoomTitle}</h2><p>${copy.hotelRoomIntro}</p></div></div>
+          <div class="exp-room-grid">${rooms}</div>
+        </section>
+        <section class="exp-story exp-story--hotel" id="exp-house">
+          <div><p class="exp-eyebrow">03 — ${copy.amenities}</p><h2>${copy.hotelStory}</h2><p>${copy.hotelStoryText}</p><ul class="exp-amenities">${amenities.map(item => `<li>${item}</li>`).join('')}</ul></div>
+          <img src="attached_assets/generated_images/casa-llum-room.jpg" alt="${lang === 'es' ? 'Habitación clara del concepto hotel Casa Llum' : 'Bright room in the Casa Llum hotel concept'}" loading="lazy" />
+        </section>
+        <section class="exp-hotel-dining">
+          <img src="attached_assets/generated_images/casa-llum-dining.jpg" alt="${lang === 'es' ? 'Mesa de desayuno en el comedor del concepto Casa Llum' : 'Breakfast table in the Casa Llum concept dining room'}" loading="lazy" />
+          <div><p class="exp-eyebrow">04 — ${lang === 'es' ? 'Restaurante' : 'Restaurant'}</p><h2>${copy.hotelDiningTitle}</h2><p>${copy.hotelDiningText}</p><a class="exp-text-link" href="#exp-booking" data-exp-link>${copy.book} <span aria-hidden="true">↗</span></a></div>
+        </section>
+        <section class="exp-hotel-experience">
+          <p class="exp-eyebrow">05 — ${copy.experiences}</p><h2>${copy.hotelExperiencesTitle}</h2><p>${copy.hotelExperiencesText}</p><a class="exp-text-link" href="#exp-visit" data-exp-link>${copy.visitCta} <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="exp-hotel-gallery" id="exp-gallery">
+          <div class="exp-hotel-gallery__heading"><p class="exp-eyebrow">06 — ${copy.gallery}</p><h2>${copy.instagram}</h2><div class="exp-gallery-controls"><button type="button" data-gallery-step="-1" aria-label="${lang === 'es' ? 'Foto anterior' : 'Previous photo'}">←</button><button type="button" data-gallery-step="1" aria-label="${lang === 'es' ? 'Foto siguiente' : 'Next photo'}">→</button></div></div>
+          <figure class="exp-gallery-feature"><img data-hotel-gallery src="attached_assets/generated_images/casa-llum-architecture.jpg" alt="${lang === 'es' ? 'Arquitectura de piedra clara del hotel conceptual' : 'Pale stone architecture of the concept hotel'}" loading="lazy" /><figcaption data-hotel-caption>${lang === 'es' ? 'La casa · 01 / 02' : 'The house · 01 / 02'}</figcaption></figure>
+        </section>
+        <section class="exp-visit exp-visit--hotel" id="exp-visit">
+          <div><p class="exp-eyebrow">07 — ${copy.visit}</p><h2>${lang === 'es' ? 'A otro ritmo.' : 'At another pace.'}</h2></div>
+          <div class="exp-visit__details"><p><b>${copy.location}</b><br>${copy.hotelAddress}</p><p><b>${copy.opens}</b><br>${copy.hotelHours}</p><p><b>${lang === 'es' ? 'Contacto' : 'Contact'}</b><br>${copy.phone}</p></div>
+        </section>
+      </main>
+      ${expFooter('hotel',copy)}
+    </div>`;
+}
+
+function renderExperience(key) {
+  if (!key || !PROJECTS[key]) return;
+  const copy = EXPERIENCE_COPY[lang];
+  const renderers = { rest: renderRestaurant, barb: renderBarbershop, hotel: renderHotel };
+  experienceRoot.innerHTML = renderers[key](copy);
+  $('#pm').setAttribute('aria-label', `${PROJECTS[key].title} · ${copy.kind}`);
+  experienceRoot.querySelectorAll('[data-min-today]').forEach(input => {
+    const today = new Date();
+    const localDate = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    input.min = localDate;
+  });
 }
 
 function openModal(key) {
   if (!PROJECTS[key]) return;
   lastFocus = document.activeElement;
   openKey = key;
-  gIndex = 0;
-  buildFrames(key);
-  fillModal(key);
+  renderExperience(key);
+  $('#pm').scrollTop = 0;
   overlay.classList.add('open');
   overlay.setAttribute('aria-hidden', 'false');
   lockScroll();
@@ -642,33 +875,107 @@ function closeModal() {
   if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
 }
 
-pmPrev.addEventListener('click', () => gGoTo(gIndex - 1));
-pmNext.addEventListener('click', () => gGoTo(gIndex + 1));
 pmClose.addEventListener('click', closeModal);
 overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
-$('#pmCta').addEventListener('click', closeModal);
-
-let pmTouchX = null;
-$('#pmWrap').addEventListener('touchstart', e => { pmTouchX = e.touches[0].clientX; }, { passive: true });
-$('#pmWrap').addEventListener('touchend', e => {
-  if (pmTouchX === null) return;
-  const dx = e.changedTouches[0].clientX - pmTouchX;
-  if (Math.abs(dx) > 40) gGoTo(dx < 0 ? gIndex + 1 : gIndex - 1);
-  pmTouchX = null;
-});
 
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && drawer.classList.contains('open')) { setDrawer(false); burger.focus(); return; }
   if (!openKey) return;
   if (e.key === 'Escape') { closeModal(); return; }
-  if (e.key === 'ArrowRight') gGoTo(gIndex + 1);
-  if (e.key === 'ArrowLeft')  gGoTo(gIndex - 1);
   if (e.key === 'Tab') {
-    const f = $$('button:not(:disabled), a[href]', $('#pm'));
+    const f = $$('button:not(:disabled), a[href], input:not(:disabled), select:not(:disabled)', $('#pm')).filter(el => el.offsetParent !== null);
     const first = f[0], last = f[f.length - 1];
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
+});
+
+experienceRoot.addEventListener('click', e => {
+  const link = e.target.closest('[data-exp-link]');
+  if (link) {
+    const target = link.getAttribute('href');
+    if (target && target.startsWith('#')) {
+      e.preventDefault();
+      experienceRoot.querySelector(target)?.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+    return;
+  }
+
+  const contactLink = e.target.closest('[data-exp-contact]');
+  if (contactLink) {
+    closeModal();
+    $('#contacto').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+    return;
+  }
+
+  const category = e.target.closest('[data-menu-category]');
+  if (category) {
+    const section = EXPERIENCE_COPY[lang].menuCategories.find(item => item.id === category.dataset.menuCategory);
+    if (!section) return;
+    experienceRoot.querySelectorAll('[data-menu-category]').forEach(button => button.setAttribute('aria-pressed', String(button === category)));
+    $('#expMenuList', experienceRoot).innerHTML = section.items.map(([dish, price]) => `<li><span>${dish}</span><b>${price}</b></li>`).join('');
+    return;
+  }
+
+  const detailsButton = e.target.closest('[data-room-details]');
+  if (detailsButton) {
+    const detail = $(`#room-detail-${detailsButton.dataset.roomDetails}`, experienceRoot);
+    const expanded = detailsButton.getAttribute('aria-expanded') !== 'true';
+    detailsButton.setAttribute('aria-expanded', String(expanded));
+    detailsButton.querySelector('span').textContent = expanded ? '−' : '+';
+    detail.hidden = !expanded;
+    detailsButton.firstChild.textContent = expanded ? EXPERIENCE_COPY[lang].hide : EXPERIENCE_COPY[lang].details;
+    return;
+  }
+
+  const chooseButton = e.target.closest('[data-room-choose]');
+  if (chooseButton) {
+    const roomSelect = $('#hotelRoom', experienceRoot);
+    roomSelect.value = chooseButton.dataset.roomChoose;
+    experienceRoot.querySelector('#exp-booking').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
+    roomSelect.focus({ preventScroll: true });
+    return;
+  }
+
+  const galleryButton = e.target.closest('[data-gallery-step]');
+  if (galleryButton) {
+    const images = [
+      ['attached_assets/generated_images/casa-llum-architecture.jpg', lang === 'es' ? 'La casa · 01 / 02' : 'The house · 01 / 02', lang === 'es' ? 'Arquitectura de piedra clara del hotel conceptual' : 'Pale stone architecture of the concept hotel'],
+      ['attached_assets/generated_images/casa-llum-room.jpg', lang === 'es' ? 'La habitación · 02 / 02' : 'The room · 02 / 02', lang === 'es' ? 'Habitación serena del concepto Casa Llum' : 'Quiet room in the Casa Llum concept']
+    ];
+    const image = $('[data-hotel-gallery]', experienceRoot);
+    const current = images.findIndex(item => item[0] === image.getAttribute('src'));
+    const next = (current + Number(galleryButton.dataset.galleryStep) + images.length) % images.length;
+    image.src = images[next][0];
+    image.alt = images[next][2];
+    $('[data-hotel-caption]', experienceRoot).textContent = images[next][1];
+  }
+});
+
+experienceRoot.addEventListener('change', e => {
+  if (e.target.name === 'checkin') {
+    const checkout = experienceRoot.querySelector('[name="checkout"]');
+    checkout.min = e.target.value || e.target.min;
+    if (checkout.value && checkout.value <= e.target.value) checkout.value = '';
+  }
+});
+
+experienceRoot.addEventListener('submit', e => {
+  const form = e.target.closest('[data-booking]');
+  if (!form) return;
+  e.preventDefault();
+  const copy = EXPERIENCE_COPY[lang];
+  if (form.dataset.booking === 'hotel') {
+    const checkin = form.elements.checkin.value;
+    const checkout = form.elements.checkout.value;
+    if (checkout <= checkin) {
+      form.elements.checkout.setCustomValidity(lang === 'es' ? 'La fecha de salida debe ser posterior a la entrada.' : 'Check-out must be after check-in.');
+      form.elements.checkout.reportValidity();
+      form.elements.checkout.addEventListener('change', () => form.elements.checkout.setCustomValidity(''), { once: true });
+      return;
+    }
+  }
+  form.querySelector('.exp-form-status').textContent = `${copy.demoTitle}. ${copy.demoSent}`;
 });
 
 slides.forEach(slide => {

@@ -3,7 +3,7 @@ name: Static three-file constraint
 description: Hard architecture rule for this site — plain static files only, no backend/build/deps; how contact, i18n and legal are handled within it.
 ---
 
-Keep the site as plain `index.html` + `style.css` + `script.js`, served by `npx serve . -p 5000 -s`. No React/Vite/Node backend/database/build step/package dependencies, no contact form. Extra files only with the user's approval (approved so far: `robots.txt`, `sitemap.xml`).
+Keep the site as plain `index.html` + `style.css` + `script.js`, served by `npx serve . -p 5000 -s`. No React/Vite/Node backend/database/build step/package dependencies, no contact form. Approved extras: `robots.txt`, `sitemap.xml` and local concept photos. Concept booking forms may demonstrate interactions but must not send or claim real reservations.
 
 **Why:** the user said the site previously only worked with exactly these three files; runtime compatibility beats new features.
 
@@ -12,4 +12,15 @@ Keep the site as plain `index.html` + `style.css` + `script.js`, served by `npx 
 - Spanish (Spain) is the primary language, written in the HTML; English lives in the `EN` dictionary in `script.js`.
 - CSP is set by a meta tag with `style-src 'self'` — never add inline `style="..."` attributes or injected `<style>` tags; set styles via `element.style` or CSS classes.
 - Never fabricate clients, metrics, testimonials or legal data. Portfolio items are labelled as concept projects. Legal panels keep `[Pendiente]` markers until the user supplies real data.
+- Concept businesses are fictional and location-unspecified; do not apply the studio's service area to them or invent addresses.
 - Studio name is "Studio." (user-confirmed). Visual direction: "Mediterranean editorial" (limestone/ink/terracotta, no gradients/glows/glass).
+
+**Why:** the user explicitly said not to assume concept businesses are based in Spain, Alicante or any particular geography.
+
+**How to apply:** only add a business location if the user provides one; otherwise label it as unspecified in concept copy and demonstrations.
+
+Concept websites must open as interactive overlays on the portfolio, preserving the underlying scroll position and state, with independent scrolling, a visible top-right close button and Escape dismissal.
+
+**Why:** the user explicitly requested exploration without navigating away from the portfolio.
+
+**How to apply:** retain the static-page architecture; desktop overlays should leave comfortable margins with the portfolio visible behind a subtly darkened, blurred backdrop.
