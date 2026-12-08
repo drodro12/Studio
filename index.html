@@ -40,6 +40,10 @@
       <nav class="nav__links" aria-label="Principal" data-i18n-aria="aria.mainnav">
         <a href="#portfolio" data-i18n="nav.work">Portfolio</a>
         <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#por-que" data-i18n="nav.why">¿Por qué Studio.?</a>
+        <a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a>
+        <a href="#mantenimiento" data-i18n="nav.maintenance">Mantenimiento</a>
+        <a href="#faq" data-i18n="nav.faq">Preguntas frecuentes</a>
         <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
         <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       </nav>
@@ -61,9 +65,12 @@
       <nav class="drawer__links" aria-label="Móvil" data-i18n-aria="aria.mobilenav">
         <a href="#portfolio"><small>01</small><span data-i18n="nav.work">Portfolio</span></a>
         <a href="#servicios"><small>02</small><span data-i18n="nav.services">Servicios</span></a>
-        <a href="#sobre-mi"><small>03</small><span data-i18n="nav.about">Sobre mí</span></a>
-        <a href="#proceso"><small>04</small><span data-i18n="nav.process">Proceso</span></a>
-        <a href="#contacto"><small>05</small><span data-i18n="nav.contact">Contacto</span></a>
+        <a href="#por-que"><small>03</small><span data-i18n="nav.why">¿Por qué Studio.?</span></a>
+        <a href="#proceso"><small>04</small><span data-i18n="nav.process">Cómo trabajamos</span></a>
+        <a href="#mantenimiento"><small>05</small><span data-i18n="nav.maintenance">Mantenimiento</span></a>
+        <a href="#faq"><small>06</small><span data-i18n="nav.faq">Preguntas frecuentes</span></a>
+        <a href="#sobre-mi"><small>07</small><span data-i18n="nav.about">Sobre mí</span></a>
+        <a href="#contacto"><small>08</small><span data-i18n="nav.contact">Contacto</span></a>
       </nav>
       <div class="drawer__foot">
         <a href="#contacto" class="btn btn--accent" data-i18n="cta.discuss">Hablemos de tu proyecto</a>
@@ -222,41 +229,125 @@
             <span class="sec-head__num">02</span>
             <span class="sec-head__label" data-i18n="nav.services">Servicios</span>
           </div>
-          <h2 class="services__title reveal" id="servTitle" data-i18n="serv.title">Qué puedo hacer por <em>tu negocio</em></h2>
-          <p class="services__intro reveal d1" data-i18n="serv.intro">Cada proyecto se diseña desde cero para tu negocio y tus clientes. Sin plantillas compradas y sin paquetes cerrados.</p>
+          <h2 class="services__title reveal" id="servTitle" data-i18n="serv.title">Servicios</h2>
+          <p class="services__intro reveal d1" data-i18n="serv.intro">Trabajo contigo en el desarrollo, la publicación y el mantenimiento de tu sitio web.</p>
         </div>
 
         <ol class="services__list">
           <li class="svc reveal">
             <span class="svc__num">01</span>
-            <h3 class="svc__title" data-i18n="s1.t">Webs a medida para empresas</h3>
-            <p class="svc__text" data-i18n="s1.d">Una web pensada alrededor de tu negocio: lo que ofreces, a quién se lo ofreces y qué quieres que haga quien la visita.</p>
+            <h3 class="svc__title" data-i18n="s1.t">Diseño y desarrollo web</h3>
+            <p class="svc__text" data-i18n="s1.d">Creo sitios web modernos y adaptados a cada negocio. Cada proyecto se desarrolla teniendo en cuenta tus objetivos, el estilo de tu marca y las necesidades de tus clientes.</p>
+            <p class="svc__text" data-i18n="s1.more">El precio depende del alcance, el diseño, el número de páginas y las funcionalidades necesarias.</p>
+            <p class="svc__price" data-i18n="s1.price">100–200 €</p>
+            <p class="svc__caption" data-i18n="s1.caption">Precio orientativo de desarrollo.</p>
           </li>
           <li class="svc reveal">
             <span class="svc__num">02</span>
-            <h3 class="svc__title" data-i18n="s2.t">Rediseño web</h3>
-            <p class="svc__text" data-i18n="s2.d">Si tu web actual se ha quedado anticuada, carga lenta o no se ve bien en el móvil, la renuevo conservando lo que ya funciona.</p>
+            <h3 class="svc__title" data-i18n="s2.t">Publicación y configuración</h3>
+            <p class="svc__text" data-i18n="s2.d">Preparo tu sitio web para publicarlo en Internet, configuro el dominio y el alojamiento y compruebo que todo funcione correctamente.</p>
+            <p class="svc__price" data-i18n="s2.price">20–25 €</p>
+            <p class="svc__caption" data-i18n="s2.caption">Pago único por la publicación.</p>
           </li>
           <li class="svc reveal">
             <span class="svc__num">03</span>
-            <h3 class="svc__title" data-i18n="s3.t">Landing pages</h3>
-            <p class="svc__text" data-i18n="s3.d">Páginas con un único objetivo: una campaña, un servicio nuevo, una temporada o un evento concreto.</p>
+            <h3 class="svc__title" data-i18n="s3.t">Mantenimiento anual</h3>
+            <p class="svc__text" data-i18n="s3.d">Después de publicar tu sitio, puedo encargarme del mantenimiento técnico durante el año: pequeñas modificaciones, correcciones y ayuda cuando la necesites.</p>
+            <p class="svc__price" data-i18n="s3.price">30 € / año</p>
+            <p class="svc__caption" data-i18n="s3.caption">Pago único por el primer año.</p>
           </li>
-          <li class="svc reveal">
-            <span class="svc__num">04</span>
-            <h3 class="svc__title" data-i18n="s4.t">Restauración y hostelería</h3>
-            <p class="svc__text" data-i18n="s4.d">Webs para restaurantes, bares y hoteles: carta, reservas, ubicación y fotografías que transmiten el ambiente antes de que llegue el cliente.</p>
+        </ol>
+        <p class="services__note reveal" data-i18n="serv.note">El dominio y el alojamiento se pagan por separado según su coste real. Los precios indicados son orientativos y las condiciones finales se acuerdan antes de comenzar.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHY STUDIO ============ -->
+    <section class="why" id="por-que" aria-labelledby="whyTitle">
+      <div class="wrap">
+        <div class="sec-head reveal"><span class="sec-head__num">03</span><span class="sec-head__label" data-i18n="why.label">¿Por qué Studio.?</span></div>
+        <h2 class="why__title reveal" id="whyTitle" data-i18n="why.title">¿Por qué Studio.?</h2>
+        <ol class="why__list">
+          <li class="why__item reveal"><span class="why__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v11H9l-5 3v-14Z"/><path d="M8 9h8M8 12h5"/></svg></span><div><h3 data-i18n="why1.t">Trato directo</h3><p data-i18n="why1.d">Hablas directamente conmigo durante todo el proyecto. Sin intermediarios ni procesos innecesarios.</p></div></li>
+          <li class="why__item reveal d1"><span class="why__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 7 10-4 7 7-10 10-7-7Z"/><circle cx="14.5" cy="9.5" r="1"/></svg></span><div><h3 data-i18n="why2.t">Precios transparentes</h3><p data-i18n="why2.d">Conoces el coste antes de empezar. Cada proyecto tiene un presupuesto claro y adaptado a tus necesidades.</p></div></li>
+          <li class="why__item reveal d2"><span class="why__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 11-11 4 4L8 20H4v-4Z"/><path d="m13 7 4 4M4 20h16"/></svg></span><div><h3 data-i18n="why3.t">Diseño personalizado</h3><p data-i18n="why3.d">Cada sitio se crea teniendo en cuenta la identidad de tu negocio, sin depender de soluciones genéricas.</p></div></li>
+          <li class="why__item reveal d3"><span class="why__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5"/><path d="M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.5-2L20 9M4 15l2.9 2a7 7 0 0 0 11.5-2"/></svg></span><div><h3 data-i18n="why4.t">Acompañamiento</h3><p data-i18n="why4.d">Mi trabajo no termina con la publicación. También puedo ayudarte con el mantenimiento y las pequeñas mejoras de tu sitio.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE WORK ============ -->
+    <section class="process" id="proceso" aria-labelledby="procTitle">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-head__num">04</span>
+          <span class="sec-head__label" data-i18n="nav.process">Cómo trabajamos</span>
+        </div>
+        <h2 class="process__title reveal" id="procTitle" data-i18n="proc.title">Cómo trabajamos</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title" data-i18n="st1.t">Conversación</h3>
+            <p data-i18n="st1.d">Hablamos de tu negocio, tus objetivos y lo que necesitas para tu sitio web.</p>
           </li>
-          <li class="svc reveal">
-            <span class="svc__num">05</span>
-            <h3 class="svc__title" data-i18n="s5.t">Webs de presentación</h3>
-            <p class="svc__text" data-i18n="s5.d">Una presencia profesional y clara para presentar tu negocio, tus servicios y la forma de contactar contigo.</p>
+          <li class="step reveal d1">
+            <span class="step__num">02</span>
+            <h3 class="step__title" data-i18n="st2.t">Propuesta</h3>
+            <p data-i18n="st2.d">Definimos el alcance, el presupuesto y los plazos. Antes de empezar, acordamos todas las condiciones por escrito.</p>
           </li>
-          <li class="svc reveal">
-            <span class="svc__num">06</span>
-            <h3 class="svc__title" data-i18n="s6.t">Desarrollo responsive</h3>
-            <p class="svc__text" data-i18n="s6.d">Cada web se diseña primero para el móvil y se adapta con cuidado a tabletas y ordenadores.</p>
+          <li class="step reveal d2">
+            <span class="step__num">03</span>
+            <h3 class="step__title" data-i18n="st3.t">Desarrollo</h3>
+            <p data-i18n="st3.d">Diseño y desarrollo tu sitio web. Podrás revisar el resultado y solicitar hasta tres rondas de cambios acordados.</p>
           </li>
+          <li class="step reveal d3">
+            <span class="step__num">04</span>
+            <h3 class="step__title" data-i18n="st4.t">Publicación</h3>
+            <p data-i18n="st4.d">Una vez aprobado el proyecto, se realiza el pago final y publico el sitio web en Internet.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">05</span>
+            <h3 class="step__title" data-i18n="st5.t">Mantenimiento</h3>
+            <p data-i18n="st5.d">Después del lanzamiento, puedo ofrecerte asistencia técnica y pequeñas actualizaciones durante el periodo acordado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ MAINTENANCE ============ -->
+    <section class="maintenance" id="mantenimiento" aria-labelledby="maintTitle">
+      <div class="wrap">
+        <div class="sec-head reveal"><span class="sec-head__num">05</span><span class="sec-head__label" data-i18n="maint.label">Mantenimiento</span></div>
+        <div class="maintenance__grid">
+          <div class="maintenance__intro">
+            <h2 class="maintenance__title reveal" id="maintTitle" data-i18n="maint.title">Tu sitio web, también después del lanzamiento</h2>
+            <p class="reveal d1" data-i18n="maint.intro">El mantenimiento te ofrece tranquilidad después de publicar tu sitio web. Durante el periodo contratado, puedes contar conmigo para pequeñas tareas y asistencia técnica.</p>
+            <p class="maintenance__price reveal d2" data-i18n="maint.price">30 € <small>/ año</small></p>
+            <p class="maintenance__terms reveal" data-i18n="maint.terms">30 € por el primer año. La renovación anual se ofrece por el mismo precio y bajo las mismas condiciones. Los gastos de dominio y alojamiento no están incluidos.</p>
+          </div>
+          <div class="maintenance__details">
+            <div><h3 data-i18n="maint.included">¿Qué incluye?</h3><ul>
+              <li data-i18n="maint.i1">Pequeñas correcciones técnicas.</li><li data-i18n="maint.i2">Actualización de textos e información de contacto.</li><li data-i18n="maint.i3">Cambios menores en fotografías y contenido.</li><li data-i18n="maint.i4">Ayuda con el dominio y el alojamiento.</li><li data-i18n="maint.i5">Asistencia ante problemas técnicos habituales.</li>
+            </ul></div>
+            <div class="maintenance__excluded"><h3 data-i18n="maint.excluded">¿Qué no incluye?</h3><p data-i18n="maint.excludedText">Nuevas páginas, rediseños, nuevas funcionalidades y cambios importantes se presupuestan por separado.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq" aria-labelledby="faqTitle">
+      <div class="wrap faq__grid">
+        <div><div class="sec-head reveal"><span class="sec-head__num">06</span><span class="sec-head__label" data-i18n="faq.label">Preguntas frecuentes</span></div><h2 class="faq__title reveal" id="faqTitle" data-i18n="faq.title">Preguntas frecuentes</h2></div>
+        <ol class="faq__list" id="faqList">
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q1" aria-expanded="false" aria-controls="faq-a1"><span data-i18n="faq1.q">¿Cuánto cuesta crear un sitio web?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a1" role="region" aria-labelledby="faq-q1" aria-hidden="true" inert><div><p data-i18n="faq1.a">El desarrollo suele costar entre 100 y 200 €, dependiendo del alcance, el diseño y las funcionalidades. Antes de empezar, recibirás un presupuesto claro.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span data-i18n="faq2.q">¿Qué incluye el precio del desarrollo?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a2" role="region" aria-labelledby="faq-q2" aria-hidden="true" inert><div><p data-i18n="faq2.a">Incluye el diseño y desarrollo acordados, adaptación a móviles y ordenadores y configuración básica para buscadores. El alcance exacto se define antes de comenzar.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span data-i18n="faq3.q">¿El dominio y el alojamiento están incluidos?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a3" role="region" aria-labelledby="faq-q3" aria-hidden="true" inert><div><p data-i18n="faq3.a">No. Se pagan por separado según su coste real. Puedes contratarlos por tu cuenta o puedo ayudarte a elegirlos y configurarlos.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span data-i18n="faq4.q">¿Cuánto tarda el desarrollo?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a4" role="region" aria-labelledby="faq-q4" aria-hidden="true" inert><div><p data-i18n="faq4.a">Normalmente entre 7 y 14 días, desde que recibo toda la información y los materiales necesarios. El plazo puede variar según el proyecto y el tiempo de respuesta.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span data-i18n="faq5.q">¿Puedo tener el sitio web en dos idiomas?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a5" role="region" aria-labelledby="faq-q5" aria-hidden="true" inert><div><p data-i18n="faq5.a">Sí. Puedo preparar versiones en español e inglés. El alcance y el volumen de contenido se tienen en cuenta al calcular el presupuesto.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span data-i18n="faq6.q">¿Puedo solicitar cambios durante el desarrollo?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a6" role="region" aria-labelledby="faq-q6" aria-hidden="true" inert><div><p data-i18n="faq6.a">Sí. Se incluyen hasta tres rondas de cambios acordados. Para cada ronda, puedes reunir tus comentarios en una sola lista.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span data-i18n="faq7.q">¿Qué incluye el mantenimiento anual?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a7" role="region" aria-labelledby="faq-q7" aria-hidden="true" inert><div><p data-i18n="faq7.a">Incluye asistencia técnica, pequeñas correcciones y cambios menores en textos, datos de contacto e imágenes. Los trabajos más grandes se presupuestan por separado.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q8" aria-expanded="false" aria-controls="faq-a8"><span data-i18n="faq8.q">¿Cómo se realiza el pago?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a8" role="region" aria-labelledby="faq-q8" aria-hidden="true" inert><div><p data-i18n="faq8.a">Se abona un 30 % al comenzar y el 70 % restante antes de publicar el sitio web. Las condiciones se detallan en el acuerdo del proyecto.</p></div></div></li>
+          <li class="faq__item"><h3><button type="button" class="faq__question" id="faq-q9" aria-expanded="false" aria-controls="faq-a9"><span data-i18n="faq9.q">¿Firmamos un contrato?</span><span class="faq__mark" aria-hidden="true"></span></button></h3><div class="faq__panel" id="faq-a9" role="region" aria-labelledby="faq-q9" aria-hidden="true" inert><div><p data-i18n="faq9.a">Sí. Antes de empezar, recibirás un documento PDF con el alcance, el precio, los plazos y las condiciones del proyecto para su revisión y aceptación.</p></div></div></li>
         </ol>
       </div>
     </section>
@@ -289,39 +380,6 @@
             </dl>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ PROCESS ============ -->
-    <section class="process" id="proceso" aria-labelledby="procTitle">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <span class="sec-head__num">04</span>
-          <span class="sec-head__label" data-i18n="nav.process">Proceso</span>
-        </div>
-        <h2 class="process__title reveal" id="procTitle" data-i18n="proc.title">De la primera conversación a la web <em>publicada.</em></h2>
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step__num">01</span>
-            <h3 class="step__title" data-i18n="st1.t">Conversación</h3>
-            <p data-i18n="st1.d">Me cuentas cómo es tu negocio, a quién te diriges y qué necesitas que consiga la web. Sin compromiso.</p>
-          </li>
-          <li class="step reveal d1">
-            <span class="step__num">02</span>
-            <h3 class="step__title" data-i18n="st2.t">Propuesta</h3>
-            <p data-i18n="st2.d">Te envío por escrito el alcance, la estructura de páginas, el plazo y el presupuesto.</p>
-          </li>
-          <li class="step reveal d2">
-            <span class="step__num">03</span>
-            <h3 class="step__title" data-i18n="st3.t">Diseño y desarrollo</h3>
-            <p data-i18n="st3.d">Diseño las pantallas, las revisamos juntos y, cuando estás conforme, desarrollo la web y la pruebo en móvil y ordenador.</p>
-          </li>
-          <li class="step reveal d3">
-            <span class="step__num">04</span>
-            <h3 class="step__title" data-i18n="st4.t">Lanzamiento</h3>
-            <p data-i18n="st4.d">Publicamos la web en tu dominio, comprobamos que todo funciona y te explico cómo mantenerla al día.</p>
-          </li>
-        </ol>
       </div>
     </section>
 
@@ -358,8 +416,11 @@
           <h3 data-i18n="footer.nav">Navegación</h3>
           <a href="#portfolio" data-i18n="nav.work">Portfolio</a>
           <a href="#servicios" data-i18n="nav.services">Servicios</a>
-          <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+          <a href="#por-que" data-i18n="nav.why">¿Por qué Studio.?</a>
           <a href="#proceso" data-i18n="nav.process">Proceso</a>
+          <a href="#mantenimiento" data-i18n="nav.maintenance">Mantenimiento</a>
+          <a href="#faq" data-i18n="nav.faq">Preguntas frecuentes</a>
+          <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
           <a href="#contacto" data-i18n="nav.contact">Contacto</a>
         </nav>
         <div id="footerContact" hidden>

@@ -34,8 +34,11 @@ const EN = {
 
   'nav.work': 'Work',
   'nav.services': 'Services',
+  'nav.why': 'Why Studio?',
   'nav.about': 'About',
-  'nav.process': 'Process',
+  'nav.process': 'How We Work',
+  'nav.maintenance': 'Maintenance',
+  'nav.faq': 'Frequently Asked Questions',
   'nav.contact': 'Contact',
   'cta.discuss': 'Discuss a project',
 
@@ -73,20 +76,33 @@ const EN = {
   'p.hotel.desc': 'Quiet hospitality, room discovery and an interactive stay finder.',
   'pm.back': 'Back to portfolio',
 
-  'serv.title': 'What I can do for <em>your business</em>',
-  'serv.intro': 'Every project is designed from scratch around your business and your customers. No bought templates, no fixed packages.',
-  's1.t': 'Custom business websites',
-  's1.d': 'A website built around your business: what you offer, who you offer it to, and what you want visitors to do next.',
-  's2.t': 'Website redesign',
-  's2.d': 'If your current site looks dated, loads slowly or doesn’t work well on phones, I rebuild it while keeping what already works.',
-  's3.t': 'Landing pages',
-  's3.d': 'Single-purpose pages for a campaign, a new service, a season or a specific event.',
-  's4.t': 'Restaurants & hospitality',
-  's4.d': 'Websites for restaurants, bars and hotels: menu, bookings, location and photography that conveys the atmosphere before guests arrive.',
-  's5.t': 'Business presentation sites',
-  's5.d': 'A clear, professional presence that introduces your business, your services and how to get in touch.',
-  's6.t': 'Responsive development',
-  's6.d': 'Every site is designed for mobile first, then carefully adapted for tablets and desktops.',
+  'serv.title': 'Services',
+  'serv.intro': 'I work with you on your website’s development, launch and maintenance.',
+  'serv.note': 'Domain and hosting costs are paid separately at their actual price. All prices are indicative; final terms are agreed before work begins.',
+  's1.t': 'Web Design & Development',
+  's1.d': 'I create modern websites tailored to each business. Every project is built around your goals, brand identity and customers’ needs.',
+  's1.more': 'The price depends on the project scope, design, number of pages and required functionality.',
+  's1.price': '€100–200',
+  's1.caption': 'Indicative development price.',
+  's2.t': 'Website Setup & Launch',
+  's2.d': 'I prepare your website for publication, configure the domain and hosting, and make sure everything works correctly.',
+  's2.price': '€20–25',
+  's2.caption': 'One-time launch fee.',
+  's3.t': 'Annual Maintenance',
+  's3.d': 'After launch, I can take care of your website’s basic technical maintenance throughout the year, including minor updates, fixes and assistance when needed.',
+  's3.price': '€30 / year',
+  's3.caption': 'One-time payment for the first year.',
+
+  'why.label': 'Why Studio?',
+  'why.title': 'Why Studio?',
+  'why1.t': 'Direct Communication',
+  'why1.d': 'You work directly with me throughout the project. No intermediaries or unnecessary steps.',
+  'why2.t': 'Transparent Pricing',
+  'why2.d': 'You know the cost before we begin. Every project has a clear estimate tailored to your needs.',
+  'why3.t': 'Custom Design',
+  'why3.d': 'Each website is created around your business identity, without relying on generic solutions.',
+  'why4.t': 'Ongoing Support',
+  'why4.d': 'My work doesn’t end at launch. I can also help with maintenance and small website improvements.',
 
   'sec.label': 'Who I work with',
   'sec.list': 'Restaurants <span>/</span> Hotels <span>/</span> Estate agents <span>/</span> Beauty salons <span>/</span> Barbershops <span>/</span> Construction <span>/</span> Retail',
@@ -102,15 +118,52 @@ const EN = {
   'pr3.t': 'Lightness',
   'pr3.d': 'Clean, fast code with no unnecessary plugins.',
 
-  'proc.title': 'From the first conversation to a <em>live website.</em>',
-  'st1.t': 'Conversation',
-  'st1.d': 'You tell me about your business, who your customers are and what the website needs to achieve. No obligation.',
+  'proc.title': 'How We Work',
+  'st1.t': 'Discussion',
+  'st1.d': 'We talk about your business, your goals and what you need from your website.',
   'st2.t': 'Proposal',
-  'st2.d': 'I send you the scope, page structure, timeline and price in writing.',
-  'st3.t': 'Design & build',
-  'st3.d': 'I design the screens, we review them together and, once you’re happy, I build the site and test it on phones and desktops.',
+  'st2.d': 'We define the scope, budget and timeline. All terms are agreed in writing before work begins.',
+  'st3.t': 'Development',
+  'st3.d': 'I design and build your website. You’ll be able to review the result and request up to three agreed rounds of revisions.',
   'st4.t': 'Launch',
-  'st4.d': 'We publish the site on your domain, check everything works and I show you how to keep it up to date.',
+  'st4.d': 'Once the project is approved, the final payment is made and I publish your website online.',
+  'st5.t': 'Maintenance',
+  'st5.d': 'After launch, I can provide technical assistance and minor updates throughout the agreed maintenance period.',
+
+  'maint.label': 'Maintenance',
+  'maint.title': 'Your Website, Beyond Launch',
+  'maint.intro': 'Maintenance gives you peace of mind after your website goes live. During the agreed period, you can count on me for minor updates and technical assistance.',
+  'maint.price': '€30 <small>/ year</small>',
+  'maint.terms': '€30 for the first year. Annual renewal is available at the same price and under the same conditions. Domain and hosting costs are not included.',
+  'maint.included': 'What’s Included?',
+  'maint.i1': 'Minor technical fixes.',
+  'maint.i2': 'Text and contact information updates.',
+  'maint.i3': 'Small image and content changes.',
+  'maint.i4': 'Help with domain and hosting.',
+  'maint.i5': 'Assistance with common technical issues.',
+  'maint.excluded': 'What’s Not Included?',
+  'maint.excludedText': 'New pages, redesigns, new features and major changes are quoted separately.',
+
+  'faq.label': 'Frequently Asked Questions',
+  'faq.title': 'Frequently Asked Questions',
+  'faq1.q': 'How much does a website cost?',
+  'faq1.a': 'Development usually costs between €100 and €200, depending on the scope, design and functionality. You’ll receive a clear quote before work begins.',
+  'faq2.q': 'What’s included in the development price?',
+  'faq2.a': 'It includes the agreed design and development, mobile and desktop responsiveness, and basic search engine setup. The exact scope is defined in advance.',
+  'faq3.q': 'Are domain and hosting included?',
+  'faq3.a': 'No. They are paid separately at their actual cost. You can purchase them yourself or I can help you choose and configure them.',
+  'faq4.q': 'How long does development take?',
+  'faq4.a': 'Usually 7–14 days after I receive all the necessary information and materials. The timeline may vary depending on the project and feedback.',
+  'faq5.q': 'Can my website be available in two languages?',
+  'faq5.a': 'Yes. I can prepare Spanish and English versions. The scope and amount of content are considered when preparing the quote.',
+  'faq6.q': 'Can I request changes during development?',
+  'faq6.a': 'Yes. Up to three agreed rounds of revisions are included. You can collect your feedback into one list for each round.',
+  'faq7.q': 'What’s included in annual maintenance?',
+  'faq7.a': 'It includes technical assistance, minor fixes and small updates to text, contact details and images. Larger tasks are quoted separately.',
+  'faq8.q': 'How does payment work?',
+  'faq8.a': 'A 30% deposit is paid to start the project, with the remaining 70% due before publication. The terms are included in the project agreement.',
+  'faq9.q': 'Do we sign an agreement?',
+  'faq9.a': 'Yes. Before work begins, you’ll receive a PDF document outlining the scope, price, timeline and project terms for review and acceptance.',
 
   'contact.title': 'Have a project <em>in mind?</em>',
   'contact.lead': 'Tell me what you need by email or WhatsApp. You’ll speak directly with me, Daniil—the same person who will design and build your website. We can work together remotely, wherever you are.',
@@ -167,6 +220,57 @@ const ES_EXTRA = {
   'ch.waText': 'Hola, me gustaría hablar sobre un proyecto web.'
 };
 ES_EXTRA['pm.back'] = 'Volver al portfolio';
+Object.assign(ES_EXTRA, {
+  'nav.why': '¿Por qué Studio?',
+  'nav.process': 'Cómo trabajamos',
+  'nav.maintenance': 'Mantenimiento',
+  'nav.faq': 'Preguntas frecuentes',
+  'why.label': '¿Por qué Studio.?',
+  'why.title': '¿Por qué Studio.?',
+  'serv.note': 'El dominio y el alojamiento se pagan por separado según su coste real. Los precios indicados son orientativos y las condiciones finales se acuerdan antes de comenzar.',
+  's1.more': 'El precio depende del alcance, el diseño, el número de páginas y las funcionalidades necesarias.',
+  's1.price': '100–200 €',
+  's1.caption': 'Precio orientativo de desarrollo.',
+  's2.price': '20–25 €',
+  's2.caption': 'Pago único por la publicación.',
+  's3.price': '30 € / año',
+  's3.caption': 'Pago único por el primer año.',
+  'st5.t': 'Mantenimiento',
+  'st5.d': 'Después del lanzamiento, puedo ofrecerte asistencia técnica y pequeñas actualizaciones durante el periodo acordado.',
+  'maint.label': 'Mantenimiento',
+  'maint.title': 'Tu sitio web, también después del lanzamiento',
+  'maint.intro': 'El mantenimiento te ofrece tranquilidad después de publicar tu sitio web. Durante el periodo contratado, puedes contar conmigo para pequeñas tareas y asistencia técnica.',
+  'maint.price': '30 € <small>/ año</small>',
+  'maint.terms': '30 € por el primer año. La renovación anual se ofrece por el mismo precio y bajo las mismas condiciones. Los gastos de dominio y alojamiento no están incluidos.',
+  'maint.included': '¿Qué incluye?',
+  'maint.i1': 'Pequeñas correcciones técnicas.',
+  'maint.i2': 'Actualización de textos e información de contacto.',
+  'maint.i3': 'Cambios menores en fotografías y contenido.',
+  'maint.i4': 'Ayuda con el dominio y el alojamiento.',
+  'maint.i5': 'Asistencia ante problemas técnicos habituales.',
+  'maint.excluded': '¿Qué no incluye?',
+  'maint.excludedText': 'Nuevas páginas, rediseños, nuevas funcionalidades y cambios importantes se presupuestan por separado.',
+  'faq.label': 'Preguntas frecuentes',
+  'faq.title': 'Preguntas frecuentes',
+  'faq1.q': '¿Cuánto cuesta crear un sitio web?',
+  'faq1.a': 'El desarrollo suele costar entre 100 y 200 €, dependiendo del alcance, el diseño y las funcionalidades. Antes de empezar, recibirás un presupuesto claro.',
+  'faq2.q': '¿Qué incluye el precio del desarrollo?',
+  'faq2.a': 'Incluye el diseño y desarrollo acordados, adaptación a móviles y ordenadores y configuración básica para buscadores. El alcance exacto se define antes de comenzar.',
+  'faq3.q': '¿El dominio y el alojamiento están incluidos?',
+  'faq3.a': 'No. Se pagan por separado según su coste real. Puedes contratarlos por tu cuenta o puedo ayudarte a elegirlos y configurarlos.',
+  'faq4.q': '¿Cuánto tarda el desarrollo?',
+  'faq4.a': 'Normalmente entre 7 y 14 días, desde que recibo toda la información y los materiales necesarios. El plazo puede variar según el proyecto y el tiempo de respuesta.',
+  'faq5.q': '¿Puedo tener el sitio web en dos idiomas?',
+  'faq5.a': 'Sí. Puedo preparar versiones en español e inglés. El alcance y el volumen de contenido se tienen en cuenta al calcular el presupuesto.',
+  'faq6.q': '¿Puedo solicitar cambios durante el desarrollo?',
+  'faq6.a': 'Sí. Se incluyen hasta tres rondas de cambios acordados. Para cada ronda, puedes reunir tus comentarios en una sola lista.',
+  'faq7.q': '¿Qué incluye el mantenimiento anual?',
+  'faq7.a': 'Incluye asistencia técnica, pequeñas correcciones y cambios menores en textos, datos de contacto e imágenes. Los trabajos más grandes se presupuestan por separado.',
+  'faq8.q': '¿Cómo se realiza el pago?',
+  'faq8.a': 'Se abona un 30 % al comenzar y el 70 % restante antes de publicar el sitio web. Las condiciones se detallan en el acuerdo del proyecto.',
+  'faq9.q': '¿Firmamos un contrato?',
+  'faq9.a': 'Sí. Antes de empezar, recibirás un documento PDF con el alcance, el precio, los plazos y las condiciones del proyecto para su revisión y aceptación.'
+});
 
 /* Capture the Spanish originals straight from the markup */
 const ES = { ...ES_EXTRA };
@@ -582,6 +686,21 @@ function applyLang(next, persist) {
 document.addEventListener('click', e => {
   const button = e.target.closest('[data-lang]');
   if (button && button.dataset.lang !== lang) applyLang(button.dataset.lang, true);
+});
+
+/* FAQ accordion: native buttons provide keyboard activation and focus behavior. */
+$('#faqList')?.addEventListener('click', e => {
+  const button = e.target.closest('.faq__question');
+  if (!button) return;
+  const shouldOpen = button.getAttribute('aria-expanded') !== 'true';
+  $$('.faq__question').forEach(item => {
+    const open = item === button && shouldOpen;
+    item.setAttribute('aria-expanded', String(open));
+    item.closest('.faq__item').classList.toggle('is-open', open);
+    const panel = document.getElementById(item.getAttribute('aria-controls'));
+    panel.setAttribute('aria-hidden', String(!open));
+    panel.toggleAttribute('inert', !open);
+  });
 });
 
 /* =================================================================
