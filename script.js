@@ -127,8 +127,8 @@ const EN = {
   'st3.d': 'I design and build your website. You’ll be able to review the result and request up to three agreed rounds of revisions.',
   'st4.t': 'Launch',
   'st4.d': 'Once the project is approved, the final payment is made and I publish your website online.',
-  'st5.t': 'Maintenance',
-  'st5.d': 'After launch, I can provide technical assistance and minor updates throughout the agreed maintenance period.',
+  'st5.t': 'Follow-up',
+  'st5.d': 'After launch, I can continue helping you with minor improvements, maintenance and technical assistance throughout the agreed period.',
 
   'maint.label': 'Maintenance',
   'maint.title': 'Your Website, Beyond Launch',
@@ -169,6 +169,65 @@ const EN = {
   'contact.lead': 'Tell me what you need by email or WhatsApp. You’ll speak directly with me, Daniil—the same person who will design and build your website. We can work together remotely, wherever you are.',
   'contact.pending': 'Contact details will be available very soon.',
   'contact.owner': 'Note for the owner (only visible in the preview): add your email and WhatsApp in the CONTACT block at the top of script.js.',
+  'contact.form.label': 'Project inquiry form',
+  'contact.form.eyebrow': 'Tell me a little more',
+  'contact.form.intro': 'These details will help me understand your project. You can also contact me directly using the channels above.',
+  'contact.form.name': 'Your name',
+  'contact.form.name.placeholder': 'What should I call you?',
+  'contact.form.email': 'Your email',
+  'contact.form.email.placeholder': 'name@company.com',
+  'contact.form.service': 'What do you need?',
+  'contact.form.service.placeholder': 'Choose an option',
+  'contact.form.service.new': 'A new website',
+  'contact.form.service.redesign': 'Website redesign',
+  'contact.form.service.landing': 'A landing page',
+  'contact.form.service.hospitality': 'Restaurant or hotel website',
+  'contact.form.service.presentation': 'Business presentation website',
+  'contact.form.service.other': 'Other / Not sure yet',
+  'contact.form.business': 'Business name',
+  'contact.form.business.placeholder': 'What is your business called?',
+  'contact.form.industry': 'Business type or industry',
+  'contact.form.industry.placeholder': 'For example, hospitality',
+  'contact.form.optional': '(optional)',
+  'contact.form.budget': 'Approximate budget',
+  'contact.form.budget.placeholder': 'Choose a range',
+  'contact.form.budget.under100': 'Under €100',
+  'contact.form.budget.100200': '€100–200',
+  'contact.form.budget.200500': '€200–500',
+  'contact.form.budget.500plus': '€500+',
+  'contact.form.budget.unsure': 'Not sure yet',
+  'contact.form.timeline': 'Desired timeline',
+  'contact.form.timeline.placeholder': 'Choose a timeframe',
+  'contact.form.timeline.asap': 'As soon as possible',
+  'contact.form.timeline.month': 'Within one month',
+  'contact.form.timeline.2to3': 'Within 2–3 months',
+  'contact.form.timeline.flexible': 'Flexible',
+  'contact.form.language': 'Website language',
+  'contact.form.language.placeholder': 'Choose a language',
+  'contact.form.language.spanish': 'Spanish',
+  'contact.form.language.english': 'English',
+  'contact.form.language.both': 'Spanish and English',
+  'contact.form.language.other': 'Other',
+  'contact.form.features': 'What functionality are you interested in?',
+  'contact.form.feature.contact': 'Contact form',
+  'contact.form.feature.booking': 'Booking or appointment requests',
+  'contact.form.feature.gallery': 'Image gallery',
+  'contact.form.feature.services': 'Services or product presentation',
+  'contact.form.feature.other': 'Other / Not sure yet',
+  'contact.form.message': 'Project description',
+  'contact.form.message.placeholder': 'What would you like your website to achieve?',
+  'contact.form.submit': 'Send project enquiry',
+  'contact.form.privacy.prefix': 'Your details will be used to reply to your enquiry. Read the',
+  'contact.form.privacy.button': 'Privacy policy',
+  'contact.form.privacy.suffix': '.',
+  'contact.form.status.sending': 'Sending your enquiry…',
+  "contact.form.status.success": "Thank you for sharing your project! I've received your request and will get back to you as soon as possible.",
+  'contact.form.status.failed': 'Your enquiry could not be sent. Please try again or contact me using the links above.',
+  'contact.form.status.rateLimited': 'Too many attempts were made from this connection. Please wait a moment and try again.',
+  'contact.form.status.notReady': 'The form is not ready to send messages yet. Please contact me using the links above.',
+  'contact.form.status.validation': 'Please check the required fields and try again.',
+  'contact.form.validation.required': 'Please complete this field.',
+  'contact.form.validation.email': 'Enter a valid email address.',
   'ch.email': 'Email',
   'ch.whatsapp': 'WhatsApp',
   'ch.subject': 'Website project enquiry',
@@ -192,7 +251,9 @@ const EN = {
     <h3>Data controller</h3>
     <p>Daniil Drozdov<br /><span class="pending">[Pending: tax and address details required under applicable law]</span><br />Email: <span class="pending" data-fill="email">[Pending: contact email]</span></p>
     <h3>What data this website collects</h3>
-    <p>The concept-project forms are demonstrations: they do not send or store reservations. This website uses no analytics or advertising cookies and loads no third-party services. It only stores your chosen language in your browser (local storage) to remember it on your next visit.</p>
+    <p>The concept-project forms are demonstrations: they do not send or store reservations. This website uses no analytics or advertising cookies or third-party scripts. It only stores your chosen language in your browser (local storage) to remember it on your next visit.</p>
+    <h3>Project inquiry form</h3>
+    <p>If you submit the project inquiry form, I receive your name, email, selected service and any optional business name, industry, approximate budget, timeline, website language, requested features or project description you provide. I use these details to reply to your enquiry. The Worker sends the request to my contact email through Cloudflare Email Service; this website does not store submissions in a database. Cloudflare processes the email delivery and uses an IP-derived value to limit repeated submissions and help reduce spam.</p>
     <h3>If you contact me</h3>
     <p>If you write to me by email or WhatsApp, I will use your details only to reply to your enquiry and, if we agree to work together, to manage the project. WhatsApp is a Meta Platforms service subject to its own privacy policy.</p>
     <h3>Hosting</h3>
@@ -235,8 +296,8 @@ Object.assign(ES_EXTRA, {
   's2.caption': 'Pago único por la publicación.',
   's3.price': '30 € / año',
   's3.caption': 'Pago único por el primer año.',
-  'st5.t': 'Mantenimiento',
-  'st5.d': 'Después del lanzamiento, puedo ofrecerte asistencia técnica y pequeñas actualizaciones durante el periodo acordado.',
+  'st5.t': 'Seguimiento',
+  'st5.d': 'Después del lanzamiento, puedo seguir ayudándote con pequeñas mejoras, mantenimiento y asistencia técnica durante el periodo acordado.',
   'maint.label': 'Mantenimiento',
   'maint.title': 'Tu sitio web, también después del lanzamiento',
   'maint.intro': 'El mantenimiento te ofrece tranquilidad después de publicar tu sitio web. Durante el periodo contratado, puedes contar conmigo para pequeñas tareas y asistencia técnica.',
@@ -269,7 +330,16 @@ Object.assign(ES_EXTRA, {
   'faq8.q': '¿Cómo se realiza el pago?',
   'faq8.a': 'Se abona un 30 % al comenzar y el 70 % restante antes de publicar el sitio web. Las condiciones se detallan en el acuerdo del proyecto.',
   'faq9.q': '¿Firmamos un contrato?',
-  'faq9.a': 'Sí. Antes de empezar, recibirás un documento PDF con el alcance, el precio, los plazos y las condiciones del proyecto para su revisión y aceptación.'
+  'faq9.a': 'Sí. Antes de empezar, recibirás un documento PDF con el alcance, el precio, los plazos y las condiciones del proyecto para su revisión y aceptación.',
+  'contact.form.privacy.prefix': 'Los datos del formulario se utilizan para responder a tu consulta. Consulta la',
+  'contact.form.status.sending': 'Enviando tu consulta…',
+  'contact.form.status.success': '¡Gracias por contarme tu proyecto! He recibido tu solicitud y me pondré en contacto contigo lo antes posible.',
+  'contact.form.status.failed': 'No se pudo enviar tu consulta. Inténtalo de nuevo o escríbeme por los canales de arriba.',
+  'contact.form.status.rateLimited': 'Se han hecho demasiados intentos desde esta conexión. Espera un momento y vuelve a intentarlo.',
+  'contact.form.status.notReady': 'El formulario todavía no está configurado para recibir mensajes. Puedes escribirme por los canales de arriba.',
+  'contact.form.status.validation': 'Revisa los campos obligatorios e inténtalo de nuevo.',
+  'contact.form.validation.required': 'Completa este campo.',
+  'contact.form.validation.email': 'Escribe una dirección de email válida.'
 });
 
 /* Capture the Spanish originals straight from the markup */
@@ -277,6 +347,10 @@ const ES = { ...ES_EXTRA };
 document.querySelectorAll('[data-i18n]').forEach(el => {
   const k = el.dataset.i18n;
   if (!(k in ES)) ES[k] = el.innerHTML;
+});
+document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+  const k = el.dataset.i18nPlaceholder;
+  if (!(k in ES)) ES[k] = el.getAttribute('placeholder') || '';
 });
 document.querySelectorAll('[data-i18n-aria]').forEach(el => {
   const k = el.dataset.i18nAria;
@@ -663,6 +737,12 @@ function applyLang(next, persist) {
 
   $$('[data-i18n]').forEach(el => { el.innerHTML = t(el.dataset.i18n); });
   $$('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
+  $$('[data-i18n-placeholder]').forEach(el => { el.setAttribute('placeholder', t(el.dataset.i18nPlaceholder)); });
+  $$('#projectInquiry input, #projectInquiry select, #projectInquiry textarea').forEach(el => el.setCustomValidity(''));
+  const inquiryStatus = $('#inquiryStatus');
+  if (inquiryStatus?.dataset.statusKey) {
+    inquiryStatus.textContent = t(inquiryStatus.dataset.statusKey);
+  }
   burger.setAttribute('aria-label', t(drawer.classList.contains('open') ? 'aria.menuClose' : 'aria.menu'));
 
   document.title = t('meta.title');
@@ -702,6 +782,77 @@ $('#faqList')?.addEventListener('click', e => {
     panel.toggleAttribute('inert', !open);
   });
 });
+
+/* Project enquiry form: the Worker validates and delivers submissions server-side. */
+const projectInquiryForm = $('#projectInquiry');
+if (projectInquiryForm) {
+  const inquiryStatus = $('#inquiryStatus');
+  const inquirySubmit = $('button[type="submit"]', projectInquiryForm);
+  const setInquiryStatus = (key, state) => {
+    inquiryStatus.dataset.statusKey = key;
+    inquiryStatus.textContent = t(key);
+    inquiryStatus.dataset.state = state;
+  };
+
+  projectInquiryForm.addEventListener('invalid', event => {
+    const field = event.target;
+    if (!field.validity?.valid) {
+      field.setCustomValidity(t(field.validity.typeMismatch
+        ? 'contact.form.validation.email'
+        : 'contact.form.validation.required'));
+    }
+  }, true);
+  const clearInquiryValidity = event => {
+    if (event.target.matches('input, select, textarea')) event.target.setCustomValidity('');
+  };
+  projectInquiryForm.addEventListener('input', clearInquiryValidity);
+  projectInquiryForm.addEventListener('change', clearInquiryValidity);
+
+  projectInquiryForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (projectInquiryForm.dataset.submitting === 'true') return;
+
+    projectInquiryForm.dataset.submitting = 'true';
+    projectInquiryForm.setAttribute('aria-busy', 'true');
+    inquirySubmit.disabled = true;
+    setInquiryStatus('contact.form.status.sending', 'sending');
+
+    const formData = new FormData(projectInquiryForm);
+    const payload = Object.fromEntries(formData.entries());
+    payload.features = formData.getAll('features');
+    payload.uiLanguage = lang;
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const result = await response.json().catch(() => null);
+      if (!response.ok) {
+        const key = response.status === 429
+          ? 'contact.form.status.rateLimited'
+          : response.status === 503
+            ? 'contact.form.status.notReady'
+            : response.status === 400 && result?.error === 'invalid_submission'
+              ? 'contact.form.status.validation'
+              : 'contact.form.status.failed';
+        setInquiryStatus(key, 'error');
+        return;
+      }
+
+      projectInquiryForm.reset();
+      setInquiryStatus('contact.form.status.success', 'success');
+    } catch (_) {
+      setInquiryStatus('contact.form.status.failed', 'error');
+    } finally {
+      delete projectInquiryForm.dataset.submitting;
+      projectInquiryForm.removeAttribute('aria-busy');
+      inquirySubmit.disabled = false;
+    }
+  });
+}
 
 /* =================================================================
    PORTFOLIO SLIDER

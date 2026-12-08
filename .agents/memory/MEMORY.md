@@ -1,2 +1,2 @@
-- [Static three-file constraint](static-three-file-constraint.md) — site must stay 3 static files, no backend/build/deps; contact via config links; CSP forbids inline styles; no invented facts.
+- [Static site and contact Worker](static-three-file-constraint.md) — keep the front end static and framework-free; a single Cloudflare Worker endpoint is allowed for inquiry email, with no database.
 - [GitHub remote object format](github-remote-hash-format.md) — use the connected GitHub API when the Replit Git transport rejects object-format pushes.

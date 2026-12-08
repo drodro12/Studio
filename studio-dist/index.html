@@ -304,10 +304,10 @@
             <h3 class="step__title" data-i18n="st4.t">Publicación</h3>
             <p data-i18n="st4.d">Una vez aprobado el proyecto, se realiza el pago final y publico el sitio web en Internet.</p>
           </li>
-          <li class="step reveal">
+          <li class="step reveal d4">
             <span class="step__num">05</span>
-            <h3 class="step__title" data-i18n="st5.t">Mantenimiento</h3>
-            <p data-i18n="st5.d">Después del lanzamiento, puedo ofrecerte asistencia técnica y pequeñas actualizaciones durante el periodo acordado.</p>
+            <h3 class="step__title" data-i18n="st5.t">Seguimiento</h3>
+            <p data-i18n="st5.d">Después del lanzamiento, puedo seguir ayudándote con pequeñas mejoras, mantenimiento y asistencia técnica durante el periodo acordado.</p>
           </li>
         </ol>
       </div>
@@ -399,6 +399,98 @@
             <p class="owner-note" id="ownerNote" hidden data-i18n="contact.owner">Nota para el propietario (solo visible en la vista previa): añade tu email y tu WhatsApp en el bloque CONTACT al principio de script.js.</p>
           </div>
         </div>
+        <div class="contact-form-wrap">
+          <div class="contact-form-intro">
+            <p class="contact-form__eyebrow" data-i18n="contact.form.eyebrow">Cuéntame un poco más</p>
+            <p class="contact-form__note" data-i18n="contact.form.intro">Con estos detalles podré entender mejor lo que tienes en mente. También puedes escribirme directamente por los canales de arriba.</p>
+          </div>
+          <form class="contact-form" id="projectInquiry" aria-label="Consulta sobre un proyecto" data-i18n-aria="contact.form.label">
+            <div class="contact-form__fields">
+              <div class="contact-form__field">
+                <label for="inquiryName"><span data-i18n="contact.form.name">Tu nombre</span> <span aria-hidden="true">*</span></label>
+                <input id="inquiryName" name="name" type="text" autocomplete="name" maxlength="120" required data-i18n-placeholder="contact.form.name.placeholder" placeholder="Cómo te llamas" />
+              </div>
+              <div class="contact-form__field">
+                <label for="inquiryEmail"><span data-i18n="contact.form.email">Tu email</span> <span aria-hidden="true">*</span></label>
+                <input id="inquiryEmail" name="email" type="email" autocomplete="email" maxlength="254" required data-i18n-placeholder="contact.form.email.placeholder" placeholder="nombre@empresa.com" />
+              </div>
+              <div class="contact-form__field">
+                <label for="inquiryService"><span data-i18n="contact.form.service">¿Qué necesitas?</span> <span aria-hidden="true">*</span></label>
+                <select id="inquiryService" name="service" required>
+                  <option value="" disabled selected data-i18n="contact.form.service.placeholder">Elige una opción</option>
+                  <option value="new-website" data-i18n="contact.form.service.new">Una web nueva</option>
+                  <option value="redesign" data-i18n="contact.form.service.redesign">Rediseñar mi web</option>
+                  <option value="landing-page" data-i18n="contact.form.service.landing">Una landing page</option>
+                  <option value="restaurant-hotel" data-i18n="contact.form.service.hospitality">Restaurante u hotel</option>
+                  <option value="business-presentation" data-i18n="contact.form.service.presentation">Web de presentación para mi negocio</option>
+                  <option value="other" data-i18n="contact.form.service.other">Otra cosa / todavía no lo sé</option>
+                </select>
+              </div>
+              <div class="contact-form__field">
+                <label for="inquiryBusiness"><span data-i18n="contact.form.business">Nombre del negocio</span> <span class="contact-form__optional" data-i18n="contact.form.optional">(opcional)</span></label>
+                <input id="inquiryBusiness" name="business" type="text" autocomplete="organization" maxlength="120" data-i18n-placeholder="contact.form.business.placeholder" placeholder="Cómo se llama tu negocio" />
+              </div>
+              <div class="contact-form__field">
+                <label for="inquiryIndustry"><span data-i18n="contact.form.industry">Sector</span> <span class="contact-form__optional" data-i18n="contact.form.optional">(opcional)</span></label>
+                <input id="inquiryIndustry" name="industry" type="text" maxlength="120" data-i18n-placeholder="contact.form.industry.placeholder" placeholder="Por ejemplo, hostelería" />
+              </div>
+              <div class="contact-form__field">
+                <label for="inquiryBudget"><span data-i18n="contact.form.budget">Presupuesto aproximado</span> <span class="contact-form__optional" data-i18n="contact.form.optional">(opcional)</span></label>
+                <select id="inquiryBudget" name="budget">
+                  <option value="" selected data-i18n="contact.form.budget.placeholder">Selecciona un rango</option>
+                  <option value="under-100" data-i18n="contact.form.budget.under100">Menos de 100 €</option>
+                  <option value="100-200" data-i18n="contact.form.budget.100200">100–200 €</option>
+                  <option value="200-500" data-i18n="contact.form.budget.200500">200–500 €</option>
+                  <option value="500-plus" data-i18n="contact.form.budget.500plus">500 € o más</option>
+                  <option value="unsure" data-i18n="contact.form.budget.unsure">Aún no lo sé</option>
+                </select>
+              </div>
+              <div class="contact-form__field">
+                <label for="inquiryTimeline"><span data-i18n="contact.form.timeline">Plazo aproximado</span> <span class="contact-form__optional" data-i18n="contact.form.optional">(opcional)</span></label>
+                <select id="inquiryTimeline" name="timeline">
+                  <option value="" selected data-i18n="contact.form.timeline.placeholder">Selecciona un plazo</option>
+                  <option value="asap" data-i18n="contact.form.timeline.asap">Lo antes posible</option>
+                  <option value="within-month" data-i18n="contact.form.timeline.month">En el próximo mes</option>
+                  <option value="2-3-months" data-i18n="contact.form.timeline.2to3">En 2–3 meses</option>
+                  <option value="flexible" data-i18n="contact.form.timeline.flexible">Tengo flexibilidad</option>
+                </select>
+              </div>
+              <div class="contact-form__field">
+                <label for="inquiryLanguage"><span data-i18n="contact.form.language">Idioma de la web</span> <span class="contact-form__optional" data-i18n="contact.form.optional">(opcional)</span></label>
+                <select id="inquiryLanguage" name="language">
+                  <option value="" selected data-i18n="contact.form.language.placeholder">Selecciona un idioma</option>
+                  <option value="spanish" data-i18n="contact.form.language.spanish">Español</option>
+                  <option value="english" data-i18n="contact.form.language.english">Inglés</option>
+                  <option value="both" data-i18n="contact.form.language.both">Español e inglés</option>
+                  <option value="other" data-i18n="contact.form.language.other">Otro</option>
+                </select>
+              </div>
+              <fieldset class="contact-form__checks">
+                <legend><span data-i18n="contact.form.features">¿Qué funcionalidades te interesan?</span> <span class="contact-form__optional" data-i18n="contact.form.optional">(opcional)</span></legend>
+                <div class="contact-form__check-grid">
+                  <label><input type="checkbox" name="features" value="contact-form" /><span data-i18n="contact.form.feature.contact">Formulario de contacto</span></label>
+                  <label><input type="checkbox" name="features" value="booking" /><span data-i18n="contact.form.feature.booking">Reservas</span></label>
+                  <label><input type="checkbox" name="features" value="gallery" /><span data-i18n="contact.form.feature.gallery">Galería</span></label>
+                  <label><input type="checkbox" name="features" value="services-products" /><span data-i18n="contact.form.feature.services">Servicios o productos</span></label>
+                  <label><input type="checkbox" name="features" value="other-unsure" /><span data-i18n="contact.form.feature.other">Otra / todavía no lo sé</span></label>
+                </div>
+              </fieldset>
+              <div class="contact-form__field contact-form__message">
+                <label for="inquiryMessage"><span data-i18n="contact.form.message">Cuéntame algo más</span> <span class="contact-form__optional" data-i18n="contact.form.optional">(opcional)</span></label>
+                <textarea id="inquiryMessage" name="message" rows="5" maxlength="3000" data-i18n-placeholder="contact.form.message.placeholder" placeholder="¿Qué te gustaría conseguir con tu web?"></textarea>
+              </div>
+            </div>
+            <div class="contact-form__honeypot" aria-hidden="true">
+              <label for="inquiryWebsite">Website</label>
+              <input id="inquiryWebsite" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="contact-form__actions">
+              <button class="btn btn--ink contact-form__submit" type="submit" data-i18n="contact.form.submit">Enviar consulta</button>
+              <p class="contact-form__privacy"><span data-i18n="contact.form.privacy.prefix">Los datos del formulario se utilizan para responder a tu consulta. Consulta la</span> <button type="button" data-dialog="dlgPrivacy" data-i18n="contact.form.privacy.button">política de privacidad</button><span data-i18n="contact.form.privacy.suffix">.</span></p>
+            </div>
+            <p class="contact-form__status" id="inquiryStatus" aria-live="polite" aria-atomic="true"></p>
+          </form>
+        </div>
       </div>
     </section>
 
@@ -471,7 +563,9 @@
         <h3>Responsable</h3>
         <p>Daniil Drozdov<br /><span class="pending">[Pendiente: datos fiscales y domicilio que correspondan según la normativa aplicable]</span><br />Email: <span class="pending" data-fill="email">[Pendiente: email de contacto]</span></p>
         <h3>Qué datos recoge esta web</h3>
-        <p>Los formularios de los proyectos conceptuales son demostraciones: no envían ni guardan reservas. Esta web no usa cookies de análisis ni de publicidad y no carga servicios de terceros. Solo guarda en tu navegador el idioma que eliges (almacenamiento local), para recordarlo en tu próxima visita.</p>
+        <p>Los formularios de los proyectos conceptuales son demostraciones: no envían ni guardan reservas. Esta web no usa cookies de análisis ni de publicidad ni carga scripts de terceros. Solo guarda en tu navegador el idioma que eliges (almacenamiento local), para recordarlo en tu próxima visita.</p>
+        <h3>Formulario de consulta de proyecto</h3>
+        <p>Si envías el formulario, recibo tu nombre, email, tipo de servicio y los datos opcionales que decidas compartir: nombre del negocio, sector, presupuesto aproximado, plazo, idioma de la web, funcionalidades y descripción del proyecto. Uso estos datos para responder a tu consulta. El Worker envía la solicitud a mi email de contacto mediante Cloudflare Email Service. Esta web no guarda las solicitudes en una base de datos; Cloudflare procesa el envío y utiliza un dato derivado de la IP para limitar envíos repetidos y reducir el spam.</p>
         <h3>Si me contactas</h3>
         <p>Si me escribes por email o WhatsApp, usaré tus datos únicamente para responder a tu consulta y, si llegamos a un acuerdo, para gestionar el proyecto. WhatsApp es un servicio de Meta Platforms sujeto a su propia política de privacidad.</p>
         <h3>Alojamiento</h3>
